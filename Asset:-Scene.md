@@ -1,3 +1,14 @@
 ## ━ How to setup a scene?
 
-WIP
+1. Create a folder with your desired asset name under `files/assets/scene/`
+2. Asset structure should be strictly as below:
+
+    ![image](https://user-images.githubusercontent.com/48655846/157397836-ccaff410-8371-4310-9823-3097b94092b7.png)
+3. All your model/collision asset must go under `dff/col` without any doubt **[Note: File namings doesn't matter since they are referenced under `scene.IPL`]**.
+
+    ![image](https://user-images.githubusercontent.com/48655846/157398517-54cd25e0-1886-4742-80b4-a2a668e94395.png)
+    ![image](https://user-images.githubusercontent.com/48655846/157398843-e1672e8c-6e6d-48f3-9c09-661361c6cc5c.png)
+4. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be 'asset.txd']**
+5. Create a ipl file named as `scene.ipl` and add your necessary datas under it. **[Note: Model name within the IPL must strictly match w/ dff/col names as highlighted below the since library links them using via IPL]**
+
+    ![image](https://user-images.githubusercontent.com/48655846/157399831-8c2cd2c1-26bf-42b1-a4e1-9f004de47e56.png)
