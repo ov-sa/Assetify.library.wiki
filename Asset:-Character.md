@@ -48,4 +48,3 @@
     ```lua
     assetify.setCharacter(yourPedElement, "yourCharacterName", "yourClumpName", "yourClumpMaps")
     ```
-
