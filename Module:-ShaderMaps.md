@@ -64,7 +64,7 @@
     }
 }
 ```
-![image](https://user-images.githubusercontent.com/48655846/157406479-73c978f5-7cd7-4a76-bd68-8b1d385f171d.png)
+![image](https://user-images.githubusercontent.com/48655846/157440912-19293791-7c71-49d4-9e58-97529cbeb8b6.png)
 
 ## ━ How to setup control/bump maps?
 
