@@ -10,3 +10,8 @@
 
 ### ━ Should i use one scene asset for my entire map?
 #### We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split wisely b/w prop types and change each prop's scene's `streamingRange` & `enableLODs` asset properties.
+
+---
+
+### ━ Will control maps cause lag for some players?
+#### Depends on your player's specifications. Control maps highly rely on just PS which are lightweight enough. However if you still have issues you can use passive control mode which will generate once and bake them as lower resolution texture instead of realtime HD shader.
