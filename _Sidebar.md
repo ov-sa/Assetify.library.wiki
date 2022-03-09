@@ -1,4 +1,6 @@
 ### ━ APIs
+- [Exports](https://github.com/ov-sa/Assetify-Library/wiki/API:-Exports)
+- [Generic](https://github.com/ov-sa/Assetify-Library/wiki/API:-Generic)
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/API:-ShaderMaps)
 
 ### ━ Assets
