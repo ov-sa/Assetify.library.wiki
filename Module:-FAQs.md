@@ -4,7 +4,7 @@
 ---
 
 ### ━ Does Assetify replace default world models?
-#### Nope, none of the Assetify assets are replacing default models. Everything is extra addons.
+#### Nope, none of the Assetify assets are replacing default models. Everything are just extra addons.
 
 ---
 
