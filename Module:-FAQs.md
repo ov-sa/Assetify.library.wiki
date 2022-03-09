@@ -9,7 +9,7 @@
 ---
 
 ### ━ Are Assets synced?
-#### Yes, we have our own built in syncer. You don't have either to mention any assets on library's meta nor have to sync models manually. Just use our APIs.
+#### Yes, we have our own built in syncer. You don't have to either mention any assets on library's meta nor have to sync models manually. Just use our APIs.
 
 ---
 
