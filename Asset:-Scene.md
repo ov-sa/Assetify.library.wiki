@@ -1,7 +1,7 @@
 ## ━ How to setup a scene?
 
 1. Create a folder with your desired asset name under `files/assets/scene/`.
-2. Asset structure should be strictly as below attached:
+2. Asset's structure should be strictly as below attached:
 
     ![image](https://user-images.githubusercontent.com/48655846/157397836-ccaff410-8371-4310-9823-3097b94092b7.png)
 3. All your model/collision asset files must go under `dff/col` respectively without any doubt. **[Note: File namings doesn't matter since they are referenced under `scene.IPL`]**
