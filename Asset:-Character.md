@@ -10,13 +10,13 @@
 
     ![image](https://user-images.githubusercontent.com/48655846/157416248-0ab0f995-21b7-4f54-9d2b-66ee30d7fa39.png)
 
-## ━ How to configure a scene?
+## ━ How to configure a character?
 
 * **shaderMaps**: Required if you prefer to use any built in Assetify shaders for your character. For example control/bump maps etc.
 
 ## ━ How to boot a character?
 
-* Attach your scene name within `files/assets/scene/manifest.json`.
+* Attach your character name within `files/assets/character/manifest.json`.
 ```json
 [[
   "yourCharacterName1",
