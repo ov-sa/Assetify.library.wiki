@@ -16,8 +16,9 @@
 * **Clumping**:
     1. Add your model's clumps under `clump`. **[Note: File namings doesn't matter since they are referenced under `asset.json`]**
     2. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
+    3. Add your clump names under `assetClumps` config as highlighted below.
 
-        ![image](https://user-images.githubusercontent.com/48655846/157416248-0ab0f995-21b7-4f54-9d2b-66ee30d7fa39.png)
+        ![image](https://user-images.githubusercontent.com/48655846/157443356-fd8e01b7-4527-49b2-b522-2d8a71e405c4.png)
 
 ## ━ How to configure a character?
 
