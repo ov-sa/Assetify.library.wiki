@@ -41,7 +41,7 @@ local bool = assetify.unloadAsset(assetType, assetName)
 ### ━ assetify.setCharacter()
 ##### @Objective: Updates ped/player's element model.
 ```lua
-local bool = assetify.setCharacter(assetType, assetName, assetClump, clumpMaps)
+local bool = assetify.setCharacter(element, assetType, assetName, assetClump, clumpMaps)
 ```
 
 ---
@@ -49,5 +49,5 @@ local bool = assetify.setCharacter(assetType, assetName, assetClump, clumpMaps)
 ### ━ assetify.setVehicle()
 ##### @Objective: Updates vehicle's element model.
 ```lua
-local bool = assetify.setVehicle(assetType, assetName, assetClump, clumpMaps)
+local bool = assetify.setVehicle(element, assetType, assetName, assetClump, clumpMaps)
 ```
