@@ -8,6 +8,11 @@
 
 ---
 
+### ━ Are Assets synced?
+#### Yes, we have our own built in syncer. You don't have either to mention any assets on library's meta nor have to sync models manually. Just use our APIs.
+
+---
+
 ### ━ Can I use Assetify if I want to use default map?
 #### Sure, you just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
 
