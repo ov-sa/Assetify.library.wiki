@@ -35,7 +35,7 @@
   "yourSceneName3"
 ]]
 ```
-* Incase if you have enabled `autoLoad` under `settings/shared.lua` for scene assets then you scene shall be automatically loaded when you restart the library, either way you could use Assetify's APIs to dynamically load/unload them.
+* Incase if you have enabled `autoLoad` under `settings/shared.lua` for scene assets then your scene shall be automatically loaded when you restart the library, either way you could use Assetify's APIs to dynamically load/unload them.
 ```lua
 assetify.loadAsset("scene", "yourSceneName")
 assetify.unloadAsset("scene", "yourSceneName")
