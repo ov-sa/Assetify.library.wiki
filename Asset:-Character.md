@@ -29,7 +29,7 @@
 
 ## ━ How to configure a character?
 
-* **assetBase**: Default model whose properties character element should inherit. **[Default: 1337]**
+* **assetBase**: Default model whose properties character element should inherit. **[Default: 7]**
 * **assetTransparency**: Boolean indicating whether character element should have transparency property. **[Default: false]**
 * [**shaderMaps**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-ShaderMaps): Required if you prefer to use any built in Assetify shaders for your character.
 
