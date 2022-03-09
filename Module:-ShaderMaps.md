@@ -5,7 +5,7 @@
 ```json
 "shaderMaps": {
     "clump": {
-        "cj_tshrt_1": [
+        "yourTextureName1": [
             "clump/upper/tshirt/1.jpg",
             "clump/upper/tshirt/2.jpg",
             "clump/upper/tshirt/3.jpg",
@@ -20,7 +20,7 @@
             "clump/upper/tshirt/12.jpg",
             "clump/upper/tshirt/13.jpg"
         ],
-        "cj_hdy_1": [
+        "yourTextureName2": [
             "clump/upper/hoody/1.jpg",
             "clump/upper/hoody/2.jpg",
             "clump/upper/hoody/3.jpg",
@@ -42,10 +42,10 @@
             "clump/upper/hoody/19.jpg",
             "clump/upper/hoody/20.jpg"
         ],
-        "cj_trsr_1": [
+        "yourTextureName3": [
             "clump/lower/trouser/1.png"
         ],
-        "cj_pnt_1": [
+        "yourTextureName4": [
             "clump/lower/pant/1.jpg",
             "clump/lower/pant/2.jpg",
             "clump/lower/pant/3.jpg",
@@ -57,7 +57,7 @@
             "clump/lower/pant/9.jpg",
             "clump/lower/pant/10.jpg"
         ],
-        "cj_shoe_1": [
+        "yourTextureName5": [
             "clump/shoes/sneakers/1.png",
             "clump/shoes/sneakers/2.png"
         ]
@@ -76,7 +76,7 @@
 ```json
 "shaderMaps": {
     "control": {
-        "yourTextureName": [
+        "yourTextureName1": [
             {
                 "control": "control/yourTextureName/road/control.png",
                 "bump": "control/yourTextureName/road/bump.png",
