@@ -15,7 +15,7 @@
 * **Clumping**:
     1. Asset's structure should be strictly as below attached:
 
-        ![image](https://user-images.githubusercontent.com/48655846/157415224-bf3516b9-2d6c-4723-9934-545c54cc1fce.png)
+        ![image](https://user-images.githubusercontent.com/48655846/157446643-305dc6e6-12a3-4f88-b3fe-17ae9e57cc3a.png)
 
     2. Add your model's clumps under `clump`. **[Note: File namings doesn't matter since they are referenced under `asset.json`]**
     3. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
