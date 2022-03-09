@@ -54,5 +54,5 @@
 * Use below mentioned API to set/change your vehicle's element model.
 * Use the API server side if you prefer them to be synced.
     ```lua
-    assetify.setVehicle(yourPedElement, "yourVehicleName", "yourClumpName", "yourClumpMaps")
+    assetify.setVehicle(yourVehicleElement, "yourVehicleName", "yourClumpName", "yourClumpMaps")
     ```
