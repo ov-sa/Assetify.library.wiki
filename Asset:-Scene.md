@@ -16,7 +16,7 @@
 
     ![image](https://user-images.githubusercontent.com/48655846/157400948-a0717d91-d456-4501-9bdf-770372949222.png)
 
-## ━ How to configure `asset.json`?
+## ━ How to configure scene?
 
 WIP
 
