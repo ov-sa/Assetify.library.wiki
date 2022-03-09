@@ -14,7 +14,11 @@
 ---
 
 ### ━ How can I detect when players got all assets downloaded?
-#### You can track using, `assetify.isLibraryLoaded()` on client-side whether the library is loaded, Otherwise you can create a handler to be fired when the library is loaded successfully as below:
+#### You can track using using our below mentioned API on client side:
+```lua
+local isAssetifyLoaded = assetify.isLoaded()
+```
+Otherwise you can create a handler to be fired on the client side when the library is loaded successfully as shown below:
 ```lua
 addEventHandler("onAssetifyLoad", root, function()
     print("Assetify successfully loaded")
