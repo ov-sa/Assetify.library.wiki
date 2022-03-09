@@ -13,6 +13,16 @@
 
 ---
 
+### ━ How can I detect when players got all assets downloaded?
+#### You can track using, `assetify.isLibraryLoaded()` on client-side whether the library is loaded, Otherwise you can create a handler to be fired when the library is loaded successfully as below:
+```lua
+addEventHandler("onAssetifyLoad", root, function()
+    print("Assetify successfully loaded")
+end)
+```
+
+---
+
 ### ━ Can I use Assetify if I want to use default map?
 #### Sure, you just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
 
