@@ -35,7 +35,7 @@
 * Use below mentioned API to set/change your ped/player's character model.
 * Use the API server side if you prefer them to be synced.
     ```lua
-    assetify.setCharacter(yourPedElement, "yourCharacterName", "yourClumpName", "yourClumpTextures")
+    assetify.setCharacter(yourPedElement, "yourCharacterName", "yourClumpName", "yourClumpMaps")
     ```
 
 ## ━ How to enable clumping?
