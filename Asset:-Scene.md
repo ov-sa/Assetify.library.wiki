@@ -46,7 +46,7 @@ assetify.unloadAsset("scene", "yourSceneName")
 1. Configure your shader-maps' `control` sub config as below structured.
 2. Incase if you are using multiple control maps per scene texture, layering follows the top->bottom direction.
 3. Its optional to use omit/use any channel you want to use per control [`red`, `green`, `blue`].
-4. Bump for specified texture/control should be attached under `bump`
+4. Bump for specified channel/control should be attached under `bump`
 5. All control/bump related shader-maps should be under `files/assets/scene/sceneName/map/control/`.
 ```json
 "shaderMaps": {
