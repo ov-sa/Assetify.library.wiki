@@ -1,3 +1,71 @@
+## ━ How to setup clump maps?
+
+1. Configure your shader-maps' `clump` sub config as below structured.
+2. All clump related shader-maps should be under `files/assets/assetType/assetName/map/clump/`.
+```json
+"shaderMaps": {
+    "clump": {
+        "cj_tshrt_1": [
+            "clump/upper/tshirt/1.jpg",
+            "clump/upper/tshirt/2.jpg",
+            "clump/upper/tshirt/3.jpg",
+            "clump/upper/tshirt/4.jpg",
+            "clump/upper/tshirt/5.jpg",
+            "clump/upper/tshirt/6.jpg",
+            "clump/upper/tshirt/7.jpg",
+            "clump/upper/tshirt/8.jpg",
+            "clump/upper/tshirt/9.jpg",
+            "clump/upper/tshirt/10.jpg",
+            "clump/upper/tshirt/11.jpg",
+            "clump/upper/tshirt/12.jpg",
+            "clump/upper/tshirt/13.jpg"
+        ],
+        "cj_hdy_1": [
+            "clump/upper/hoody/1.jpg",
+            "clump/upper/hoody/2.jpg",
+            "clump/upper/hoody/3.jpg",
+            "clump/upper/hoody/4.jpg",
+            "clump/upper/hoody/5.jpg",
+            "clump/upper/hoody/6.jpg",
+            "clump/upper/hoody/7.jpg",
+            "clump/upper/hoody/8.jpg",
+            "clump/upper/hoody/9.jpg",
+            "clump/upper/hoody/10.jpg",
+            "clump/upper/hoody/11.jpg",
+            "clump/upper/hoody/12.jpg",
+            "clump/upper/hoody/13.jpg",
+            "clump/upper/hoody/14.jpg",
+            "clump/upper/hoody/15.jpg",
+            "clump/upper/hoody/16.jpg",
+            "clump/upper/hoody/17.jpg",
+            "clump/upper/hoody/18.jpg",
+            "clump/upper/hoody/19.jpg",
+            "clump/upper/hoody/20.jpg"
+        ],
+        "cj_trsr_1": [
+            "clump/lower/trouser/1.png"
+        ],
+        "cj_pnt_1": [
+            "clump/lower/pant/1.jpg",
+            "clump/lower/pant/2.jpg",
+            "clump/lower/pant/3.jpg",
+            "clump/lower/pant/4.jpg",
+            "clump/lower/pant/5.jpg",
+            "clump/lower/pant/6.jpg",
+            "clump/lower/pant/7.jpg",
+            "clump/lower/pant/8.jpg",
+            "clump/lower/pant/9.jpg",
+            "clump/lower/pant/10.jpg"
+        ],
+        "cj_shoe_1": [
+            "clump/shoes/sneakers/1.png",
+            "clump/shoes/sneakers/2.png"
+        ]
+    }
+}
+```
+![image](https://user-images.githubusercontent.com/48655846/157406479-73c978f5-7cd7-4a76-bd68-8b1d385f171d.png)
+
 ## ━ How to setup control/bump maps?
 
 1. Configure your shader-maps' `control` sub config as below structured.
