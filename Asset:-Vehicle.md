@@ -51,7 +51,7 @@
 
 ## ━ How to use a vehicle?
 
-* Use below mentioned API to set/change your ped/player's vehicle model.
+* Use below mentioned API to set/change your vehicle's element model.
 * Use the API server side if you prefer them to be synced.
     ```lua
     assetify.setVehicle(yourPedElement, "yourVehicleName", "yourClumpName", "yourClumpMaps")
