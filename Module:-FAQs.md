@@ -28,7 +28,7 @@ end)
 ---
 
 ### ━ Can I use Assetify if I want to use default map?
-#### Sure, you just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
+#### Sure, you can just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
 
 ---
 
