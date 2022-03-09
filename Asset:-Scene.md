@@ -27,7 +27,7 @@
 
 ## ━ How to boot scenes?
 
-* Attach your scene names within `files/assets/scene/manifest.json`.
+Attach your scene names within `files/assets/scene/manifest.json`.
 ```json
 [[
   "yourScene1",
