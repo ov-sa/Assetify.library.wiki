@@ -12,7 +12,9 @@
 
 ## ━ How to configure a character?
 
-* **shaderMaps**: Required if you prefer to use any built in Assetify shaders for your character. For example control/bump maps etc.
+* **assetBase**: Default model whose properties scene elements should inherit. **[Default: 1337]**
+* **assetTransparency**: Boolean indicating whether scene elements should have transparency property. **[Default: false]**
+* [**shaderMaps**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-ShaderMaps): Required if you prefer to use any built in Assetify shaders for your character.
 
 ## ━ How to boot a character?
 
