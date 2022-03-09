@@ -1,6 +1,6 @@
-### ━ APIs
-- [Exports](https://github.com/ov-sa/Assetify-Library/wiki/API:-Exports)
-- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/API:-ShaderMaps)
+### ━ Modules
+- [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Module:-APIs)
+- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Module:-ShaderMaps)
 
 ### ━ Assets
 
