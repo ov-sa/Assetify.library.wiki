@@ -8,7 +8,11 @@
 
     ![image](https://user-images.githubusercontent.com/48655846/157398517-54cd25e0-1886-4742-80b4-a2a668e94395.png)
     ![image](https://user-images.githubusercontent.com/48655846/157398843-e1672e8c-6e6d-48f3-9c09-661361c6cc5c.png)
-4. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be 'asset.txd']**
+4. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be `asset.txd`]**
 5. Create a ipl file named as `scene.ipl` and add your necessary datas under it. **[Note: Model name within the IPL must strictly match w/ dff/col names as highlighted below the since library links them using via IPL]**
 
     ![image](https://user-images.githubusercontent.com/48655846/157399831-8c2cd2c1-26bf-42b1-a4e1-9f004de47e56.png)
+6. Create a json file named as `asset.json` and configure as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
+
+    ![image](https://user-images.githubusercontent.com/48655846/157400948-a0717d91-d456-4501-9bdf-770372949222.png)
+
