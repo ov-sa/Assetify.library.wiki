@@ -25,6 +25,17 @@
 * **sceneOffset**: Useful for mass movement of scene elements without modifying/re-exporting IPL. For example `{"x": 0, "y": 0, "z": 2000}` would move the entire  scene elements at a `z` height of 2000 relative to the IPL z coord.
 * **shaderMaps**: Required if you prefer to use any built in Assetify shaders for your scene. For example control/bump maps etc.
 
+## ━ How to boot scenes?
+
+* Attach your scene names within `files/assets/scene/manifest.json`.
+```json
+[[
+  "yourScene1",
+  "yourScene2",
+  "yourScene3"
+]]
+```
+
 ## ━ How to apply control/bump maps?
 
 1. Configure your shader-maps' `control` sub config as below structured.
