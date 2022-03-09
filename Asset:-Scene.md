@@ -18,8 +18,10 @@
 
 ## ━ How to configure a scene?
 
+* **assetBase**: Default model whose properties scene elements should inherit. **[Default: 1337]**
+* **assetTransparency**: Boolean indicating whether scene elements should have transparency property. **[Default: false]**
 * **streamRange**: Range b/w which scene elements should be streamed in [0 - 300].  **[Default: 170]**
-* **enableLODs**: Boolean whether the scene elements should be using LODs. Enabling this makes elements to be visible from distant beyond default streaming limit.  **[Default: false]**
+* **enableLODs**: Boolean indicating whether the scene elements should be using LODs. Enabling this makes elements to be visible from distant beyond default streaming limit.  **[Default: false]**
 * **sceneDimension**: Your preferred scene dimension for the created scene elements. **[Default: 0]**
 * **sceneInterior**: Your preferred scene interior for the created scene elements.  **[Default: 0]**
 * **sceneOffset**: Useful for mass movement of scene elements without modifying/re-exporting IPL. For example `{"x": 0, "y": 0, "z": 2000}` would move the entire  scene elements at a `z` height of 2000 relative to the IPL's z coord.  **[Default: {"x": 0, "y": 0, "z": 0}]**
