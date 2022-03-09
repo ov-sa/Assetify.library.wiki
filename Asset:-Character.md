@@ -7,13 +7,13 @@
 
 3. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be `asset.txd`]**
 
-* Non Clumping:
+* **Non Clumping**:
     1. Add your model named as `asset.dff`. **[Note: File name matters here, it must strictly be `asset.dff`]**
     2. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
 
         ![image](https://user-images.githubusercontent.com/48655846/157416248-0ab0f995-21b7-4f54-9d2b-66ee30d7fa39.png)
 
-* Clumping:
+* **Clumping**:
     1. Add your model's clumps under `clump`. **[Note: File namings doesn't matter since they are referenced under `asset.json`]**
     2. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
 
