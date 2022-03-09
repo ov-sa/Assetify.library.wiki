@@ -1,5 +1,6 @@
 ### ━ Modules
 - [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Module:-APIs)
+- [Events](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Events)
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Module:-ShaderMaps)
 
 ### ━ Assets
