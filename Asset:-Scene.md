@@ -18,10 +18,10 @@
 
 ## ━ How to configure a scene?
 
-* streamRange: Range b/w which scene elements should be streamed in [0 - 300]
-* enableLODs: Boolean whether the scene elements should be using LODs. Enabling this makes elements to be visible from distant beyond default streaming limit.
-* sceneDimension: Your preferred scene dimension for the created scene elements.
-* sceneInterior: Your preferred scene interior for the created scene elements.
-* sceneOffset: Useful for mass movement of scene elements without modifying/re-exporting IPL. Example `{"x": 0, "y": 0, "z": 2000}` would move the entire  scene elements at a `z` height of 2000 relative to the IPL z coord.
-
+* **streamRange**: Range b/w which scene elements should be streamed in [0 - 300]
+* **enableLODs**: Boolean whether the scene elements should be using LODs. Enabling this makes elements to be visible from distant beyond default streaming limit.
+* **sceneDimension**: Your preferred scene dimension for the created scene elements.
+* **sceneInterior**: Your preferred scene interior for the created scene elements.
+* **sceneOffset**: Useful for mass movement of scene elements without modifying/re-exporting IPL. Example `{"x": 0, "y": 0, "z": 2000}` would move the entire  scene elements at a `z` height of 2000 relative to the IPL z coord.
+* **shaderMaps**: 
 
