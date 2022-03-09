@@ -17,6 +17,13 @@
     1. Add your model's clumps under `clump`. **[Note: File namings doesn't matter since they are referenced under `asset.json`]**
     2. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
     3. Add your clump names under `assetClumps` config as highlighted below.
+       ```lua
+       "assetClumps": {
+           "yourClumpName1": "clumpFileName1",
+           "yourClumpName2": "clumpFileName2",
+           "yourClumpName3": "clumpFileName3"
+       }
+       ```
 
         ![image](https://user-images.githubusercontent.com/48655846/157443356-fd8e01b7-4527-49b2-b522-2d8a71e405c4.png)
 
