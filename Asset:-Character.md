@@ -19,9 +19,9 @@
 * Attach your character name within `files/assets/character/manifest.json`.
     ```json
     [[
-    "yourCharacterName1",
-    "yourCharacterName2",
-    "yourCharacterName3"
+      "yourCharacterName1",
+      "yourCharacterName2",
+      "yourCharacterName3"
     ]]
     ```
 * Incase if you have enabled `autoLoad` under `settings/shared.lua` for character assets then your character shall be automatically loaded when you restart the library, either way you could use Assetify's APIs to dynamically load/unload them.
@@ -29,6 +29,13 @@
     assetify.loadAsset("character", "yourCharacterName")
     assetify.unloadAsset("character", "yourCharacterName")
     ```
+
+## ━ How to use character?
+
+Use below mentioned API to set change your ped/player's character model: **[Note: Using server side automatically syncs it]**
+```lua
+assetify.setCharacter(yourPedElement, "yourCharacterName")
+```
 
 ## ━ How to enable clumping?
 
