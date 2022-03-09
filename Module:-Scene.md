@@ -1,3 +1,3 @@
-## ━ How to get a scene?
+## ━ How to setup a scene?
 
 WIP
