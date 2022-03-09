@@ -1,4 +1,4 @@
-### ━ onAssetifyLoad (Client)
+### ━ onAssetifyLoad
 ##### @Objective: Fired after library gets loaded and asset are downloaded.
 ```lua
 addEventHandler("onAssetifyLoad", root, function()
@@ -8,7 +8,7 @@ end)
 
 ---
 
-### ━ onAssetifyUnLoad (Client)
+### ━ onAssetifyUnLoad
 ##### @Objective: Fired after library & assets get unloaded.
 ```lua
 addEventHandler("onAssetifyUnLoad", root, function()
