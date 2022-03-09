@@ -42,5 +42,15 @@ end)
 
 ---
 
+### ━ How do I encrypt my models?
+#### We've built in model encoder. Use `encryptKey` asset property. For example:
+```json
+{
+    "encryptKey": "yourSecureKeyHere"
+}
+```
+
+---
+
 ### ━ Will control maps cause lag for some players?
 #### Depends on your player's specifications. Control maps highly rely on just PS which are lightweight enough. However if you still have issues you can use passive control mode which will generate once and bake them as lower resolution texture instead of realtime HD shader.
