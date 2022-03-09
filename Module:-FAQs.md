@@ -1,15 +1,25 @@
-### ━ Can i use Assetify if i want to use default map?
+### ━ Is Assetify a standalone library?
+#### Yes, its a completely standalone library from ground up with heavy testing.
+
+---
+
+### ━ Does Assetify replace default world models?
+#### Nope, none of the Assetify assets are replacing default models. Everything is extra addons.
+
+---
+
+### ━ Can I use Assetify if I want to use default map?
 #### Sure, you just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
 
 ---
 
 ### ━ Will custom map cause lag?
-#### No, we've implemented custom occlusions& streamer for custom objects highly performing over your expectations. By default MTA doesn't support occlusions neither for custom objects(Inclusive of LODs which are even worser). We've spent a month testing this heavily multiple times. Beyond this the lag factors also depends on your model quality, poly count, collision topology etc.
+#### No, we've implemented custom occlusions& streamer for custom objects highly performing over your expectations. By default MTA doesn't support occlusions neither for custom objects(Inclusive of LODs which are even worse). We've spent a month testing this heavily multiple times. Beyond this the lag factors also depends on your model quality, poly count, collision topology etc.
 
 ---
 
-### ━ Should i use one scene asset for my entire map?
-#### We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split wisely b/w prop types and change each prop's scene's `streamingRange` & `enableLODs` asset properties.
+### ━ Should I use one scene asset for my entire map?
+#### We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split wisely b/w prop types and change each prop's scene's `streamRange` & `enableLODs` asset properties.
 
 ---
 
