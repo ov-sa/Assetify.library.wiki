@@ -1,5 +1,5 @@
 ## ━ How to setup clump maps?
-##### ━ Support Asset-Packs: Character, Vehicle
+##### • Supported Asset-Packs: Character, Vehicle
 
 1. Configure your shader-maps' `clump` sub config as below structured.
 2. All clump related shader-maps should be under `files/assets/assetType/assetName/map/clump/`.
@@ -68,7 +68,7 @@
 ![image](https://user-images.githubusercontent.com/48655846/157440912-19293791-7c71-49d4-9e58-97529cbeb8b6.png)
 
 ## ━ How to setup control/bump maps?
-##### ━ Support Asset-Packs: All
+##### • Supported Asset-Packs: All
 
 1. Configure your shader-maps' `control` sub config as below structured.
 2. Incase if you are using multiple control maps per asset texture, layering follows the top->bottom direction.
