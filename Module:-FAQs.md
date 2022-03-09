@@ -9,4 +9,4 @@
 ---
 
 ### ━ Should i use one scene asset for my entire map?
-#### We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split b/w prop types and change each prop's scene's `streamingRange` & `enableLODs` asset properties. Moreover you can dynamically completely stream out the whole map via APIs with smartly splitted scenes.
+#### We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split wisely b/w prop types and change each prop's scene's `streamingRange` & `enableLODs` asset properties.
