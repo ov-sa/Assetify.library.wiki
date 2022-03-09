@@ -1,6 +1,6 @@
-### ━ Modules
+### ━ Assets
 
-- [Scene](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Scene)
-- [Character](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Character)
-- [Vehicle](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Vehicle)
-- [Weapon](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Weapon)
+- [Scene](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Scene)
+- [Character](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Character)
+- [Vehicle](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Vehicle)
+- [Weapon](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Weapon)
