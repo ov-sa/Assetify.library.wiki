@@ -1,22 +1,25 @@
 ## ━ How to setup a character?
 
 1. Create a folder with your desired asset name under `files/assets/character/`.
-2. Asset's structure should be strictly as below attached:
-
-    ![image](https://user-images.githubusercontent.com/48655846/157415224-bf3516b9-2d6c-4723-9934-545c54cc1fce.png)
-
-3. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be `asset.txd`]**
 
 * **Non Clumping**:
-    1. Add your model named as `asset.dff`. **[Note: File name matters here, it must strictly be `asset.dff`]**
-    2. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
+    1. Asset's structure should be strictly as below attached:
+
+        ![image](https://user-images.githubusercontent.com/48655846/157415224-bf3516b9-2d6c-4723-9934-545c54cc1fce.png)
+
+    2. Add your model named as `asset.dff`. **[Note: File name matters here, it must strictly be `asset.dff`]**
+    3. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
 
         ![image](https://user-images.githubusercontent.com/48655846/157416248-0ab0f995-21b7-4f54-9d2b-66ee30d7fa39.png)
 
 * **Clumping**:
-    1. Add your model's clumps under `clump`. **[Note: File namings doesn't matter since they are referenced under `asset.json`]**
-    2. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
-    3. Add your clump names under `assetClumps` config as highlighted below.
+    1. Asset's structure should be strictly as below attached:
+
+        ![image](https://user-images.githubusercontent.com/48655846/157415224-bf3516b9-2d6c-4723-9934-545c54cc1fce.png)
+
+    2. Add your model's clumps under `clump`. **[Note: File namings doesn't matter since they are referenced under `asset.json`]**
+    3. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
+    4. Add your clump names under `assetClumps` config as highlighted below.
        ```lua
        "assetClumps": {
            "yourClumpName1": "clumpFileName1",
@@ -26,6 +29,8 @@
        ```
 
         ![image](https://user-images.githubusercontent.com/48655846/157443356-fd8e01b7-4527-49b2-b522-2d8a71e405c4.png)
+
+2. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be `asset.txd`]**
 
 ## ━ How to configure a character?
 
