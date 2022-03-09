@@ -1,7 +1,7 @@
 ## ━ How to setup a character?
 
 1. Create a folder with your desired asset name under `files/assets/character/`.
-2. Asset structure should be strictly as below attached:
+2. Asset's structure should be strictly as below attached:
 
     ![image](https://user-images.githubusercontent.com/48655846/157415224-bf3516b9-2d6c-4723-9934-545c54cc1fce.png)
 3. Add your model named as `asset.dff`. **[Note: File name matters here, it must strictly be `asset.dff`]**
