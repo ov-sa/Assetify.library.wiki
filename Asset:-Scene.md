@@ -22,7 +22,7 @@
 * **enableLODs**: Boolean whether the scene elements should be using LODs. Enabling this makes elements to be visible from distant beyond default streaming limit.  **[Default: false]**
 * **sceneDimension**: Your preferred scene dimension for the created scene elements. **[Default: 0]**
 * **sceneInterior**: Your preferred scene interior for the created scene elements.  **[Default: 0]**
-* **sceneOffset**: Useful for mass movement of scene elements without modifying/re-exporting IPL. For example `{"x": 0, "y": 0, "z": 2000}` would move the entire  scene elements at a `z` height of 2000 relative to the IPL's z coord.  **[Default: `{"x": 0, "y": 0, "z": 0}`]**
+* **sceneOffset**: Useful for mass movement of scene elements without modifying/re-exporting IPL. For example `{"x": 0, "y": 0, "z": 2000}` would move the entire  scene elements at a `z` height of 2000 relative to the IPL's z coord.  **[Default: {"x": 0, "y": 0, "z": 0}]**
 * **shaderMaps**: Required if you prefer to use any built in Assetify shaders for your scene. For example control/bump maps etc.
 
 ## ━ How to boot a scene?
