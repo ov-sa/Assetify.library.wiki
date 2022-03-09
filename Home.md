@@ -23,5 +23,5 @@ loadstring(exports.assetify_library:fetchImports())()
 
 ---
 
-## ━ How to find setup Assets?
+## ━ How to setup Assets?
 Head over to the sidebar (**Assets**) and select the asset-pack you want to view further more about.
