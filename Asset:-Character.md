@@ -32,10 +32,11 @@
 
 ## ━ How to use character?
 
-Use below mentioned API to set change your ped/player's character model: **[Note: Using server side automatically syncs it]**
-```lua
-assetify.setCharacter(yourPedElement, "yourCharacterName")
-```
+* Use below mentioned API to set change your ped/player's character model.
+* Use the API server side if you prefer them to be synced.
+    ```lua
+    assetify.setCharacter(yourPedElement, "yourCharacterName", "yourClumpName", "yourClumpTextures")
+    ```
 
 ## ━ How to enable clumping?
 
