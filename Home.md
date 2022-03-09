@@ -24,6 +24,7 @@ loadstring(exports.assetify_library:fetchImports())()
 ---
 
 ## ━ How to setup Assets?
-Make sure to read our [**FAQs**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-FAQs).
 
-Head over to the sidebar (**Assets**) and select the asset-pack you want to view further more about.
+* Make sure to read our [**FAQs**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-FAQs).
+
+* Head over to the sidebar (**Assets**) and select the asset-pack you want to view further more about.
