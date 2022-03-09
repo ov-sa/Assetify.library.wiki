@@ -29,7 +29,7 @@
 
 ## ━ How to configure a vehicle?
 
-* **assetBase**: Default model whose properties vehicle element should inherit. **[Default: 7]**
+* **assetBase**: Default model whose properties vehicle element should inherit. **[Default: 400]**
 * **assetTransparency**: Boolean indicating whether vehicle element should have transparency property. **[Default: false]**
 * [**shaderMaps**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-ShaderMaps): Required if you prefer to use any built in Assetify shaders for your vehicle.
 
