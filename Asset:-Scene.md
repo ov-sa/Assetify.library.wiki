@@ -28,12 +28,12 @@
 ## ━ How to boot a scene?
 
 * Attach your scene name within `files/assets/scene/manifest.json`.
-```json
-[[
-  "yourSceneName1",
-  "yourSceneName2",
-  "yourSceneName3"
-]]
+    ```json
+    [[
+      "yourSceneName1",
+      "yourSceneName2",
+      "yourSceneName3"
+    ]]
 ```
 * Incase if you have enabled `autoLoad` under `settings/shared.lua` for scene assets then your scene shall be automatically loaded when you restart the library, either way you could use Assetify's APIs to dynamically load/unload them.
 ```lua
