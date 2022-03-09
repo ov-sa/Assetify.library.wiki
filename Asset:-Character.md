@@ -1,0 +1,34 @@
+## ━ How to setup a character?
+
+1. Create a folder with your desired asset name under `files/assets/character/`.
+2. Asset structure should be strictly as below attached:
+
+    ![image](https://user-images.githubusercontent.com/48655846/157415224-bf3516b9-2d6c-4723-9934-545c54cc1fce.png)
+3. Add your model named as `asset.dff`. **[Note: File name matters here, it must strictly be `asset.dff`]**
+4. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be `asset.txd`]**
+6. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
+
+    ![image](https://user-images.githubusercontent.com/48655846/157416248-0ab0f995-21b7-4f54-9d2b-66ee30d7fa39.png)
+
+## ━ How to configure a scene?
+
+* **shaderMaps**: Required if you prefer to use any built in Assetify shaders for your character. For example control/bump maps etc.
+
+## ━ How to boot a character?
+
+* Attach your scene name within `files/assets/scene/manifest.json`.
+```json
+[[
+  "yourCharacterName1",
+  "yourCharacterName2",
+  "yourCharacterName3"
+]]
+```
+* Incase if you have enabled `autoLoad` under `settings/shared.lua` for character assets then your character shall be automatically loaded when you restart the library, either way you could use Assetify's APIs to dynamically load/unload them.
+```lua
+assetify.loadAsset("character", "yourCharacterName")
+assetify.unloadAsset("character", "yourCharacterName")
+```
+
+## ━ How to enable clumping?
+
