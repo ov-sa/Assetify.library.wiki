@@ -1,5 +1,5 @@
 ### ━ APIs
-- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/API:-Shader Maps)
+- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/API:-ShaderMaps)
 
 ### ━ Assets
 
