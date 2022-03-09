@@ -33,7 +33,7 @@ end)
 ---
 
 ### ━ Will custom map cause lag?
-#### No, we've implemented custom occlusions& streamer for custom objects highly performing over your expectations. By default MTA doesn't support occlusions neither for custom objects(Inclusive of LODs which are even worse). We've spent a month testing this heavily multiple times. Beyond this the lag factors also depends on your model quality, poly count, collision topology, chunk size etc.
+#### No, we've implemented custom occlusions & streamer for custom objects highly performing better over your expectations. By default MTA doesn't support occlusions for custom objects(Inclusive of LODs which are even worse). We've spent a month testing this heavily multiple times. Beyond this the lag factors also depends on your model quality, poly count, collision topology, chunk size etc.
 
 ---
 
