@@ -5,3 +5,8 @@
 
 ### ━ Will custom map cause lag?
 #### No, we've implemented custom occlusions& streamer for custom objects highly performing over your expectations. By default MTA doesn't support occlusions neither for custom objects(Inclusive of LODs which are even worser). We've spent a month testing this heavily multiple times. Beyond this the lag factors also depends on your model quality, poly count, collision topology etc.
+
+---
+
+### ━ Should i use one scene asset for my entire map?
+#### We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split b/w prop types and change each prop's scene's `streamingRange` & `enableLODs` asset properties. Moreover you can dynamically completely stream out the whole map via APIs with smartly splitted scenes.
