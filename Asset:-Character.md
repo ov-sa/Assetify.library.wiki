@@ -30,7 +30,7 @@
     assetify.unloadAsset("character", "yourCharacterName")
     ```
 
-## ━ How to use character?
+## ━ How to use a character?
 
 * Use below mentioned API to set/change your ped/player's character model.
 * Use the API server side if you prefer them to be synced.
