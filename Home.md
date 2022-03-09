@@ -23,5 +23,5 @@ loadstring(exports.assetify_library:fetchImports())()
 
 ---
 
-## ━ How to find Module's APIs?
-Head over to the sidebar (**Modules**) and select the module you want to view further more about.
+## ━ How to find setup Assets?
+Head over to the sidebar (**Assets**) and select the asset-pack you want to view further more about.
