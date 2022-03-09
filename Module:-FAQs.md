@@ -1,5 +1,5 @@
 ### ━ Is Assetify a standalone library?
-#### Yes, its a completely standalone library from ground up with heavy testing.
+#### Yes, its a completely standalone library built from ground up with heavy testing.
 
 ---
 
