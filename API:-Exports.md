@@ -35,3 +35,19 @@ local bool = assetify.loadAsset(assetType, assetName)
 ```lua
 local bool = assetify.unloadAsset(assetType, assetName)
 ```
+
+---
+
+### ━ assetify.setCharacter()
+##### @Objective: Updates ped/player's element model.
+```lua
+local bool = assetify.setCharacter(assetType, assetName, assetClump, clumpTextures)
+```
+
+---
+
+### ━ assetify.setVehicle()
+##### @Objective: Updates vehicle's element model.
+```lua
+local bool = assetify.setVehicle(assetType, assetName, assetClump, clumpTextures)
+```
