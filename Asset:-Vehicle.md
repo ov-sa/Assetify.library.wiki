@@ -28,7 +28,7 @@
        }
        ```
 
-        ![image](https://user-images.githubusercontent.com/48655846/157447576-6b0fcce0-cd54-474b-b82b-4d31dbca7197.png)
+        ![image](https://user-images.githubusercontent.com/48655846/157447855-5a8a1cec-bed7-491d-9978-81bde01adf16.png)
 
 3. Create a txd file named as `asset.txd` and drop your necessary textures into it & save. **[Note: File name matters here, it must strictly be `asset.txd`]**
 
