@@ -10,7 +10,7 @@
     2. Add your model named as `asset.dff`. **[Note: File name matters here, it must strictly be `asset.dff`]**
     3. Create a json file named as `asset.json` and configure based on your requirements as below attached: **[Note: File name matters here, it must strictly be `asset.json`]**
 
-        ![image](https://user-images.githubusercontent.com/48655846/157447690-5c996797-e5f7-4dda-9903-072ea8a4dd3e.png)
+        ![image](https://user-images.githubusercontent.com/48655846/157447123-4eceeb4a-fff2-48bb-8b2e-b5644758a9ac.png)
 
 * **Clumping**:
     1. Asset's structure should be strictly as below attached:
