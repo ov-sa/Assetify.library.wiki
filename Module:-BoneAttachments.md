@@ -7,10 +7,10 @@
 
 1. Pick your desired to element to attached and a valid parent's bone ID to attach to.
 2. Pass your `boneData` to necessary attachment APIs in the below indicated format:
-```lua
-local boneData = {
-    id = yourParentBoneIDHere,
-    position = {x = 0, y = 0, z = 0},
-    rotation = {x = 0, y = 0, z = 0}
-}
-```
+    ```lua
+    local boneData = {
+        id = yourParentBoneIDHere,
+        position = {x = 0, y = 0, z = 0},
+        rotation = {x = 0, y = 0, z = 0}
+    }
+    ```
