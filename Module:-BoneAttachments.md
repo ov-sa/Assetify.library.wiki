@@ -1,9 +1,11 @@
-## ━ How to setup bone attachments?
+## ━ Valid Bone IDs
 
 ```lua
 --Ped Bones
 {1, 2, 3, 4, 5, 6, 7, 8, 21, 22, 23, 24, 25, 26, 31, 32, 33, 34, 35, 36, 41, 42, 43, 44, 51, 52, 53, 54},
 ```
+
+## ━ How to setup bone attachments?
 
 1. Pick your desired to element to attached and a valid parent's bone ID to attach to.
 2. Pass your `boneData` to necessary attachment APIs in the below indicated format:
