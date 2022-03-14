@@ -39,7 +39,7 @@ local bool = assetify.unloadAsset(assetType, assetName)
 ---
 
 ### ━ assetify.setBoneAttach()
-##### @Objective: Attaches a element to a valid parent's bone.
+##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
 local bool = assetify.setBoneAttach(element, parent, boneData)
 ```
@@ -47,7 +47,7 @@ local bool = assetify.setBoneAttach(element, parent, boneData)
 ---
 
 ### ━ assetify.setBoneDetach(element)
-##### @Objective: Attaches a element to a valid parent's bone.
+##### @Objective: Detaches an element from attached parent.
 ```lua
 local bool = assetify.setBoneDetach(element)
 ```
