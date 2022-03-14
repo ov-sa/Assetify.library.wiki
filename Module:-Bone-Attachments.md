@@ -7,8 +7,8 @@
 
 ## ━ How to setup bone attachments?
 
-1. Pick your desired element to be attached and a valid parent's bone ID to attach to.
-2. Pass your `boneData` to necessary attachment APIs in the below indicated format:
+1. Pick your desired element to be attached and a valid parent's bone ID to attach on.
+2. Pass your `boneData` to necessary attachment APIs as per the below indicated format:
     ```lua
     local boneData = {
         id = yourParentBoneIDHere,
