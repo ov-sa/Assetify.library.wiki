@@ -38,10 +38,26 @@ local bool = assetify.unloadAsset(assetType, assetName)
 
 ---
 
+### ━ assetify.setBoneAttach()
+##### @Objective: Attaches a element to a valid parent's bone.
+```lua
+local bool = assetify.setBoneAttach(element, parent, boneData)
+```
+
+---
+
+### ━ assetify.setBoneDetach(element)
+##### @Objective: Attaches a element to a valid parent's bone.
+```lua
+local bool = assetify.setBoneDetach(element)
+```
+
+---
+
 ### ━ assetify.setCharacter()
 ##### @Objective: Updates ped/player's element model.
 ```lua
-local bool = assetify.setCharacter(element, assetType, assetName, assetClump, clumpMaps)
+local bool = assetify.setCharacter(element, assetName, assetClump, clumpMaps)
 ```
 
 ---
@@ -49,5 +65,5 @@ local bool = assetify.setCharacter(element, assetType, assetName, assetClump, cl
 ### ━ assetify.setVehicle()
 ##### @Objective: Updates vehicle's element model.
 ```lua
-local bool = assetify.setVehicle(element, assetType, assetName, assetClump, clumpMaps)
+local bool = assetify.setVehicle(element, assetName, assetClump, clumpMaps)
 ```
