@@ -39,7 +39,7 @@ local bool = assetify.unloadAsset(assetType, assetName)
 ---
 
 ### ━ assetify.setElementAsset()
-##### @Objective: Updates element's asset model.
+##### @Objective: Updates element's asset.
 ```lua
 local bool = assetify.setElementAsset(element, assetName, assetClump, clumpMaps)
 ```
