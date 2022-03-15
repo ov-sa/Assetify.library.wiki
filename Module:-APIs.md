@@ -39,8 +39,7 @@ local bool = assetify.unloadAsset(assetType, assetName)
 ---
 
 ### ━ assetify.createDummy()
-##### @Client-Only.
-##### @Objective: Creates a dummy of a valid asset.
+##### @Objective: Creates a dummy of a valid asset. (Client-Only)
 ```lua
 local dummyElement = assetify.createDummy(assetType, assetName, dummyData)
 ```
