@@ -70,16 +70,8 @@ local bool = assetify.clearBoneAttach(element)
 
 ---
 
-### ━ assetify.setCharacter()
-##### @Objective: Updates ped/player's element model.
+### ━ assetify.setElementAsset()
+##### @Objective: Updates element's asset model.
 ```lua
-local bool = assetify.setCharacter(element, assetName, assetClump, clumpMaps)
-```
-
----
-
-### ━ assetify.setVehicle()
-##### @Objective: Updates vehicle's element model.
-```lua
-local bool = assetify.setVehicle(element, assetName, assetClump, clumpMaps)
+local bool = assetify.setElementAsset(element, assetName, assetClump, clumpMaps)
 ```
