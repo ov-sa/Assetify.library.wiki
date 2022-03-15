@@ -23,6 +23,17 @@ loadstring(exports.assetify_library:fetchImports())()
 
 ---
 
+## ━ How to Import Threader?
+
+Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+
+```lua
+--Declare it globally only once
+loadstring(exports.assetify_library:fetchThreader())()
+```
+
+---
+
 ## ━ How to setup Assets?
 
 * Make sure to read our [**FAQs**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-FAQs).
