@@ -3,6 +3,7 @@
 - [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Module:-APIs)
 - [Events](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Events)
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Shader-Maps)
+- [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Asset-Dummies)
 - [Bone Attachments](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Bone-Attachments)
 
 ### ━ Assets
