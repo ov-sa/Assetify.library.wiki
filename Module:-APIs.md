@@ -38,6 +38,14 @@ local bool = assetify.unloadAsset(assetType, assetName)
 
 ---
 
+### ━ assetify.setElementAsset()
+##### @Objective: Updates element's asset model.
+```lua
+local bool = assetify.setElementAsset(element, assetName, assetClump, clumpMaps)
+```
+
+---
+
 ### ━ assetify.setBoneAttach()
 ##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
@@ -66,12 +74,4 @@ local bool = assetify.setBoneRefresh(element, boneData)
 ##### @Objective: Clears element's/parent's bone attachments.
 ```lua
 local bool = assetify.clearBoneAttach(element)
-```
-
----
-
-### ━ assetify.setElementAsset()
-##### @Objective: Updates element's asset model.
-```lua
-local bool = assetify.setElementAsset(element, assetName, assetClump, clumpMaps)
 ```
