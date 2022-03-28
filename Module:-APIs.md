@@ -1,4 +1,4 @@
-### ━ assetify.isLoaded()
+### ━ assetify.isLoaded() (Client)
 ##### @Objective: Verifies whether the library is loaded and assets are downloaded.
 ```lua
 local isAssetifyLoaded = assetify.isLoaded()
@@ -6,7 +6,7 @@ local isAssetifyLoaded = assetify.isLoaded()
 
 ---
 
-### ━ assetify.getID()
+### ━ assetify.getID() (Client)
 ##### @Objective: Fetches loaded asset's model ID.
 ```lua
 local modelID = assetify.getID(assetType, assetName, assetClump)
@@ -14,7 +14,7 @@ local modelID = assetify.getID(assetType, assetName, assetClump)
 
 ---
 
-### ━ assetify.isAssetLoaded()
+### ━ assetify.isAssetLoaded() (Client)
 ##### @Objective: Fetches valid asset's load state.
 ```lua
 local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
@@ -22,7 +22,7 @@ local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
 
 ---
 
-### ━ assetify.loadAsset()
+### ━ assetify.loadAsset() (Client)
 ##### @Objective: Loads a valid unloaded asset.
 ```lua
 local bool = assetify.loadAsset(assetType, assetName)
@@ -30,7 +30,7 @@ local bool = assetify.loadAsset(assetType, assetName)
 
 ---
 
-### ━ assetify.unloadAsset()
+### ━ assetify.unloadAsset() (Client)
 ##### @Objective: Unloads a valid loaded asset.
 ```lua
 local bool = assetify.unloadAsset(assetType, assetName)
@@ -38,15 +38,15 @@ local bool = assetify.unloadAsset(assetType, assetName)
 
 ---
 
-### ━ assetify.createDummy()
-##### @Objective: Creates a dummy of a valid asset. (Client-Only)
+### ━ assetify.createDummy() (Client)
+##### @Objective: Creates a dummy of a valid asset.
 ```lua
 local dummyElement = assetify.createDummy(assetType, assetName, dummyData)
 ```
 
 ---
 
-### ━ assetify.setElementAsset()
+### ━ assetify.setElementAsset() (Shared)
 ##### @Objective: Updates element's asset.
 ```lua
 local bool = assetify.setElementAsset(element, assetName, assetClump, clumpMaps)
@@ -54,7 +54,7 @@ local bool = assetify.setElementAsset(element, assetName, assetClump, clumpMaps)
 
 ---
 
-### ━ assetify.setBoneAttach()
+### ━ assetify.setBoneAttach() (Shared)
 ##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
 local bool = assetify.setBoneAttach(element, parent, boneData)
@@ -62,7 +62,7 @@ local bool = assetify.setBoneAttach(element, parent, boneData)
 
 ---
 
-### ━ assetify.setBoneDetach()
+### ━ assetify.setBoneDetach() (Shared)
 ##### @Objective: Detaches an element from attached parent.
 ```lua
 local bool = assetify.setBoneDetach(element)
@@ -70,7 +70,7 @@ local bool = assetify.setBoneDetach(element)
 
 ---
 
-### ━ assetify.setBoneRefresh()
+### ━ assetify.setBoneRefresh() (Shared)
 ##### @Objective: Refreshes attached element's attachment datas.
 ```lua
 local bool = assetify.setBoneRefresh(element, boneData)
@@ -78,7 +78,7 @@ local bool = assetify.setBoneRefresh(element, boneData)
 
 ---
 
-### ━ assetify.clearBoneAttach()
+### ━ assetify.clearBoneAttach() (Shared)
 ##### @Objective: Clears element's/parent's bone attachments.
 ```lua
 local bool = assetify.clearBoneAttach(element)
