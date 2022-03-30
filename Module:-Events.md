@@ -14,3 +14,23 @@ end)
 addEventHandler("onAssetifyUnLoad", root, function()
     print("Assetify successfully unloaded")
 end)
+```
+
+---
+
+### ━ onAssetLoad (Client)
+##### @Objective: Fired when asset is loaded.
+```lua
+addEventHandler("onAssetLoad", root, function(assetType, assetName)
+    print("Asset Loaded: "..assetName.."("..assetType..")")
+end)
+```
+
+---
+
+### ━ onAssetUnLoad (Client)
+##### @Objective: Fired when asset is unloaded.
+```lua
+addEventHandler("onAssetUnLoad", root, function()
+    print("Asset Unloaded: "..assetName.."("..assetType..")")
+end)
