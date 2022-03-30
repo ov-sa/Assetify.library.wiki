@@ -31,6 +31,6 @@ end)
 ### ━ onAssetUnLoad (Client)
 ##### @Objective: Fired when asset is unloaded.
 ```lua
-addEventHandler("onAssetUnLoad", root, function()
+addEventHandler("onAssetUnLoad", root, function(assetType, assetName)
     print("Asset Unloaded: "..assetName.."("..assetType..")")
 end)
