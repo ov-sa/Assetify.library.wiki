@@ -1,3 +1,11 @@
+### ━ assetify.getAsset() (Client)
+##### @Objective: Fetches valid asset's data.
+```lua
+local cAsset, cData = assetify.getAsset()
+```
+
+---
+
 ### ━ assetify.isLoaded() (Client)
 ##### @Objective: Verifies whether the library is loaded and assets are downloaded.
 ```lua
