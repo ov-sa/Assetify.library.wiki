@@ -1,3 +1,11 @@
+### ━ assetify.getAssets() (Shared)
+##### @Objective: Fetches list of valid assets within a pack.
+```lua
+local packAssets = assetify.getAssets(assetType, assetName)
+```
+
+---
+
 ### ━ assetify.getAsset() (Shared)
 ##### @Objective: Fetches valid asset's datas.
 ```lua
