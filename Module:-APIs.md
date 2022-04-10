@@ -1,4 +1,4 @@
-### ━ assetify.getAsset() (Client)
+### ━ assetify.getAsset() (Shared)
 ##### @Objective: Fetches valid asset's datas.
 ```lua
 local cAsset, cData = assetify.getAsset(assetType, assetName)
