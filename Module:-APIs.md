@@ -54,6 +54,22 @@ local bool = assetify.unloadAsset(assetType, assetName)
 
 ---
 
+### ━ assetify.loadAnim() (Client)
+##### @Objective: Loads a valid animation asset on element.
+```lua
+local bool = assetify.loadAnim(element, assetName)
+```
+
+---
+
+### ━ assetify.unloadAnim() (Client)
+##### @Objective: Unloads a valid animation asset from element.
+```lua
+local bool = assetify.unloadAnim(element, assetName)
+```
+
+---
+
 ### ━ assetify.createDummy() (Client)
 ##### @Objective: Creates a dummy of a valid asset.
 ```lua
