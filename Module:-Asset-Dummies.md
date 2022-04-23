@@ -7,7 +7,8 @@
         position = {x = 0, y = 0, z = 0},
         rotation = {x = 0, y = 0, z = 0},
         dimension = 0,
-        interior = 0
+        interior = 0,
+        syncRate = 0
     }
     assetify.createDummy(yourAssetType, yourAssetName, dummyData)
     ```
