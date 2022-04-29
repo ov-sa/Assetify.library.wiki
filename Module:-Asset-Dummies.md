@@ -10,5 +10,5 @@
         interior = 0,
         syncRate = 0
     }
-    assetify.createDummy(yourAssetType, yourAssetName, dummyData)
+    assetify.createDummy(assetType, assetName, assetClump, clumpMaps, dummyData)
     ```
