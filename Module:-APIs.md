@@ -38,6 +38,14 @@ local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
 
 ---
 
+### ━ assetify.getAssetDep() (Client)
+##### @Objective: Fetches loaded asset's dependency.
+```lua
+local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
+```
+
+---
+
 ### ━ assetify.loadAsset() (Client)
 ##### @Objective: Loads a valid unloaded asset.
 ```lua
