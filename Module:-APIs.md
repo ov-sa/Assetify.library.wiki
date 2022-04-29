@@ -26,7 +26,7 @@ local isAssetifyLoaded = assetify.isLoaded()
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
 --Syntax 1: Retrieves specifically an asset's progress
-local cDownloaded, cBandwidth, cProgress= assetify.getProgress(assetType, assetName)
+local cDownloaded, cBandwidth, cProgress = assetify.getProgress(assetType, assetName)
 
 --Syntax 2: Retrieves overall library's total progress
 local cDownloaded, cBandwidth, cProgress = assetify.getProgress()
