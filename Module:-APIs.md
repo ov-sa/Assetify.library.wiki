@@ -1,3 +1,21 @@
+---
+
+### ━ assetify.isLoaded() (Shared)
+##### @Objective: Verifies whether the library is loaded and assets are downloaded.
+```lua
+local isAssetifyLoaded = assetify.isLoaded()
+```
+
+---
+
+### ━ assetify.isModuleLoaded() (Shared)
+##### @Objective: Verifies whether the library's modules are downloaded and loaded.
+```lua
+local isModuleLoaded = assetify.isModuleLoaded()
+```
+
+---
+
 ### ━ assetify.getAssets() (Shared)
 ##### @Objective: Fetches list of valid assets within a pack.
 ```lua
@@ -18,22 +36,6 @@ local cAsset, cData = assetify.getAsset(assetType, assetName)
 ##### @Objective: Fetches loaded asset's dependency.
 ```lua
 local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
-```
-
----
-
-### ━ assetify.isLoaded() (Client)
-##### @Objective: Verifies whether the library is loaded and assets are downloaded.
-```lua
-local isAssetifyLoaded = assetify.isLoaded()
-```
-
----
-
-### ━ assetify.isModuleLoaded() (Client)
-##### @Objective: Verifies whether the library's modules are downloaded and loaded.
-```lua
-local isModuleLoaded = assetify.isModuleLoaded()
 ```
 
 ---
