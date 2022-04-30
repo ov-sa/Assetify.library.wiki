@@ -52,10 +52,10 @@ local cDownloaded, cBandwidth, cProgress = assetify.getProgress(assetType, asset
 
 ---
 
-### ━ assetify.getID() (Client)
+### ━ assetify.getAssetID() (Client)
 ##### @Objective: Fetches loaded asset's model ID.
 ```lua
-local modelID = assetify.getID(assetType, assetName, assetClump)
+local modelID = assetify.getAssetID(assetType, assetName, assetClump)
 ```
 
 ---
