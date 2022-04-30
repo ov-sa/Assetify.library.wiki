@@ -14,6 +14,14 @@ local cAsset, cData = assetify.getAsset(assetType, assetName)
 
 ---
 
+### ━ assetify.getAssetDep() (Shared)
+##### @Objective: Fetches loaded asset's dependency.
+```lua
+local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
+```
+
+---
+
 ### ━ assetify.isLoaded() (Client)
 ##### @Objective: Verifies whether the library is loaded and assets are downloaded.
 ```lua
@@ -46,14 +54,6 @@ local modelID = assetify.getID(assetType, assetName, assetClump)
 ##### @Objective: Fetches valid asset's load state.
 ```lua
 local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
-```
-
----
-
-### ━ assetify.getAssetDep() (Client)
-##### @Objective: Fetches loaded asset's dependency.
-```lua
-local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
 ```
 
 ---
