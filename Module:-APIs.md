@@ -93,7 +93,7 @@ local bool = assetify.unloadAnim(element, assetName)
 ### ━ assetify.playSound() (Client)
 ##### @Objective: Plays a valid sound asset.
 ```lua
-local cSound = assetify.playSound(assetName, soundCategory, soundIndex, isLooped)
+local cSound = assetify.playSound(assetName, soundCategory, soundIndex, soundVolume, isLooped)
 ```
 
 ---
@@ -101,7 +101,7 @@ local cSound = assetify.playSound(assetName, soundCategory, soundIndex, isLooped
 ### ━ assetify.playSound3D() (Client)
 ##### @Objective: Plays a valid sound asset in 3D.
 ```lua
-local cSound = assetify.playSound3D(assetName, soundCategory, soundIndex, posX, posY, posZ, isLooped)
+local cSound = assetify.playSound3D(assetName, soundCategory, soundIndex, soundVolume, posX, posY, posZ, isLooped)
 ```
 
 ---
