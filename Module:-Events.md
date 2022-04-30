@@ -18,6 +18,16 @@ end)
 
 ---
 
+### ━ onAssetifyModuleLoad (Client)
+##### @Objective: Fired after library's modules are downloaded and loaded.
+```lua
+addEventHandler("onAssetifyModuleLoad ", root, function()
+    print("Assetify's modules successfully loaded")
+end)
+```
+
+---
+
 ### ━ onAssetLoad (Client)
 ##### @Objective: Fired when asset is loaded.
 ```lua
