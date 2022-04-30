@@ -13,7 +13,7 @@
     local boneData = {
         id = yourParentBoneIDHere,
         position = {x = 0, y = 0, z = 0},
-        rotation = {x = 0, y = 0, z = 0},
+        rotation = {x = 0, y = 0, z = 0, isRelative = true/false},
         syncRate = 0
     }
     ```
