@@ -18,7 +18,7 @@ end)
 
 ---
 
-### ━ onAssetifyModuleLoad (Client)
+### ━ onAssetifyModuleLoad (Shared)
 ##### @Objective: Fired after library's modules are downloaded and loaded.
 ```lua
 addEventHandler("onAssetifyModuleLoad ", root, function()
