@@ -33,7 +33,7 @@ local isAssetifyLoaded = assetify.isLoaded()
 ### ━ assetify.isModuleLoaded() (Client)
 ##### @Objective: Verifies whether the library's modules are downloaded and loaded.
 ```lua
-local isAssetifyModuleLoaded = assetify.isModuleLoaded()
+local isModuleLoaded = assetify.isModuleLoaded()
 ```
 
 ---
