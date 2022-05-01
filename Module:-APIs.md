@@ -56,6 +56,22 @@ local cBool = assetify.execOnModuleLoad(execFunc)
 
 ---
 
+### ━ assetify.scheduleExec.execOnLoad() (Shared)
+##### @Objective: Schedules the specified function to be fired as soon as the library gets loaded.
+```lua
+local cBool = assetify.scheduleExec.execOnLoad(execFunc)
+```
+
+---
+
+### ━ assetify.scheduleExec.execOnModuleLoad() (Shared)
+##### @Objective: Schedules the specified function to be fired as soon as the library's modules gets loaded.
+```lua
+local cBool = assetify.scheduleExec.execOnModuleLoad(execFunc)
+```
+
+---
+
 ### ━ assetify.getProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
