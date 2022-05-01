@@ -72,6 +72,14 @@ local cBool = assetify.scheduleExec.execOnModuleLoad(execFunc)
 
 ---
 
+### ━ assetify.loadModule() (Shared)
+##### @Objective: Loads modules of a valid asset.
+```lua
+local cBool = assetify.loadModule(assetName, moduleTypes)
+```
+
+---
+
 ### ━ assetify.getProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
