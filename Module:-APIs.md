@@ -162,6 +162,13 @@ local cShader = assetify.createShader(element, shaderCategory, shaderName, textu
 local bool = assetify.clearModel(modelID)
 ```
 
+---
+
+### ━ assetify.restoreModel() (Client)
+##### @Objective: Restores model's buffer and dict.
+```lua
+local bool = assetify.restoreModel(modelID)
+```
 
 ---
 
