@@ -148,6 +148,23 @@ local bool = assetify.unloadAnim(element, assetName)
 
 ---
 
+### ━ assetify.createShader() (Client)
+##### @Objective: Creates specified Assetify shader.
+```lua
+local bool = assetify.createShader(element, assetName)
+```
+
+---
+
+### ━ assetify.clearModel() (Client)
+##### @Objective: Clears model's buffer and dict.
+```lua
+local bool = assetify.clearModel(modelID)
+```
+
+
+---
+
 ### ━ assetify.playSound() (Client)
 ##### @Objective: Plays a valid sound asset.
 ```lua
