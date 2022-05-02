@@ -149,9 +149,9 @@ local bool = assetify.unloadAnim(element, assetName)
 ---
 
 ### ━ assetify.createShader() (Client)
-##### @Objective: Creates specified Assetify shader.
+##### @Objective: Creates a valid Assetify shader.
 ```lua
-local bool = assetify.createShader(element, assetName)
+local cShader = assetify.createShader(element, shaderCategory, shaderName, textureName, shaderTextures, shaderInputs, rwCache, shaderMaps, encryptKey, shaderPriority, shaderDistance)
 ```
 
 ---
