@@ -204,6 +204,14 @@ local bool = assetify.setElementAsset(element, assetType, assetName, assetClump,
 
 ---
 
+### ━ assetify.getElementAssetInfo() (Shared)
+##### @Objective: Retrieves element's asset details.
+```lua
+local assetType, assetName, assetClump, clumpMaps = assetify.setElementAsset(element)
+```
+
+---
+
 ### ━ assetify.setBoneAttach() (Shared)
 ##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
