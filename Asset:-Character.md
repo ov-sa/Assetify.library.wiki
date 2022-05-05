@@ -59,5 +59,5 @@
 * Use below mentioned API to set/change your ped/player's element model.
 * Use the API server side if you prefer them to be synced.
     ```lua
-    assetify.setElementAsset(yourPedElement, "yourCharacterName", "yourClumpName", "yourClumpMaps")
+    assetify.setElementAsset(yourPedElement, "yourAssetType", "yourAssetName", "yourClumpName", "yourClumpMaps")
     ```
