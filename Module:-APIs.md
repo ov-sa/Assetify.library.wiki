@@ -199,7 +199,7 @@ local dummyElement = assetify.createDummy(assetType, assetName, assetClump, clum
 ### ━ assetify.setElementAsset() (Shared)
 ##### @Objective: Updates element's asset.
 ```lua
-local bool = assetify.setElementAsset(element, assetName, assetClump, clumpMaps)
+local bool = assetify.setElementAsset(element, assetType, assetName, assetClump, clumpMaps)
 ```
 
 ---
