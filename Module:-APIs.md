@@ -191,7 +191,7 @@ local cSound = assetify.playSound3D(assetName, soundCategory, soundIndex, soundV
 ### ━ assetify.createDummy() (Client)
 ##### @Objective: Creates a dummy of a valid asset.
 ```lua
-local dummyElement = assetify.createDummy(assetType, assetName, assetClump, clumpMaps, dummyData)
+local cDummy = assetify.createDummy(assetType, assetName, assetClump, clumpMaps, dummyData)
 ```
 
 ---
