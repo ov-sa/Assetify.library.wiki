@@ -43,7 +43,7 @@ local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
 ### ━ assetify.execOnLoad() (Shared)
 ##### @Objective: Executes specified function as soon as the library gets loaded.
 ```lua
-local cBool = assetify.execOnLoad(execFunc)
+local bool = assetify.execOnLoad(execFunc)
 ```
 
 ---
@@ -51,7 +51,7 @@ local cBool = assetify.execOnLoad(execFunc)
 ### ━ assetify.execOnModuleLoad() (Shared)
 ##### @Objective: Executes specified function as soon as the library's modules gets loaded.
 ```lua
-local cBool = assetify.execOnModuleLoad(execFunc)
+local bool = assetify.execOnModuleLoad(execFunc)
 ```
 
 ---
@@ -59,7 +59,7 @@ local cBool = assetify.execOnModuleLoad(execFunc)
 ### ━ assetify.scheduleExec.execOnLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library gets loaded.
 ```lua
-local cBool = assetify.scheduleExec.execOnLoad(execFunc)
+local bool = assetify.scheduleExec.execOnLoad(execFunc)
 ```
 
 ---
@@ -67,7 +67,7 @@ local cBool = assetify.scheduleExec.execOnLoad(execFunc)
 ### ━ assetify.scheduleExec.execOnModuleLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library's modules gets loaded.
 ```lua
-local cBool = assetify.scheduleExec.execOnModuleLoad(execFunc)
+local bool = assetify.scheduleExec.execOnModuleLoad(execFunc)
 ```
 
 ---
@@ -75,7 +75,7 @@ local cBool = assetify.scheduleExec.execOnModuleLoad(execFunc)
 ### ━ assetify.scheduleExec.boot() (Shared)
 ##### @Objective: Boots up all scheduled executions.
 ```lua
-local cBool = assetify.scheduleExec.boot()
+local bool = assetify.scheduleExec.boot()
 ```
 
 ---
@@ -83,7 +83,7 @@ local cBool = assetify.scheduleExec.boot()
 ### ━ assetify.loadModule() (Shared)
 ##### @Objective: Loads modules of a valid asset.
 ```lua
-local cBool = assetify.loadModule(assetName, moduleTypes)
+local bool = assetify.loadModule(assetName, moduleTypes)
 ```
 
 ---
