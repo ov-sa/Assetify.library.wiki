@@ -207,7 +207,7 @@ local bool = assetify.setElementAsset(element, assetType, assetName, assetClump,
 ### ━ assetify.getElementAssetInfo() (Shared)
 ##### @Objective: Retrieves element's asset details.
 ```lua
-local assetType, assetName, assetClump, clumpMaps = assetify.setElementAsset(element)
+local assetType, assetName, assetClump, clumpMaps = assetify.getElementAssetInfo(element)
 ```
 
 ---
