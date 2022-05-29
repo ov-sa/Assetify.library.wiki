@@ -80,14 +80,6 @@ local bool = assetify.scheduleExec.boot()
 
 ---
 
-### ━ assetify.loadModule() (Shared)
-##### @Objective: Loads modules of a valid asset.
-```lua
-local bool = assetify.loadModule(assetName, moduleTypes)
-```
-
----
-
 ### ━ assetify.getProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
@@ -112,6 +104,14 @@ local modelID = assetify.getAssetID(assetType, assetName, assetClump)
 ##### @Objective: Fetches valid asset's load state.
 ```lua
 local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
+```
+
+---
+
+### ━ assetify.loadModule() (Shared)
+##### @Objective: Loads modules of a valid asset.
+```lua
+local bool = assetify.loadModule(assetName, moduleTypes)
 ```
 
 ---
