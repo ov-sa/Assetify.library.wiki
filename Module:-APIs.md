@@ -81,9 +81,25 @@ local bool = assetify.scheduleExec.boot()
 ---
 
 ### ━ assetify.renderer.isVirtualRendering() (Client)
-##### @Objective: Retrieves virtual rendering state.
+##### @Objective: Retrieves virtual renderering state.
 ```lua
 local bool = assetify.renderer.isVirtualRendering()
+```
+
+---
+
+### ━ assetify.renderer.setVirtualRendering() (Client)
+##### @Objective: Sets virtual renderering state.
+```lua
+local bool = assetify.renderer.setVirtualRendering(state)
+```
+
+---
+
+### ━ assetify.renderer.getVirtualSource() (Client)
+##### @Objective: Retrieves virtual source.
+```lua
+local cSource = assetify.renderer.getVirtualSource()
 ```
 
 ---
