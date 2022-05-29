@@ -108,14 +108,6 @@ local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
 
 ---
 
-### ━ assetify.loadModule() (Shared)
-##### @Objective: Loads modules of a valid asset.
-```lua
-local bool = assetify.loadModule(assetName, moduleTypes)
-```
-
----
-
 ### ━ assetify.loadAsset() (Client)
 ##### @Objective: Loads a valid unloaded asset.
 ```lua
@@ -128,6 +120,14 @@ local bool = assetify.loadAsset(assetType, assetName)
 ##### @Objective: Unloads a valid loaded asset.
 ```lua
 local bool = assetify.unloadAsset(assetType, assetName)
+```
+
+---
+
+### ━ assetify.loadModule() (Shared)
+##### @Objective: Loads modules of a valid asset.
+```lua
+local bool = assetify.loadModule(assetName, moduleTypes)
 ```
 
 ---
