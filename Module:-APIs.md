@@ -80,6 +80,14 @@ local bool = assetify.scheduleExec.boot()
 
 ---
 
+### ━ assetify.renderer.isVirtualRendering() (Client)
+##### @Objective: Retrieves virtual rendering state.
+```lua
+local bool = assetify.renderer.isVirtualRendering()
+```
+
+---
+
 ### ━ assetify.getProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
