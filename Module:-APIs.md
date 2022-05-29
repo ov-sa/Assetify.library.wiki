@@ -97,9 +97,33 @@ local bool = assetify.renderer.setVirtualRendering(state)
 ---
 
 ### ━ assetify.renderer.getVirtualSource() (Client)
-##### @Objective: Retrieves virtual source.
+##### @Objective: Fetches virtual source.
 ```lua
 local cSource = assetify.renderer.getVirtualSource()
+```
+
+---
+
+### ━ assetify.renderer.setTimeSync() (Client)
+##### @Objective: Sets time-sync state.
+```lua
+local bool = assetify.renderer.setTimeSync(state)
+```
+
+---
+
+### ━ assetify.renderer.setServerTick() (Client)
+##### @Objective: Syncs server's tick.
+```lua
+local bool = assetify.renderer.setServerTick(serverTick)
+```
+
+---
+
+### ━ assetify.renderer.setMinuteDuration() (Client)
+##### @Objective: Syncs minute duration.
+```lua
+local bool = assetify.renderer.setMinuteDuration(minuteDuration)
 ```
 
 ---
