@@ -136,6 +136,22 @@ local cLight = assetify.light.planar.create(lightType, lightData, shaderInputs)
 
 ---
 
+### ━ assetify.light.planar.setTexture() (Client)
+##### @Objective: Sets planar light's texture.
+```lua
+local bool = assetify.light.planar.setTexture(cLight, texture)
+```
+
+---
+
+### ━ assetify.light.planar.setColor() (Client)
+##### @Objective: Sets planar light's color.
+```lua
+local bool = assetify.light.planar.setColor(cLight, r, g, b, a)
+```
+
+---
+
 ### ━ assetify.getProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
