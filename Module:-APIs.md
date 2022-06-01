@@ -104,6 +104,14 @@ local cSource = assetify.renderer.getVirtualSource()
 
 ---
 
+### ━ assetify.renderer.getVirtualRTs() (Client)
+##### @Objective: Fetches virtual RTs.
+```lua
+local cSource = assetify.renderer.getVirtualRTs()
+```
+
+---
+
 ### ━ assetify.renderer.setTimeSync() (Client)
 ##### @Objective: Sets time-sync's state.
 ```lua
