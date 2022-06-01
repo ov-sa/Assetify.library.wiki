@@ -91,7 +91,7 @@ local bool = assetify.renderer.isVirtualRendering()
 ### ━ assetify.renderer.setVirtualRendering() (Client)
 ##### @Objective: Sets virtual rendering's state.
 ```lua
-local bool = assetify.renderer.setVirtualRendering(state)
+local bool = assetify.renderer.setVirtualRendering(state, rtModes)
 ```
 
 ---
