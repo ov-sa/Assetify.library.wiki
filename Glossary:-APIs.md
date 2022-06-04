@@ -268,7 +268,7 @@ local cSound = assetify.playSound3D(assetName, soundCategory, soundIndex, soundV
 
 ---
 
-### ━ assetify.createDummy() (Client) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Asset-Dummies)
+### ━ assetify.createDummy() (Client) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
 ##### @Objective: Creates a dummy of a valid asset.
 ```lua
 local cDummy = assetify.createDummy(assetType, assetName, assetClump, clumpMaps, dummyData)
@@ -292,7 +292,7 @@ local assetType, assetName, assetClump, clumpMaps = assetify.getElementAssetInfo
 
 ---
 
-### ━ assetify.setBoneAttach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Bone-Attachments)
+### ━ assetify.setBoneAttach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
 ##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
 local bool = assetify.setBoneAttach(element, parent, boneData)
@@ -300,7 +300,7 @@ local bool = assetify.setBoneAttach(element, parent, boneData)
 
 ---
 
-### ━ assetify.setBoneDetach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Bone-Attachments)
+### ━ assetify.setBoneDetach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
 ##### @Objective: Detaches an element from attached parent.
 ```lua
 local bool = assetify.setBoneDetach(element)
@@ -308,7 +308,7 @@ local bool = assetify.setBoneDetach(element)
 
 ---
 
-### ━ assetify.setBoneRefresh() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Bone-Attachments)
+### ━ assetify.setBoneRefresh() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
 ##### @Objective: Refreshes attached element's attachment datas.
 ```lua
 local bool = assetify.setBoneRefresh(element, boneData)
@@ -316,7 +316,7 @@ local bool = assetify.setBoneRefresh(element, boneData)
 
 ---
 
-### ━ assetify.clearBoneAttach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Bone-Attachments)
+### ━ assetify.clearBoneAttach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
 ##### @Objective: Clears element's/parent's bone attachments.
 ```lua
 local bool = assetify.clearBoneAttach(element)
