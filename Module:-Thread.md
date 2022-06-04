@@ -1,9 +1,21 @@
 ---
 
-### ━ thread:create(exec) (Shared)
+### ━ thread:isInstance() (Shared)
 ##### @Objective: Creates a new thread.
 ```lua
 local cThread = thread:create(exec)
+```
+
+---
+
+### ━ thread:create() (Shared)
+##### @Objective: Creates a new thread.
+```lua
+--Syntax #1:
+local cThread = thread:create(exec)
+
+--Syntax #2:
+local cThread = async(exec)
 ```
 
 ---
@@ -27,10 +39,10 @@ local bool = thread:pause()
 ### ━ thread:resume() (Shared)
 ##### @Objective: Resumes a paused thread.
 ```lua
---Syntax: 1
+--Syntax #1:
 local bool = self:resume()
 
---Syntax: 2
+--Syntax #2:
 local bool = self:resume({
 
 })
