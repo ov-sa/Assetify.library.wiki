@@ -1,4 +1,4 @@
-## ━ Valid Bone IDs
+## ━ Valid Bones
 
 * **Ped/Player** [🔗](https://wiki.multitheftauto.com/wiki/Bone_IDs)
     ```lua
