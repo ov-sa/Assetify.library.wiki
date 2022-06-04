@@ -13,4 +13,4 @@
     ```
 
 ## ━ APIs
-  - [assetify.createDummy](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifycreatedummy-client)
+  - [**assetify.createDummy**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifycreatedummy-client)
