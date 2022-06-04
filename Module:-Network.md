@@ -33,17 +33,41 @@ local cNetwork = network:fetch(name)
 
 ---
 
-### ━ network:on(exec) (Shared)
+### ━ network:on() (Shared)
 ##### @Objective: Subscribes a handler on a valid network.
 ```lua
---Note: Non callback networks can have multiple handlers attached while callback supports only 1 handler
+--Note: Non callback networks can have multiple handlers while callback supports only 1 handler
 local bool = self:on(exec)
 ```
 
 ---
 
-### ━ network:off(exec) (Shared)
+### ━ network:off() (Shared)
 ##### @Objective: Unsubscribes a subscribed handler from the network.
 ```lua
 local bool = self:off(exec)
+```
+
+---
+
+### ━ network:emit() (Shared)
+##### @Objective: Emits to a network.
+```lua
+--Syntax #1:
+local bool = network:emit(name, isRemote, args...)
+
+--Syntax #2:
+local bool = self:emit(args...)
+```
+
+---
+
+### ━ network:emitCallback() (Shared)
+##### @Objective: Emits to a network.
+```lua
+--Syntax #1:
+local bool = network:emitCallback(cThread, name, isRemote, args...)
+
+--Syntax #2:
+local bool = self:emit(cThread, args...)
 ```
