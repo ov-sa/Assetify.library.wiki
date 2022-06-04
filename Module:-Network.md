@@ -14,3 +14,11 @@ loadstring(exports.assetify_library:fetchNetworker())()
 ```lua
 local cNetwork = network:create(name, isCallback)
 ```
+
+---
+
+### ━ network:destroy() (Shared)
+##### @Objective: Destroys an existing network.
+```lua
+local bool = self:destroy()
+```
