@@ -22,3 +22,11 @@ local cNetwork = network:create(name, isCallback)
 ```lua
 local bool = self:destroy()
 ```
+
+---
+
+### ━ network:fetch() (Shared)
+##### @Objective: Fetches network from name.
+```lua
+local cNetwork = network:fetch(name)
+```
