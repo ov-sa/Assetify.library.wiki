@@ -1,4 +1,4 @@
-## ━ How to Import Threader?
+## ━ How to Import Module?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
