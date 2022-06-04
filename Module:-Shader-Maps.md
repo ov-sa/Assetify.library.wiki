@@ -59,4 +59,3 @@
         }
     }
     ```
-![image](https://user-images.githubusercontent.com/48655846/157406479-73c978f5-7cd7-4a76-bd68-8b1d385f171d.png)
