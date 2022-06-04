@@ -40,6 +40,14 @@ local bool = thread:pause()
 
 ---
 
+### ━ thread:status() (Shared)
+##### @Objective: Retrieves the status of a specified thread.
+```lua
+local status = self:status()
+```
+
+---
+
 ### ━ thread:resume() (Shared)
 ##### @Objective: Resumes a paused thread.
 ```lua
