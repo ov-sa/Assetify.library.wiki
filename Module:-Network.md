@@ -1,0 +1,16 @@
+## ━ How to Import Module?
+
+Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+
+```lua
+--Declare it globally only once
+loadstring(exports.assetify_library:fetchNetworker())()
+```
+
+---
+
+### ━ network:create() (Shared)
+##### @Objective: Creates a new network.
+```lua
+local cNetwork = network:create(name, isCallback)
+```
