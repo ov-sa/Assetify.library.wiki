@@ -30,3 +30,19 @@ local bool = self:destroy()
 ```lua
 local cNetwork = network:fetch(name)
 ```
+
+---
+
+### ━ network:on(exec) (Shared)
+##### @Objective: Subscribes a handler on a valid network.
+```lua
+local bool = self:on(exec)
+```
+
+---
+
+### ━ network:off(exec) (Shared)
+##### @Objective: Unsubscribes a subscribed handler from the network.
+```lua
+local bool = self:off(exec)
+```
