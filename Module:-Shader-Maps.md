@@ -1,5 +1,5 @@
 ## ━ How to setup clump maps?
-##### • Supported Asset-Packs: Character, Vehicle
+##### • Compatible Asset-Packs: Character, Vehicle
 
 1. Configure your shader-maps' `clump` config as below structured.
 2. All clump related shader-maps should be under `files/assets/assetType/assetName/map/clump/`.
