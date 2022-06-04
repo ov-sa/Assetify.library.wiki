@@ -57,6 +57,11 @@ Depends on your player's PC specifications. Control maps highly rely on just PS 
 
 ---
 
+### ━ Why have you built-in Bone Attachment module when there were many popular ones?
+None of them suits our level of optimization; We've carefully implemented our port with dynamically controllable sync rate to avoid overusing CPU %. Additionally its integrated w/ our custom streamer to boost performance which isn't provided by other libraries.
+
+---
+
 ### ━ What's the use of Thread module?
 Most importantly for `Async` operation when you've plenty of executions to be performed on some heavy data which would cause infinite loop termination normally. Essentially its also needed by Async/Await functionality provided within the same module.
 
