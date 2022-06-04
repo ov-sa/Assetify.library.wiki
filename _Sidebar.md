@@ -14,7 +14,15 @@
 
 ### ━ Assets
 
-- [Scene](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Scene)
-- [Character](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Character)
-- [Vehicle](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Vehicle)
-- [Weapon](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Weapon)
+- [Scene]
+  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Scene)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Scene)
+- [Character]
+  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Character)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Character)
+- [Vehicle]
+  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Vehicle)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Vehicle)
+- [Weapon]
+  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Weapon)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Weapon)
