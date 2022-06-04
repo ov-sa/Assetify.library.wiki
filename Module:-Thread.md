@@ -11,7 +11,7 @@ local cThread = thread:create(exec)
 ### ━ thread:destroy() (Shared)
 ##### @Objective: Destroys an existing thread.
 ```lua
-local bool = cThread:destroy()
+local bool = self:destroy()
 ```
 
 ---
@@ -28,10 +28,10 @@ local bool = thread:pause()
 ##### @Objective: Resumes a paused thread.
 ```lua
 --Syntax: 1
-local bool = cThread:resume()
+local bool = self:resume()
 
 --Syntax: 2
-local bool = cThread:resume({
+local bool = self:resume({
 
 })
 ```
@@ -42,7 +42,7 @@ local bool = cThread:resume({
 ##### @Objective: Pauses the current for specified duration.
 ```lua
 --Duration must in milliseconds
-local bool = cThread:sleep(duration)
+local bool = self:sleep(duration)
 ```
 
 ---
@@ -50,7 +50,7 @@ local bool = cThread:sleep(duration)
 ### ━ thread:await() (Shared)
 ##### @Objective: Pauses the current thread & awaits the exec to be resolved.
 ```lua
-local bool = cThread:await(exec)
+local bool = self:await(exec)
 ```
 
 ---
@@ -58,5 +58,5 @@ local bool = cThread:await(exec)
 ### ━ thread:resolve() (Shared)
 ##### @Objective: Explicitly resolves an awaiting thread.
 ```lua
-local bool = cThread:resolve(...)
+local bool = self:resolve(...)
 ```
