@@ -4,9 +4,9 @@
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Features
-- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Shader-Maps)
-- [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Asset-Dummies)
-- [Bone Attachments](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Bone-Attachments)
+- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Features:-Shader-Maps)
+- [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Features:-Asset-Dummies)
+- [Bone Attachments](https://github.com/ov-sa/Assetify-Library/wiki/Features:-Bone-Attachments)
 
 ### ━ Modules
 - [Thread](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Thread)
