@@ -1,9 +1,13 @@
 ---
 
 ### ━ thread:isInstance() (Shared)
-##### @Objective: Creates a new thread.
+##### @Objective: Verifies whether the entity is a thread.
 ```lua
-local cThread = thread:create(exec)
+--Syntax #1:
+local bool = thread:isInstance(self)
+
+--Syntax #2:
+local bool = self:isInstance()
 ```
 
 ---
