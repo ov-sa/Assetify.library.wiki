@@ -52,3 +52,11 @@ local bool = cThread:sleep(duration)
 ```lua
 local bool = cThread:await(exec)
 ```
+
+---
+
+### ━ thread:resolve() (Shared)
+##### @Objective: Explicitly resolves an awaiting thread.
+```lua
+local bool = cThread:resolve(...)
+```
