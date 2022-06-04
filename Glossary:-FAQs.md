@@ -58,7 +58,7 @@ Depends on your player's PC specifications. Control maps highly rely on just PS 
 ---
 
 ### ━ What's the use of Thread module?
-Most important for Async operation when you've plenty of executions to be performed on some heavy data which would cause infinite loop termination normally. Essentially its also needed by Async/Await functionality provided within the same module.
+Most importantly for `Async` operation when you've plenty of executions to be performed on some heavy data which would cause infinite loop termination normally. Essentially its also needed by Async/Await functionality provided within the same module.
 
 ---
 
