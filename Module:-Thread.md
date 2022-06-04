@@ -37,3 +37,18 @@ local bool = cThread:resume({
 ```
 
 ---
+
+### ━ thread:sleep() (Shared)
+##### @Objective: Pauses the current for specified duration.
+```lua
+--Duration must in milliseconds
+local bool = cThread:sleep(duration)
+```
+
+---
+
+### ━ thread:await() (Shared)
+##### @Objective: Pauses the current thread & awaits the exec to be resolved.
+```lua
+local bool = cThread:await(exec)
+```
