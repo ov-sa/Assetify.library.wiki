@@ -19,8 +19,8 @@
     ```
 
 ## ━ Bone APIs
-  - ### [assetify.setBoneAttach](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetboneattach-shared)
-  - ### [assetify.setBoneDetach](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetbonedetach-shared)
-  - ### [assetify.setBoneRefresh](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetbonerefresh-shared)
-  - ### [assetify.clearBoneAttach](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearboneattach-shared)
+  - [assetify.setBoneAttach](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetboneattach-shared)
+  - [assetify.setBoneDetach](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetbonedetach-shared)
+  - [assetify.setBoneRefresh](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetbonerefresh-shared)
+  - [assetify.clearBoneAttach](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearboneattach-shared)
 
