@@ -36,6 +36,7 @@ local cNetwork = network:fetch(name)
 ### ━ network:on(exec) (Shared)
 ##### @Objective: Subscribes a handler on a valid network.
 ```lua
+--Note: Non callback networks can have multiple handlers attached while callback supports only 1 handler
 local bool = self:on(exec)
 ```
 
