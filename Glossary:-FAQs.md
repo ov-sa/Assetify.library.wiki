@@ -54,3 +54,8 @@ We've built in model encoder. Use `encryptKey` asset property. For example:
 
 ### ━ Will control maps cause lag for some players?
 Depends on your player's PC specifications. Control maps highly rely on just PS which are lightweight enough. However if you still have issues you can use passive control mode which will generate once and bake them as lower resolution texture instead of realtime HD shader.
+
+---
+
+### ━ Is Assetify's Networker better than MTA's native ones?
+Yeah, creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` by MTA is slower inclusive of `call` which outperforms `exports` but isn't as per our taste. With our networking solution, you can ditch default events and exports.
