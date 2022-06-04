@@ -15,14 +15,14 @@
 ### ━ Assets
 
 - Scene
-  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Scene:-Confign)
-  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Scene:-Setup)
+  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Assets:-Scene:-Confign)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Assets:-Scene:-Setup)
 - Character
-  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Character:-Confign)
-  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Character:-Setup)
+  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Assets:-Character:-Confign)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Assets:-Character:-Setup)
 - Vehicle
-  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Vehicle:-Confign)
-  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Setup)
+  - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Assets:-Vehicle:-Confign)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Assets:-Vehicle:-Setup)
 - Weapon
   - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Weapon:-Confign)
-  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Setup)
+  - [Setup](https://github.com/ov-sa/Assetify-Library/wiki/Assets:-Weapon:-Setup)
