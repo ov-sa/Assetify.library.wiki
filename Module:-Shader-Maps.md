@@ -31,7 +31,6 @@
         }
     }
     ```
-![image](https://user-images.githubusercontent.com/48655846/157440912-19293791-7c71-49d4-9e58-97529cbeb8b6.png)
 
 ## ━ How to setup control/bump maps?
 ##### • Supported Asset-Packs: All
