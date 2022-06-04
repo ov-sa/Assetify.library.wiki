@@ -1,5 +1,5 @@
 ## ━ How to setup clump maps?
-##### • Compatible Asset-Packs: Character, Vehicle
+##### • Compatible Asset-Packs: All model related packs except `Scene`
 
 1. Configure your shader-maps' `clump` config as below structured.
 2. All clump related shader-maps should be under `files/assets/assetType/assetName/map/clump/`.
@@ -33,9 +33,9 @@
     ```
 
 ## ━ How to setup control/bump maps?
-##### • Supported Asset-Packs: All
+##### • Compatible Asset-Packs: All model related packs
 
-1. Configure your shader-maps' `control` sub config as below structured.
+1. Configure your shader-maps' `control` config as below structured.
 2. Incase if you are using multiple control maps per asset texture, layering follows the top->bottom direction.
 3. Its optional to use omit/use any channel you want to use per control [`red`, `green`, `blue`].
 4. Bump for specified channel/control should be attached under `bump`
