@@ -47,8 +47,10 @@ local bool = thread:pause()
 local bool = self:resume()
 
 --Syntax #2:
+--Note: Use this when you need to repeatedly resume a thread
 local bool = self:resume({
-
+    executions = 1 --Number of executions within a resume
+    frames = 100 --Number of frames to run the resume interval at
 })
 ```
 
