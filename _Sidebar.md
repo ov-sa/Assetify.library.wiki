@@ -1,7 +1,7 @@
 ### ━ Glossary
-- [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Module:-APIs)
-- [Events](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Events)
-- [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Module:-FAQs)
+- [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs)
+- [Events](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events)
+- [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Features
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Shader-Maps)
