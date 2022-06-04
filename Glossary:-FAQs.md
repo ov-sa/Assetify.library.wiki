@@ -57,5 +57,10 @@ Depends on your player's PC specifications. Control maps highly rely on just PS 
 
 ---
 
-### ━ Is Assetify's Networker better than MTA's native ones?
+### ━ What's the use of Thread module?
+Most important for Async operation when you've plenty of executions to be performed on some heavy data which would cause infinite loop termination normally. Essentially its also needed by Async/Await functionality provided within the same module.
+
+---
+
+### ━ Is Assetify's Network module better than MTA's native ones?
 Yeah, creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` by MTA is slower inclusive of `call` which outperforms `exports` but isn't as per our taste. With our networking solution, you can ditch default events and exports.
