@@ -139,7 +139,15 @@ local bool = assetify.renderer.setMinuteDuration(minuteDuration)
 ### ━ assetify.light.planar.create() (Client)
 ##### @Objective: Creates a planar light.
 ```lua
-local cLight = assetify.light.planar.create(lightType, lightData, shaderInputs, isScoped)
+local cLight = assetify.light.planar.create(lightType, lightData, shaderInputs, isScoped, isDefaultStreamer)
+```
+
+---
+
+### ━ assetify.light.planar.setResolution() (Client)
+##### @Objective: Sets planar light's resolution.
+```lua
+local bool = assetify.light.planar.setResolution(cLight, resolution)
 ```
 
 ---
