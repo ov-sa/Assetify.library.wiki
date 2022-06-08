@@ -19,8 +19,33 @@
     ```
 
 ## ━ APIs
-  - [**assetify.setBoneAttach**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetboneattach-shared) **(Shared)**
-  - [**assetify.setBoneDetach**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetbonedetach-shared) **(Shared)**
-  - [**assetify.setBoneRefresh**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifysetbonerefresh-shared) **(Shared)**
-  - [**assetify.clearBoneAttach**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearboneattach-shared) **(Shared)**
 
+### ━ assetify.setBoneAttach() (Shared)
+##### @Objective: Attaches an element to a valid parent's bone.
+```lua
+local bool = assetify.setBoneAttach(element, parent, boneData)
+```
+
+---
+
+### ━ assetify.setBoneDetach() (Shared)
+##### @Objective: Detaches an element from attached parent.
+```lua
+local bool = assetify.setBoneDetach(element)
+```
+
+---
+
+### ━ assetify.setBoneRefresh() (Shared)
+##### @Objective: Refreshes attached element's attachment datas.
+```lua
+local bool = assetify.setBoneRefresh(element, boneData)
+```
+
+---
+
+### ━ assetify.clearBoneAttach() (Shared)
+##### @Objective: Clears element's/parent's bone attachments.
+```lua
+local bool = assetify.clearBoneAttach(element)
+```
