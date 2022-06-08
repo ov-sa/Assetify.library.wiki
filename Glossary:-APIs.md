@@ -289,35 +289,3 @@ local bool = assetify.setElementAsset(element, assetType, assetName, assetClump,
 ```lua
 local assetType, assetName, assetClump, clumpMaps = assetify.getElementAssetInfo(element)
 ```
-
----
-
-### ━ assetify.setBoneAttach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
-##### @Objective: Attaches an element to a valid parent's bone.
-```lua
-local bool = assetify.setBoneAttach(element, parent, boneData)
-```
-
----
-
-### ━ assetify.setBoneDetach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
-##### @Objective: Detaches an element from attached parent.
-```lua
-local bool = assetify.setBoneDetach(element)
-```
-
----
-
-### ━ assetify.setBoneRefresh() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
-##### @Objective: Refreshes attached element's attachment datas.
-```lua
-local bool = assetify.setBoneRefresh(element, boneData)
-```
-
----
-
-### ━ assetify.clearBoneAttach() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
-##### @Objective: Clears element's/parent's bone attachments.
-```lua
-local bool = assetify.clearBoneAttach(element)
-```
