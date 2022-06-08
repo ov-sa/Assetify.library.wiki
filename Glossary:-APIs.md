@@ -4,7 +4,7 @@
 ### ━ assetify.isLoaded() (Shared)
 ##### @Objective: Verifies whether the library is loaded and assets are downloaded.
 ```lua
-local isAssetifyLoaded = assetify.isLoaded()
+local bool: state = assetify.isLoaded()
 ```
 
 ---
@@ -12,7 +12,7 @@ local isAssetifyLoaded = assetify.isLoaded()
 ### ━ assetify.isModuleLoaded() (Shared)
 ##### @Objective: Verifies whether the library's modules are downloaded and loaded.
 ```lua
-local isModuleLoaded = assetify.isModuleLoaded()
+local bool: state = assetify.isModuleLoaded()
 ```
 
 ---
@@ -20,7 +20,7 @@ local isModuleLoaded = assetify.isModuleLoaded()
 ### ━ assetify.getAssets() (Shared)
 ##### @Objective: Fetches list of valid assets within a pack.
 ```lua
-local packAssets = assetify.getAssets(
+local table/bool: packAssets = assetify.getAssets(
   string: assetType
 )
 ```
@@ -30,7 +30,7 @@ local packAssets = assetify.getAssets(
 ### ━ assetify.getAsset() (Shared)
 ##### @Objective: Fetches valid asset's datas.
 ```lua
-local cAsset, cData = assetify.getAsset(
+local table: cAsset, table: cData = assetify.getAsset(
   string: assetType,
   string: assetName
 )
@@ -41,7 +41,7 @@ local cAsset, cData = assetify.getAsset(
 ### ━ assetify.getAssetDep() (Shared)
 ##### @Objective: Fetches loaded asset's dependency.
 ```lua
-local cDep = assetify.getAssetDep(
+local table: cDep = assetify.getAssetDep(
   string: assetType,
   string: assetName,
   string: depType,
@@ -55,10 +55,10 @@ local cDep = assetify.getAssetDep(
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
 --Syntax 1: Retrieves overall library's total progress
-local cDownloaded, cBandwidth, cProgress = assetify.getProgress()
+local bool: cDownloaded, float: cBandwidth, float: cProgress = assetify.getProgress()
 
 --Syntax 2: Retrieves specifically an asset's progress
-local cDownloaded, cBandwidth, cProgress = assetify.getProgress(
+local bool: cDownloaded, float: cBandwidth, float: cProgress = assetify.getProgress(
   string: assetType,
   string: assetName
 )
@@ -69,7 +69,7 @@ local cDownloaded, cBandwidth, cProgress = assetify.getProgress(
 ### ━ assetify.getAssetID() (Client)
 ##### @Objective: Fetches loaded asset's model ID.
 ```lua
-local modelID = assetify.getAssetID(
+local int: modelID = assetify.getAssetID(
   string: assetType,
   string: assetName,
   string: assetClump
@@ -81,7 +81,7 @@ local modelID = assetify.getAssetID(
 ### ━ assetify.isAssetLoaded() (Client)
 ##### @Objective: Fetches valid asset's load state.
 ```lua
-local isAssetLoaded = assetify.isAssetLoaded(
+local bool: state = assetify.isAssetLoaded(
   string: assetType,
   string: assetName
 )
@@ -92,7 +92,7 @@ local isAssetLoaded = assetify.isAssetLoaded(
 ### ━ assetify.loadAsset() (Client)
 ##### @Objective: Loads a valid unloaded asset.
 ```lua
-local bool = assetify.loadAsset(
+local bool: result = assetify.loadAsset(
   string: assetType,
   string: assetName
 )
@@ -103,7 +103,7 @@ local bool = assetify.loadAsset(
 ### ━ assetify.unloadAsset() (Client)
 ##### @Objective: Unloads a valid loaded asset.
 ```lua
-local bool = assetify.unloadAsset(
+local bool: result = assetify.unloadAsset(
   string: assetType,
   string: assetName
 )
@@ -114,7 +114,7 @@ local bool = assetify.unloadAsset(
 ### ━ assetify.loadModule() (Shared)
 ##### @Objective: Loads modules of a valid asset.
 ```lua
-local bool = assetify.loadModule(
+local bool: result = assetify.loadModule(
   string: assetName,
   table: moduleTypes
 )
@@ -125,7 +125,7 @@ local bool = assetify.loadModule(
 ### ━ assetify.loadAnim() (Client)
 ##### @Objective: Loads a valid animation asset on element.
 ```lua
-local bool = assetify.loadAnim(
+local bool: result = assetify.loadAnim(
   element: element,
   string: assetName
 )
@@ -136,7 +136,7 @@ local bool = assetify.loadAnim(
 ### ━ assetify.unloadAnim() (Client)
 ##### @Objective: Unloads a valid animation asset from element.
 ```lua
-local bool = assetify.unloadAnim(
+local bool: result = assetify.unloadAnim(
   element: element,
   string: assetName
 )
@@ -147,7 +147,7 @@ local bool = assetify.unloadAnim(
 ### ━ assetify.createShader() (Client)
 ##### @Objective: Creates a valid Assetify shader.
 ```lua
-local cShader = assetify.createShader(
+local shader: cShader = assetify.createShader(
   element: element,
   string: shaderCategory,
   string: shaderName,
@@ -167,7 +167,7 @@ local cShader = assetify.createShader(
 ### ━ assetify.clearModel() (Client)
 ##### @Objective: Clears model's buffer and dict.
 ```lua
-local bool = assetify.clearModel(
+local bool: result = assetify.clearModel(
   int: modelID
 )
 ```
@@ -177,7 +177,7 @@ local bool = assetify.clearModel(
 ### ━ assetify.restoreModel() (Client)
 ##### @Objective: Restores model's buffer and dict.
 ```lua
-local bool = assetify.restoreModel(
+local bool: result = assetify.restoreModel(
  int: modelID
 )
 ```
@@ -187,7 +187,7 @@ local bool = assetify.restoreModel(
 ### ━ assetify.playSound() (Client)
 ##### @Objective: Plays a valid sound asset.
 ```lua
-local cSound = assetify.playSound(
+local sound: cSound = assetify.playSound(
   string: assetName,
   string: soundCategory,
   int: soundIndex,
@@ -201,7 +201,7 @@ local cSound = assetify.playSound(
 ### ━ assetify.playSound3D() (Client)
 ##### @Objective: Plays a valid sound asset in 3D.
 ```lua
-local cSound = assetify.playSound3D(
+local sound: cSound = assetify.playSound3D(
   string: assetName,
   string: soundCategory,
   int: soundIndex,
@@ -218,7 +218,7 @@ local cSound = assetify.playSound3D(
 ### ━ assetify.setElementAsset() (Shared)
 ##### @Objective: Updates element's asset.
 ```lua
-local bool = assetify.setElementAsset(
+local bool: result = assetify.setElementAsset(
   element: element,
   string: assetType,
   string: assetName,
@@ -232,7 +232,7 @@ local bool = assetify.setElementAsset(
 ### ━ assetify.getElementAssetInfo() (Shared)
 ##### @Objective: Retrieves element's asset details.
 ```lua
-local assetType, assetName, assetClump, clumpMaps = assetify.getElementAssetInfo(
+local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAssetInfo(
   element: element
 )
 ```
