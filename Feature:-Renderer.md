@@ -11,7 +11,10 @@ local bool: result = assetify.renderer.isVirtualRendering()
 ### ━ assetify.renderer.setVirtualRendering() (Client)
 ##### @Objective: Sets virtual rendering's state.
 ```lua
-local bool: result = assetify.renderer.setVirtualRendering(bool: state, table: rtModes)
+local bool: result = assetify.renderer.setVirtualRendering(
+  bool: state,
+  table: rtModes
+)
 ```
 
 ---
@@ -35,7 +38,9 @@ local table/bool: cVRTs = assetify.renderer.getVirtualRTs()
 ### ━ assetify.renderer.setTimeSync() (Client)
 ##### @Objective: Sets time-sync's state.
 ```lua
-local bool: result = assetify.renderer.setTimeSync(bool: state)
+local bool: result = assetify.renderer.setTimeSync(
+  bool: state
+)
 ```
 
 ---
@@ -43,7 +48,9 @@ local bool: result = assetify.renderer.setTimeSync(bool: state)
 ### ━ assetify.renderer.setServerTick() (Client)
 ##### @Objective: Syncs server's tick.
 ```lua
-local bool: result = assetify.renderer.setServerTick(float: tick)
+local bool: result = assetify.renderer.setServerTick(
+  float: tick
+)
 ```
 
 ---
@@ -51,5 +58,7 @@ local bool: result = assetify.renderer.setServerTick(float: tick)
 ### ━ assetify.renderer.setMinuteDuration() (Client)
 ##### @Objective: Syncs minute duration (Milliseconds in a minute).
 ```lua
-local bool: result = assetify.renderer.setMinuteDuration(float: duration)
+local bool: result = assetify.renderer.setMinuteDuration(
+  float: duration
+)
 ```
