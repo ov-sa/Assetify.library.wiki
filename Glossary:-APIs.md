@@ -276,14 +276,6 @@ local cSound = assetify.playSound3D(assetName, soundCategory, soundIndex, soundV
 
 ---
 
-### ━ assetify.createDummy() (Shared) [🔗](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
-##### @Objective: Creates a dummy of a valid asset.
-```lua
-local cDummy = assetify.createDummy(assetType, assetName, assetClump, clumpMaps, dummyData)
-```
-
----
-
 ### ━ assetify.setElementAsset() (Shared)
 ##### @Objective: Updates element's asset.
 ```lua
