@@ -20,7 +20,9 @@ local isModuleLoaded = assetify.isModuleLoaded()
 ### ━ assetify.getAssets() (Shared)
 ##### @Objective: Fetches list of valid assets within a pack.
 ```lua
-local packAssets = assetify.getAssets(assetType)
+local packAssets = assetify.getAssets(
+  string: assetType
+)
 ```
 
 ---
@@ -28,7 +30,10 @@ local packAssets = assetify.getAssets(assetType)
 ### ━ assetify.getAsset() (Shared)
 ##### @Objective: Fetches valid asset's datas.
 ```lua
-local cAsset, cData = assetify.getAsset(assetType, assetName)
+local cAsset, cData = assetify.getAsset(
+  string: assetType,
+  string: assetName
+)
 ```
 
 ---
@@ -36,7 +41,12 @@ local cAsset, cData = assetify.getAsset(assetType, assetName)
 ### ━ assetify.getAssetDep() (Shared)
 ##### @Objective: Fetches loaded asset's dependency.
 ```lua
-local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
+local cDep = assetify.getAssetDep(
+  string: assetType,
+  string: assetName,
+  string: depType,
+  index: depIndex
+)
 ```
 
 ---
@@ -48,7 +58,10 @@ local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
 local cDownloaded, cBandwidth, cProgress = assetify.getProgress()
 
 --Syntax 2: Retrieves specifically an asset's progress
-local cDownloaded, cBandwidth, cProgress = assetify.getProgress(assetType, assetName)
+local cDownloaded, cBandwidth, cProgress = assetify.getProgress(
+  string: assetType,
+  string: assetName
+)
 ```
 
 ---
@@ -56,7 +69,11 @@ local cDownloaded, cBandwidth, cProgress = assetify.getProgress(assetType, asset
 ### ━ assetify.getAssetID() (Client)
 ##### @Objective: Fetches loaded asset's model ID.
 ```lua
-local modelID = assetify.getAssetID(assetType, assetName, assetClump)
+local modelID = assetify.getAssetID(
+  string: assetType,
+  string: assetName,
+  string: assetClump
+)
 ```
 
 ---
@@ -64,7 +81,10 @@ local modelID = assetify.getAssetID(assetType, assetName, assetClump)
 ### ━ assetify.isAssetLoaded() (Client)
 ##### @Objective: Fetches valid asset's load state.
 ```lua
-local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
+local isAssetLoaded = assetify.isAssetLoaded(
+  string: assetType,
+  string: assetName
+)
 ```
 
 ---
@@ -72,7 +92,10 @@ local isAssetLoaded = assetify.isAssetLoaded(assetType, assetName)
 ### ━ assetify.loadAsset() (Client)
 ##### @Objective: Loads a valid unloaded asset.
 ```lua
-local bool = assetify.loadAsset(assetType, assetName)
+local bool = assetify.loadAsset(
+  string: assetType,
+  string: assetName
+)
 ```
 
 ---
@@ -80,7 +103,10 @@ local bool = assetify.loadAsset(assetType, assetName)
 ### ━ assetify.unloadAsset() (Client)
 ##### @Objective: Unloads a valid loaded asset.
 ```lua
-local bool = assetify.unloadAsset(assetType, assetName)
+local bool = assetify.unloadAsset(
+  string: assetType,
+  string: assetName
+)
 ```
 
 ---
@@ -88,7 +114,10 @@ local bool = assetify.unloadAsset(assetType, assetName)
 ### ━ assetify.loadModule() (Shared)
 ##### @Objective: Loads modules of a valid asset.
 ```lua
-local bool = assetify.loadModule(assetName, moduleTypes)
+local bool = assetify.loadModule(
+  string: assetName,
+  table: moduleTypes
+)
 ```
 
 ---
@@ -96,7 +125,10 @@ local bool = assetify.loadModule(assetName, moduleTypes)
 ### ━ assetify.loadAnim() (Client)
 ##### @Objective: Loads a valid animation asset on element.
 ```lua
-local bool = assetify.loadAnim(element, assetName)
+local bool = assetify.loadAnim(
+  element: element,
+  string: assetName
+)
 ```
 
 ---
@@ -104,7 +136,10 @@ local bool = assetify.loadAnim(element, assetName)
 ### ━ assetify.unloadAnim() (Client)
 ##### @Objective: Unloads a valid animation asset from element.
 ```lua
-local bool = assetify.unloadAnim(element, assetName)
+local bool = assetify.unloadAnim(
+  element: element,
+  string: assetName
+)
 ```
 
 ---
@@ -120,7 +155,9 @@ local cShader = assetify.createShader(element, shaderCategory, shaderName, textu
 ### ━ assetify.clearModel() (Client)
 ##### @Objective: Clears model's buffer and dict.
 ```lua
-local bool = assetify.clearModel(modelID)
+local bool = assetify.clearModel(
+  int: modelID
+)
 ```
 
 ---
@@ -128,7 +165,9 @@ local bool = assetify.clearModel(modelID)
 ### ━ assetify.restoreModel() (Client)
 ##### @Objective: Restores model's buffer and dict.
 ```lua
-local bool = assetify.restoreModel(modelID)
+local bool = assetify.restoreModel(
+ int: modelID
+)
 ```
 
 ---
