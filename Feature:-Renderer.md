@@ -1,7 +1,5 @@
 ## ━ APIs
 
----
-
 ### ━ assetify.renderer.isVirtualRendering() (Client)
 ##### @Objective: Retrieves virtual rendering's state.
 ```lua
