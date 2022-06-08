@@ -1,3 +1,6 @@
+> ### ⚠️ Disclaimer:
+> For Additional APIs, Refer our **Features** section 👉🏻 
+
 ---
 
 ### ━ assetify.isLoaded() (Shared)
