@@ -147,7 +147,19 @@ local bool = assetify.unloadAnim(
 ### ━ assetify.createShader() (Client)
 ##### @Objective: Creates a valid Assetify shader.
 ```lua
-local cShader = assetify.createShader(element, shaderCategory, shaderName, textureName, shaderTextures, shaderInputs, rwCache, shaderMaps, encryptKey, shaderPriority, shaderDistance)
+local cShader = assetify.createShader(
+  element: element,
+  string: shaderCategory,
+  string: shaderName,
+  string: textureName,
+  table: shaderTextures,
+  table: shaderInputs,
+  table: rwCache,
+  table: shaderMaps,
+  string: encryptKey,
+  int: shaderPriority,
+  float: shaderDistance
+)
 ```
 
 ---
@@ -175,7 +187,13 @@ local bool = assetify.restoreModel(
 ### ━ assetify.playSound() (Client)
 ##### @Objective: Plays a valid sound asset.
 ```lua
-local cSound = assetify.playSound(assetName, soundCategory, soundIndex, soundVolume, isLooped)
+local cSound = assetify.playSound(
+  string: assetName,
+  string: soundCategory,
+  int: soundIndex,
+  float: soundVolume,
+  bool: isLooped
+)
 ```
 
 ---
@@ -183,7 +201,16 @@ local cSound = assetify.playSound(assetName, soundCategory, soundIndex, soundVol
 ### ━ assetify.playSound3D() (Client)
 ##### @Objective: Plays a valid sound asset in 3D.
 ```lua
-local cSound = assetify.playSound3D(assetName, soundCategory, soundIndex, soundVolume, posX, posY, posZ, isLooped)
+local cSound = assetify.playSound3D(
+  string: assetName,
+  string: soundCategory,
+  int: soundIndex,
+  float: soundVolume,
+  float: posX,
+  float: posY,
+  float: posZ,
+  bool: isLooped
+)
 ```
 
 ---
@@ -191,7 +218,13 @@ local cSound = assetify.playSound3D(assetName, soundCategory, soundIndex, soundV
 ### ━ assetify.setElementAsset() (Shared)
 ##### @Objective: Updates element's asset.
 ```lua
-local bool = assetify.setElementAsset(element, assetType, assetName, assetClump, clumpMaps)
+local bool = assetify.setElementAsset(
+  element: element,
+  string: assetType,
+  string: assetName,
+  string: assetClump,
+  table: clumpMaps
+)
 ```
 
 ---
@@ -199,5 +232,7 @@ local bool = assetify.setElementAsset(element, assetType, assetName, assetClump,
 ### ━ assetify.getElementAssetInfo() (Shared)
 ##### @Objective: Retrieves element's asset details.
 ```lua
-local assetType, assetName, assetClump, clumpMaps = assetify.getElementAssetInfo(element)
+local assetType, assetName, assetClump, clumpMaps = assetify.getElementAssetInfo(
+  element: element
+)
 ```
