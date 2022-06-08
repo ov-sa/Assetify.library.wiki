@@ -43,7 +43,7 @@ local bool: result = assetify.renderer.setTimeSync(bool: state)
 ### ━ assetify.renderer.setServerTick() (Client)
 ##### @Objective: Syncs server's tick.
 ```lua
-local bool: result = assetify.renderer.setServerTick(float: serverTick)
+local bool: result = assetify.renderer.setServerTick(float: tick)
 ```
 
 ---
