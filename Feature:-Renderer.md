@@ -51,5 +51,5 @@ local bool: result = assetify.renderer.setServerTick(float: serverTick)
 ### ━ assetify.renderer.setMinuteDuration() (Client)
 ##### @Objective: Syncs minute duration (Milliseconds in a minute).
 ```lua
-local bool: result = assetify.renderer.setMinuteDuration(float: minuteDuration)
+local bool: result = assetify.renderer.setMinuteDuration(float: duration)
 ```
