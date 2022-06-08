@@ -12,7 +12,7 @@ loadstring(exports.assetify_library:fetchNetworker())()
 ### ━ network:create() (Shared)
 ##### @Objective: Creates a new network.
 ```lua
-local cNetwork = network:create(
+local network: cNetwork = network:create(
   string: name,
   bool: isCallback
 )
@@ -23,7 +23,7 @@ local cNetwork = network:create(
 ### ━ network:destroy() (Shared)
 ##### @Objective: Destroys an existing network.
 ```lua
-local bool = self:destroy()
+local bool: result = self:destroy()
 ```
 
 ---
@@ -31,7 +31,7 @@ local bool = self:destroy()
 ### ━ network:fetch() (Shared)
 ##### @Objective: Fetches network from name.
 ```lua
-local cNetwork = network:fetch(
+local network: cNetwork = network:fetch(
   string: name
 )
 ```
@@ -42,7 +42,7 @@ local cNetwork = network:fetch(
 ##### @Objective: Subscribes a handler on a valid network.
 ```lua
 --Note: Non callback networks can have multiple handlers while callback supports only 1 handler
-local bool = self:on(
+local bool: result = self:on(
   function: exec
 )
 ```
@@ -52,7 +52,7 @@ local bool = self:on(
 ### ━ network:off() (Shared)
 ##### @Objective: Unsubscribes a subscribed handler from the network.
 ```lua
-local bool = self:off(
+local bool: result = self:off(
   function: exec
 )
 ```
@@ -63,14 +63,14 @@ local bool = self:off(
 ##### @Objective: Emits to a network.
 ```lua
 --Syntax #1:
-local bool = network:emit(
+local bool: result = network:emit(
   string: name,
   bool: isRemote,
   ...
 )
 
 --Syntax #2:
-local bool = self:emit(...)
+local bool: result = self:emit(...)
 ```
 
 ---
@@ -79,7 +79,7 @@ local bool = self:emit(...)
 ##### @Objective: Emits to a network.
 ```lua
 --Syntax #1:
-local bool = network:emitCallback(
+local bool: result = network:emitCallback(
   thread: cThread,
   string: name,
   bool: isRemote,
@@ -87,7 +87,7 @@ local bool = network:emitCallback(
 )
 
 --Syntax #2:
-local bool = self:emit(
+local bool: result = self:emit(
   thread: cThread,
   ...
 )
