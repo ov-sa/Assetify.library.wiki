@@ -43,22 +43,6 @@ local cDep = assetify.getAssetDep(assetType, assetName, depType, depIndex)
 
 ---
 
-### ━ assetify.execOnLoad() (Shared)
-##### @Objective: Executes specified function as soon as the library gets loaded.
-```lua
-local bool = assetify.execOnLoad(execFunc)
-```
-
----
-
-### ━ assetify.execOnModuleLoad() (Shared)
-##### @Objective: Executes specified function as soon as the library's modules gets loaded.
-```lua
-local bool = assetify.execOnModuleLoad(execFunc)
-```
-
----
-
 ### ━ assetify.getProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
