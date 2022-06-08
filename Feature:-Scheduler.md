@@ -3,7 +3,9 @@
 ### ━ assetify.scheduleExec.execOnLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library gets loaded.
 ```lua
-local bool: result = assetify.scheduleExec.execOnLoad(function: execFunc)
+local bool: result = assetify.scheduleExec.execOnLoad(
+  function: execFunc
+)
 ```
 
 ---
@@ -11,7 +13,9 @@ local bool: result = assetify.scheduleExec.execOnLoad(function: execFunc)
 ### ━ assetify.scheduleExec.execOnModuleLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library's modules gets loaded.
 ```lua
-local bool: result = assetify.scheduleExec.execOnModuleLoad(function: execFunc)
+local bool: result = assetify.scheduleExec.execOnModuleLoad(
+  function: execFunc
+)
 ```
 
 ---
