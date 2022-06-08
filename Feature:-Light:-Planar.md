@@ -3,7 +3,13 @@
 ### ━ assetify.light.planar.create() (Client)
 ##### @Objective: Creates a planar light.
 ```lua
-local light: cLight = assetify.light.planar.create(string: lightType, table: lightData, table: shaderInputs, bool: isScoped, bool: isDefaultStreamer)
+local light: cLight = assetify.light.planar.create(
+  string: lightType,
+  table: lightData,
+  table: shaderInputs,
+  bool: isScoped,
+  bool: isDefaultStreamer
+)
 ```
 
 ---
@@ -11,7 +17,10 @@ local light: cLight = assetify.light.planar.create(string: lightType, table: lig
 ### ━ assetify.light.planar.setResolution() (Client)
 ##### @Objective: Sets planar light's resolution.
 ```lua
-local bool: result = assetify.light.planar.setResolution(light: cLight, float: resolution)
+local bool: result = assetify.light.planar.setResolution(
+  light: cLight,
+  float: resolution
+)
 ```
 
 ---
@@ -19,7 +28,10 @@ local bool: result = assetify.light.planar.setResolution(light: cLight, float: r
 ### ━ assetify.light.planar.setTexture() (Client)
 ##### @Objective: Sets planar light's texture.
 ```lua
-local bool: result = assetify.light.planar.setTexture(light: cLight, element: texture)
+local bool: result = assetify.light.planar.setTexture(
+  light: cLight,
+  element: texture
+)
 ```
 
 ---
@@ -27,5 +39,11 @@ local bool: result = assetify.light.planar.setTexture(light: cLight, element: te
 ### ━ assetify.light.planar.setColor() (Client)
 ##### @Objective: Sets planar light's color.
 ```lua
-local bool: result = assetify.light.planar.setColor(light: cLight, int: r, int: g, int: b, int: a)
+local bool: result = assetify.light.planar.setColor(
+  light: cLight,
+  int: r,
+  int: g,
+  int: b,
+  int: a
+)
 ```
