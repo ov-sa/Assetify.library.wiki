@@ -22,7 +22,7 @@ local bool: result = assetify.renderer.setVirtualRendering(
 ### ━ assetify.renderer.getVirtualSource() (Client)
 ##### @Objective: Fetches virtual source.
 ```lua
-local element/bool: cSource = assetify.renderer.getVirtualSource()
+local element: cSource = assetify.renderer.getVirtualSource()
 ```
 
 ---
@@ -30,7 +30,7 @@ local element/bool: cSource = assetify.renderer.getVirtualSource()
 ### ━ assetify.renderer.getVirtualRTs() (Client)
 ##### @Objective: Fetches virtual RTs.
 ```lua
-local table/bool: cVRTs = assetify.renderer.getVirtualRTs()
+local table: cVRTs = assetify.renderer.getVirtualRTs()
 ```
 
 ---
