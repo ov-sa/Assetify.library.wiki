@@ -9,6 +9,8 @@
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
 - [Bone Attachments](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
+- Lights
+  - [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
 
 ### ━ Modules
 - [Thread](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Thread)
