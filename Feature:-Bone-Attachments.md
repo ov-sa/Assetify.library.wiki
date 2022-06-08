@@ -23,7 +23,11 @@
 ### ━ assetify.setBoneAttach() (Shared)
 ##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
-local bool: result = assetify.setBoneAttach(element: element, element: parent, table: boneData)
+local bool: result = assetify.setBoneAttach(
+  element: element,
+  element: parent,
+  table: boneData
+)
 ```
 
 ---
@@ -31,7 +35,9 @@ local bool: result = assetify.setBoneAttach(element: element, element: parent, t
 ### ━ assetify.setBoneDetach() (Shared)
 ##### @Objective: Detaches an element from attached parent.
 ```lua
-local bool: result = assetify.setBoneDetach(element: element)
+local bool: result = assetify.setBoneDetach(
+  element: element
+)
 ```
 
 ---
@@ -39,7 +45,10 @@ local bool: result = assetify.setBoneDetach(element: element)
 ### ━ assetify.setBoneRefresh() (Shared)
 ##### @Objective: Refreshes attached element's attachment datas.
 ```lua
-local bool: result = assetify.setBoneRefresh(element: element, table: boneData)
+local bool: result = assetify.setBoneRefresh(
+  element: element,
+  table: boneData
+)
 ```
 
 ---
@@ -47,5 +56,7 @@ local bool: result = assetify.setBoneRefresh(element: element, table: boneData)
 ### ━ assetify.clearBoneAttach() (Shared)
 ##### @Objective: Clears element's/parent's bone attachments.
 ```lua
-local bool: result = assetify.clearBoneAttach(element: element)
+local bool: result = assetify.clearBoneAttach(
+  element: element
+)
 ```
