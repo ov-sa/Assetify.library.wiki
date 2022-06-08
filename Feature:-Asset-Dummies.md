@@ -17,5 +17,11 @@
 ### ━ assetify.createDummy() (Shared)
 ##### @Objective: Creates a dummy of a valid asset.
 ```lua
-local element: cDummy = assetify.createDummy(string: assetType, string: assetName, string: assetClump, table: clumpMaps, table: dummyData)
+local element: cDummy = assetify.createDummy(
+  string: assetType,
+  string: assetName,
+  string: assetClump,
+  table: clumpMaps,
+  table: dummyData
+)
 ```
