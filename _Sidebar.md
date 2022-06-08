@@ -4,6 +4,7 @@
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Features
+- [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Renderer)
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
 - [Bone Attachments](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
