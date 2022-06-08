@@ -13,7 +13,6 @@
     ```
 
 ## ━ APIs
----
 
 ### ━ assetify.createDummy() (Shared)
 ##### @Objective: Creates a dummy of a valid asset.
