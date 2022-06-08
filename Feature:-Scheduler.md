@@ -1,5 +1,25 @@
 ## ━ APIs
 
+### ━ assetify.execOnLoad() (Shared)
+##### @Objective: Executes specified function as soon as the library gets loaded.
+```lua
+local bool: result = assetify.execOnLoad(
+  function: execFunc
+)
+```
+
+---
+
+### ━ assetify.execOnModuleLoad() (Shared)
+##### @Objective: Executes specified function as soon as the library's modules gets loaded.
+```lua
+local bool: result = assetify.execOnModuleLoad(
+  function: execFunc
+)
+```
+
+---
+
 ### ━ assetify.scheduleExec.execOnLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library gets loaded.
 ```lua
