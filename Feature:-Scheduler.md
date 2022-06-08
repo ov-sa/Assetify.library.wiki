@@ -1,3 +1,4 @@
+## ━ APIs
 
 ### ━ assetify.scheduleExec.execOnLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library gets loaded.
