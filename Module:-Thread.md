@@ -13,7 +13,9 @@ loadstring(exports.assetify_library:fetchThreader())()
 ##### @Objective: Verifies whether the entity is a thread.
 ```lua
 --Syntax #1:
-local bool = thread:isInstance(self)
+local bool = thread:isInstance(
+  thread: self
+)
 
 --Syntax #2:
 local bool = self:isInstance()
@@ -25,10 +27,14 @@ local bool = self:isInstance()
 ##### @Objective: Creates a new thread.
 ```lua
 --Syntax #1:
-local cThread = thread:create(exec)
+local cThread = thread:create(
+  function: exec
+)
 
 --Syntax #2:
-local cThread = async(exec)
+local cThread = async(
+  function: exec
+)
 ```
 
 ---
@@ -77,7 +83,9 @@ local bool = self:resume({
 ##### @Objective: Pauses the current for specified duration.
 ```lua
 --Duration must in milliseconds
-local bool = self:sleep(duration)
+local bool = self:sleep(
+  int: duration
+)
 ```
 
 ---
@@ -85,7 +93,9 @@ local bool = self:sleep(duration)
 ### ━ thread:await() (Shared)
 ##### @Objective: Pauses the current thread & awaits the exec to be resolved.
 ```lua
-local bool = self:await(exec)
+local bool = self:await(
+  function: exec
+)
 ```
 
 ---
