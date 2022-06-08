@@ -20,7 +20,7 @@ local bool: state = assetify.isModuleLoaded()
 ### ━ assetify.getAssets() (Shared)
 ##### @Objective: Fetches list of valid assets within a pack.
 ```lua
-local table/bool: packAssets = assetify.getAssets(
+local table: packAssets = assetify.getAssets(
   string: assetType
 )
 ```
