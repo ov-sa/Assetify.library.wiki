@@ -7,9 +7,9 @@
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler)
 - [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Renderer)
 - [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Syncer)
+- [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
-- [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
 - Lights
   - [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
 
