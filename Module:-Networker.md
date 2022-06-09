@@ -84,7 +84,7 @@ local bool: result = network:emit(
   string: name,
   bool: isRemote,
   bool: isLatent,
-  player: isReciever,
+  player: isReceiver,
   ...
 )
 
@@ -121,7 +121,7 @@ local bool: result = network:emitCallback(
   string: name,
   bool: isRemote,
   bool: isLatent,
-  player: isReciever,
+  player: isReceiver,
   ...
 )
 
