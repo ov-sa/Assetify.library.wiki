@@ -13,48 +13,48 @@ loadstring(exports.assetify_library:import("scheduler"))()
 
 ## ━ APIs
 
-### ━ assetify.execOnLoad() (Shared)
+### ━ assetify.scheduler.execOnLoad() (Shared)
 ##### @Objective: Executes specified function as soon as the library gets loaded.
 ```lua
-local bool: result = assetify.execOnLoad(
+local bool: result = assetify.scheduler.execOnLoad(
   function: execFunc
 )
 ```
 
 ---
 
-### ━ assetify.execOnModuleLoad() (Shared)
+### ━ assetify.scheduler.execOnModuleLoad() (Shared)
 ##### @Objective: Executes specified function as soon as the library's modules gets loaded.
 ```lua
-local bool: result = assetify.execOnModuleLoad(
+local bool: result = assetify.scheduler.execOnModuleLoad(
   function: execFunc
 )
 ```
 
 ---
 
-### ━ assetify.scheduleExec.execOnLoad() (Shared)
+### ━ assetify.scheduler.execOnLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library gets loaded.
 ```lua
-local bool: result = assetify.scheduleExec.execOnLoad(
+local bool: result = assetify.scheduler.execOnLoad(
   function: execFunc
 )
 ```
 
 ---
 
-### ━ assetify.scheduleExec.execOnModuleLoad() (Shared)
+### ━ assetify.scheduler.execOnModuleLoad() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library's modules gets loaded.
 ```lua
-local bool: result = assetify.scheduleExec.execOnModuleLoad(
+local bool: result = assetify.scheduler.execOnModuleLoad(
   function: execFunc
 )
 ```
 
 ---
 
-### ━ assetify.scheduleExec.boot() (Shared)
+### ━ assetify.scheduler.boot() (Shared)
 ##### @Objective: Boots up all scheduled executions.
 ```lua
-local bool: result = assetify.scheduleExec.boot()
+local bool: result = assetify.scheduler.boot()
 ```
