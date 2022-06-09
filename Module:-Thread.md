@@ -1,3 +1,7 @@
+## ━ What's the Objective?
+
+Most importantly for `Async` operation when you've plenty of executions to be performed on some heavy data which would cause infinite loop termination normally. Essentially its also needed by Async/Await functionality provided by the same module.
+
 ## ━ How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
