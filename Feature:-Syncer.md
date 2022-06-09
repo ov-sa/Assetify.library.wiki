@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Assetify offers built-in Global & Element Data syncers. You can use these features out of the box, they function based on table buffer & are cross resource! Not to mention MTA's `setElementData` & `getElementData` APIs are **Trash** 🗑️
+Assetify offers built-in Global & Element Data syncers. You can use these features out of the box, they function based on table buffer & are cross resource! Not to mention MTA's `setElementData` & `getElementData` APIs are **TRASH** 🗑️
 
 ## ━ How to Import?
 
