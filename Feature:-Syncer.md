@@ -11,10 +11,10 @@ loadstring(exports.assetify_library:import("syncer"))()
 > ### ⚠️ Disclaimer:
 > **Client-Side setters aren't auto synced to server**
 
-### ━ assetify.setGlobalData() (Shared)
+### ━ assetify.syncer.setGlobalData() (Shared)
 ##### @Objective: Sets a global data's value.
 ```lua
-local bool: result = assetify.setGlobalData(
+local bool: result = assetify.syncer.setGlobalData(
   string: data,
   ~: value
 )
@@ -22,20 +22,20 @@ local bool: result = assetify.setGlobalData(
 
 ---
 
-### ━ assetify.getGlobalData() (Shared)
+### ━ assetify.syncer.getGlobalData() (Shared)
 ##### @Objective: Retrieves specified global data's value.
 ```lua
-local bool: result = assetify.getGlobalData(
+local bool: result = assetify.syncer.getGlobalData(
   string: data
 )
 ```
 
 ---
 
-### ━ assetify.setEntityData() (Shared)
+### ━ assetify.syncer.setEntityData() (Shared)
 ##### @Objective: Sets a element's data's value.
 ```lua
-local bool: result = assetify.setEntityData(
+local bool: result = assetify.syncer.setEntityData(
   element: element,
   string: data,
   ~: value
@@ -44,10 +44,10 @@ local bool: result = assetify.setEntityData(
 
 ---
 
-### ━ assetify.getEntityData() (Shared)
+### ━ assetify.syncer.getEntityData() (Shared)
 ##### @Objective: Retrieves specified element's data's value.
 ```lua
-local bool: result = assetify.getEntityData(
+local bool: result = assetify.syncer.getEntityData(
   element: element,
   string: data
 )
