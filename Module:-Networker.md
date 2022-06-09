@@ -60,7 +60,7 @@ local bool: result = self:off(
 ---
 
 ### ━ network:emit() (Shared)
-##### @Objective: Emits to a network and awaits for its result.
+##### @Objective: Emits to a network.
 ```lua
 --Syntax #1:
 
@@ -96,7 +96,7 @@ local bool: result = self:emit(...)
 ---
 
 ### ━ network:emitCallback() (Shared)
-##### @Objective: Emits to a network.
+##### @Objective: Emits to a network and awaits for its result.
 ```lua
 --Syntax #1:
 
