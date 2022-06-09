@@ -1,3 +1,7 @@
+## ━ What's the Objective?
+
+Dummies are used to static clones of pre-existing assets, which could be useful mainly for the purpose of custom mapping. Dummies are integrated w/ custom streamer to provide better FPS.
+
 ## ━ Usage
 
 1. Pick your desired asset based on based which the dummy should be created.
