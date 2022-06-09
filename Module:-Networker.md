@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` provided by MTA is slower inclusive of `call` which outperforms `exports` but isn't asper our taste. With our networking solution, you can ditch default events and exports & use await/callbacks lllrly as on FiveM. We had to do this for our vEngine implementation.
+Creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` provided by MTA is slower inclusive of `call` which outperforms `exports` but isn't asper our taste. With our networking solution, you can ditch default events and exports & use await/callbacks lllrly as on FiveM. Beyond that we had to do this primarily for our vEngine's network implementation.
 
 ## ━ How to Import?
 
