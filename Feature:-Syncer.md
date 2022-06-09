@@ -1,3 +1,7 @@
+## ━ What's the Objective?
+
+Assetify offers built-in Global & Element Data syncers. You can use these features out of the box, they function based on table buffer & are cross resource! Not to mention MTA's `setElementData` & `getElementData` APIs are **Trash** 🗑️
+
 ## ━ How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
