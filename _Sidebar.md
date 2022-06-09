@@ -14,8 +14,8 @@
   - [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
 
 ### ━ Modules
-- [Thread](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Thread)
-- [Network](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Network)
+- [Threader](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Threader)
+- [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Networker)
 
 ### ━ Assets
 
