@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Often times handlers have to be executed at specific period; For instance, you may want to perform some special task right after Assetify's library or modules are loaded/unloaded etc Or you may simply want to schedule the handlers and boot them all together at your own specific period for some special purpose. Exactly why `scheduler` exists!
+Often times handlers have to be executed at specific period; For instance, you may want to perform some special task right after Assetify's library or modules are loaded/unloaded etc or you may simply want to schedule the handlers and boot them all together at your own specific period for some special purpose. Exactly why `scheduler` exists!
 
 ## ━ How to Import?
 
