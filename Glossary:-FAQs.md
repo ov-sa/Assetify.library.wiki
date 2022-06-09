@@ -56,8 +56,3 @@ We've built in model encoder. Use `encryptKey` asset property. For example:
 
 ### ━ Will control maps cause lag for some players?
 Depends on your player's PC specifications. Control maps highly rely on just PS which are lightweight enough. However if you still have issues you can use passive control mode which will generate once and bake them as lower resolution texture instead of realtime HD shader.
-
----
-
-### ━ Why have you built-in Bone Attachment module when there were many popular ones?
-None of them suits our level of optimization; We've carefully implemented our port with dynamically controllable sync rate to avoid overusing CPU %. Additionally its integrated w/ our custom streamer to boost performance which isn't provided by other libraries.
