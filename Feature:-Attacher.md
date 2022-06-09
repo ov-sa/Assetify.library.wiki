@@ -1,3 +1,7 @@
+## ━ What's the Objective?
+
+None of public 3rd party bone-attachment resources meets/suits our criteria of optimization; We've carefully implemented our port with dynamically controllable sync rate to avoid overusing CPU %. Moreover, Its integrated w/ our custom streamer to boost performance which none of those public ones provide 🤷‍♀️
+
 ## ━ How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
