@@ -1,6 +1,6 @@
 ## ━ APIs
 > ### ⚠️ Disclaimer:
-> **Use these APIs client-side won't auto sync to server** 👉🏻 
+> **Use these APIs client-side won't auto sync to server**
 
 ### ━ assetify.setGlobalData() (Shared)
 ##### @Objective: Sets a global data's value.
