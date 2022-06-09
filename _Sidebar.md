@@ -4,8 +4,8 @@
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Features
-- [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Renderer)
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler)
+- [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Renderer)
 - [Synced Datas](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Synced-Datas)
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
