@@ -45,7 +45,8 @@ local ~: cDep = assetify.getAssetDep(
   string: assetType,
   string: assetName,
   string: depType,
-  index: depIndex
+  ~: depIndex,
+  ~: depSubIndex
 )
 ```
 
