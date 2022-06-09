@@ -20,7 +20,7 @@ local isAssetifyLoaded = assetify.isLoaded()
 ```
 Otherwise you can schedule a handler to be fired on the client-side when the library is loaded successfully as indicated below:
 ```lua
-assetify.execOnLoad(function()
+assetify.scheduler.execOnLoad(function()
     print("Assetify successfully loaded")
 end)
 ```
