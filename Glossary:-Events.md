@@ -33,7 +33,7 @@ end)
 ### ━ onAssetLoad (Client)
 ##### @Objective: Fired when asset is loaded.
 ```lua
-addEventHandler("onAssetLoad", root, function(assetType, assetName)
+network:fetch("Assetify:onLoad"):on(function(assetType, assetName)
     print("Asset Loaded: "..assetName.."("..assetType..")")
 end)
 ```
@@ -43,6 +43,6 @@ end)
 ### ━ onAssetUnLoad (Client)
 ##### @Objective: Fired when asset is unloaded.
 ```lua
-addEventHandler("onAssetUnLoad", root, function(assetType, assetName)
+network:fetch("Assetify:onUnload"):on(function(assetType, assetName)
     print("Asset Unloaded: "..assetName.."("..assetType..")")
 end)
