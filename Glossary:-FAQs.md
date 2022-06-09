@@ -18,7 +18,7 @@ You can track using using our below mentioned API on client side:
 ```lua
 local isAssetifyLoaded = assetify.isLoaded()
 ```
-Otherwise you can schedule via `scheduler` to be fired on the client-side when the library is loaded successfully as indicated below:
+Otherwise you can schedule a handler via `scheduler` to be fired on the client-side when the library is loaded successfully as indicated below:
 ```lua
 assetify.scheduler.execOnLoad(function()
     print("Assetify successfully loaded")
