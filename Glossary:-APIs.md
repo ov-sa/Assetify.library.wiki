@@ -164,6 +164,22 @@ local shader: cShader = assetify.createShader(
 
 ---
 
+### ━ assetify.clearWorld() (Client)
+##### @Objective: Clears default environment.
+```lua
+local bool: result = assetify.clearWorld()
+```
+
+---
+
+### ━ assetify.restoreWorld() (Client)
+##### @Objective: Restores default environment.
+```lua
+local bool: result = assetify.restoreWorld()
+```
+
+---
+
 ### ━ assetify.clearModel() (Client)
 ##### @Objective: Clears model's buffer and dict.
 ```lua
