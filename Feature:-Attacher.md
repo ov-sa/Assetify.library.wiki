@@ -25,9 +25,9 @@ loadstring(exports.assetify_library:import("attacher"))()
     ```lua
     local boneData = {
         id = yourParentBoneIDHere,
-        position = {x = 0, y = 0, z = 0},
-        rotation = {x = 0, y = 0, z = 0, isRelative = false},
-        syncRate = 0 --Higher the sync rate, better the FPS (Use it wisely for example dynamically controlling depending distance of remote players from client)
+        position = {x = 0, y = 0, z = 0}, --(Optional)
+        rotation = {x = 0, y = 0, z = 0, isRelative = false}, --(Optional)
+        syncRate = 0 --(Optional) Higher the sync rate, better the FPS (Use it wisely for example dynamically controlling depending distance of remote players from client)
     }
     ```
 
