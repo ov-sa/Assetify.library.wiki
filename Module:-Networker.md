@@ -60,7 +60,7 @@ local bool: result = self:off(
 ---
 
 ### ━ network:emit() (Shared)
-##### @Objective: Emits to a network.
+##### @Objective: Emits to a network and awaits for its result.
 ```lua
 --Syntax #1:
 
