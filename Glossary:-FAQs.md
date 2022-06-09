@@ -59,8 +59,3 @@ Depends on your player's PC specifications. Control maps highly rely on just PS 
 
 ### ━ Why have you built-in Bone Attachment module when there were many popular ones?
 None of them suits our level of optimization; We've carefully implemented our port with dynamically controllable sync rate to avoid overusing CPU %. Additionally its integrated w/ our custom streamer to boost performance which isn't provided by other libraries.
-
----
-
-### ━ Is Assetify's Network module better than MTA's native ones?
-Yeah, creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` provided by MTA is slower inclusive of `call` which outperforms `exports` but isn't as per our taste. With our networking solution, you can ditch default events and exports.
