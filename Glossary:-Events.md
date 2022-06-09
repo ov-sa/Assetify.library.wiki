@@ -1,7 +1,7 @@
 ### ━ onAssetifyLoad (Shared)
 ##### @Objective: Fired after library gets loaded and asset are downloaded.
 ```lua
-addEventHandler("onAssetifyLoad", root, function()
+network:fetch("Assetify:onLoad"):on(function()
     print("Assetify successfully loaded")
 end)
 ```
@@ -11,7 +11,7 @@ end)
 ### ━ onAssetifyUnLoad (Shared)
 ##### @Objective: Fired after library & assets get unloaded.
 ```lua
-addEventHandler("onAssetifyUnLoad", root, function()
+network:fetch("Assetify:onUnload"):on(function()
     print("Assetify successfully unloaded")
 end)
 ```
