@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Dummies are used to static clones of pre-existing assets, which could be useful mainly for the purpose of custom mapping. Dummies are integrated w/ custom streamer to provide better FPS.
+Dummies are used to create static clones of pre-existing assets, which could be useful especially for the purpose of custom mapping. Dummies are integrated w/ custom streamer to provide better FPS.
 
 ## ━ Usage
 
@@ -8,11 +8,11 @@ Dummies are used to static clones of pre-existing assets, which could be useful 
 2. Pass your `dummyData` to necessary dummy APIs as per the below indicated format:
     ```lua
     local dummyData = {
-        position = {x = 0, y = 0, z = 0},
-        rotation = {x = 0, y = 0, z = 0},
-        dimension = 0,
-        interior = 0,
-        syncRate = 0
+        position = {x = 0, y = 0, z = 0}, --(Optional)
+        rotation = {x = 0, y = 0, z = 0}, --(Optional)
+        dimension = 0, --(Optional)
+        interior = 0, --(Optional)
+        syncRate = 0 --(Optional) Higher the sync rate, better the FPS (Use it wisely for example dynamically controlling depending distance of remote players from client)
     }
     ```
 
