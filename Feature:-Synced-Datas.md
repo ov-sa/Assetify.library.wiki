@@ -23,10 +23,10 @@ local bool: result = assetify.getGlobalData(
 
 ---
 
-### ━ assetify.setElementData() (Shared)
+### ━ assetify.setEntityData() (Shared)
 ##### @Objective: Sets a element's data's value.
 ```lua
-local bool: result = assetify.setElementData(
+local bool: result = assetify.setEntityData(
   element: element,
   string: data,
   ~: value
@@ -35,10 +35,10 @@ local bool: result = assetify.setElementData(
 
 ---
 
-### ━ assetify.getElementData() (Shared)
+### ━ assetify.getEntityData() (Shared)
 ##### @Objective: Retrieves specified element's data's value.
 ```lua
-local bool: result = assetify.getElementData(
+local bool: result = assetify.getEntityData(
   element: element,
   string: data
 )
