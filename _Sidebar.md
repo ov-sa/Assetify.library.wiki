@@ -9,7 +9,7 @@
 - [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Syncer)
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
-- [Bone Attachments](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Bone-Attachments)
+- [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
 - Lights
   - [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
 
