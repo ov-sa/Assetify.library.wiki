@@ -11,7 +11,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 loadstring(exports.assetify_library:import("attacher"))()
 ```
 
-## ━ Valid Bones
+## ━ Available Bones
 
 * **Ped/Player** [🔗](https://wiki.multitheftauto.com/wiki/Bone_IDs)
     ```lua
