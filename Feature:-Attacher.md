@@ -27,7 +27,7 @@ loadstring(exports.assetify_library:import("attacher"))()
         id = yourParentBoneIDHere,
         position = {x = 0, y = 0, z = 0},
         rotation = {x = 0, y = 0, z = 0, isRelative = false},
-        syncRate = 0 --Higher the sync rate, better the FPS (Use it wisely for example control it dynamically depending distance of players from client
+        syncRate = 0 --Higher the sync rate, better the FPS (Use it wisely for example dynamically controlling depending distance of remote players from client)
     }
     ```
 
