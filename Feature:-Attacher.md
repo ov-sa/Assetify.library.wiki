@@ -1,3 +1,12 @@
+## ━ How to Import?
+
+Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+
+```lua
+--Declare it globally only once
+loadstring(exports.assetify_library:import("attacher"))()
+```
+
 ## ━ Valid Bones
 
 * **Ped/Player** [🔗](https://wiki.multitheftauto.com/wiki/Bone_IDs)
