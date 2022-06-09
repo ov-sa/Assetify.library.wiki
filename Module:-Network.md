@@ -7,7 +7,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 loadstring(exports.assetify_library:import("networker"))()
 ```
 
----
+## ━ APIs
 
 ### ━ network:create() (Shared)
 ##### @Objective: Creates a new network.
