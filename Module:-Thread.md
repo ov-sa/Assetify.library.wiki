@@ -7,7 +7,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 loadstring(exports.assetify_library:import("threader"))()
 ```
 
----
+## ━ APIs
 
 ### ━ thread:isInstance() (Shared)
 ##### @Objective: Verifies whether the entity is a thread.
