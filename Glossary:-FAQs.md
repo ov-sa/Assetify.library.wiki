@@ -29,6 +29,7 @@ end)
 
 ### ━ Can I use Assetify if I want to use default map?
 Sure, you can just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
+
 Either way, you can also explicitly control this via [**assetify.clearWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearworld-client) & [**assetify.restoreWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyrestoreworld-client)
 
 ---
