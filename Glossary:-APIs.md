@@ -41,7 +41,7 @@ local table: cAsset, table: cData = assetify.getAsset(
 ### ━ assetify.getAssetDep() (Shared)
 ##### @Objective: Fetches loaded asset's dependency.
 ```lua
-local table: cDep = assetify.getAssetDep(
+local ~: cDep = assetify.getAssetDep(
   string: assetType,
   string: assetName,
   string: depType,
