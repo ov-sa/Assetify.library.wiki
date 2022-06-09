@@ -1,47 +1,43 @@
 ## ━ APIs
 
-### ━ assetify.execOnLoad() (Shared)
-##### @Objective: Executes specified function as soon as the library gets loaded.
+### ━ assetify.setGlobalData() (Shared)
+##### @Objective: Sets a global data's value.
 ```lua
-local bool: result = assetify.execOnLoad(
-  function: execFunc
+local bool: result = assetify.setGlobalData(
+  string: data,
+  ~: value
 )
 ```
 
 ---
 
-### ━ assetify.execOnModuleLoad() (Shared)
-##### @Objective: Executes specified function as soon as the library's modules gets loaded.
+### ━ assetify.getGlobalData() (Shared)
+##### @Objective: Retrieves specified global data's value.
 ```lua
-local bool: result = assetify.execOnModuleLoad(
-  function: execFunc
+local bool: result = assetify.getGlobalData(
+  string: data
 )
 ```
 
 ---
 
-### ━ assetify.scheduleExec.execOnLoad() (Shared)
-##### @Objective: Schedules an execution to be fired as soon as the library gets loaded.
+### ━ assetify.setElementData() (Shared)
+##### @Objective: Sets a element's data's value.
 ```lua
-local bool: result = assetify.scheduleExec.execOnLoad(
-  function: execFunc
+local bool: result = assetify.setElementData(
+  element: element,
+  string: data,
+  ~: value
 )
 ```
 
 ---
 
-### ━ assetify.scheduleExec.execOnModuleLoad() (Shared)
-##### @Objective: Schedules an execution to be fired as soon as the library's modules gets loaded.
+### ━ assetify.getElementData() (Shared)
+##### @Objective: Retrieves specified element's data's value.
 ```lua
-local bool: result = assetify.scheduleExec.execOnModuleLoad(
-  function: execFunc
+local bool: result = assetify.getElementData(
+  element: element,
+  string: data
 )
-```
-
----
-
-### ━ assetify.scheduleExec.boot() (Shared)
-##### @Objective: Boots up all scheduled executions.
-```lua
-local bool: result = assetify.scheduleExec.boot()
 ```
