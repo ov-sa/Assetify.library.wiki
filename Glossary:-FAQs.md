@@ -68,4 +68,4 @@ Most importantly for `Async` operation when you've plenty of executions to be pe
 ---
 
 ### ━ Is Assetify's Network module better than MTA's native ones?
-Yeah, creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` by provided MTA is slower inclusive of `call` which outperforms `exports` but isn't as per our taste. With our networking solution, you can ditch default events and exports.
+Yeah, creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` provided by MTA is slower inclusive of `call` which outperforms `exports` but isn't as per our taste. With our networking solution, you can ditch default events and exports.
