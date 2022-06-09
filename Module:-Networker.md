@@ -63,13 +63,32 @@ local bool: result = self:off(
 ##### @Objective: Emits to a network.
 ```lua
 --Syntax #1:
+
+--#Local
 local bool: result = network:emit(
   string: name,
   bool: isRemote,
   ...
 )
 
---Syntax #2:
+--#Client -> Server
+local bool: result = network:emit(
+  string: name,
+  bool: isRemote,
+  bool: isLatent,
+  ...
+)
+
+--#Server -> Client
+local bool: result = network:emit(
+  string: name,
+  bool: isRemote,
+  bool: isLatent,
+  player: isReciever,
+  ...
+)
+
+--Syntax #2 (Local):
 local bool: result = self:emit(...)
 ```
 
