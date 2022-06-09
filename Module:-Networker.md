@@ -88,7 +88,8 @@ local bool: result = network:emit(
   ...
 )
 
---Syntax #2 (Local):
+
+--Syntax #2 (Local Only):
 local bool: result = self:emit(...)
 ```
 
@@ -98,6 +99,8 @@ local bool: result = self:emit(...)
 ##### @Objective: Emits to a network.
 ```lua
 --Syntax #1:
+
+--Local
 local bool: result = network:emitCallback(
   thread: cThread,
   string: name,
@@ -105,7 +108,25 @@ local bool: result = network:emitCallback(
   ...
 )
 
---Syntax #2:
+--#Client -> Server
+local bool: result = network:emitCallback(
+  string: name,
+  bool: isRemote,
+  bool: isLatent,
+  ...
+)
+
+--#Server -> Client
+local bool: result = network:emitCallback(
+  string: name,
+  bool: isRemote,
+  bool: isLatent,
+  player: isReciever,
+  ...
+)
+
+
+--Syntax #2 (Local Only):
 local bool: result = self:emit(
   thread: cThread,
   ...
