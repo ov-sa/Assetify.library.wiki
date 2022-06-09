@@ -13,7 +13,7 @@ loadstring(exports.assetify_library:import("syncer"))()
 
 ## ━ APIs
 > ### ⚠️ Disclaimer:
-> **Client-Side setters aren't auto synced to server**
+> **Client-Side setters aren't synced**
 
 ### ━ assetify.syncer.setGlobalData() (Shared)
 ##### @Objective: Sets a global data's value.
