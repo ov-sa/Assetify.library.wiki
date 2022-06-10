@@ -114,6 +114,7 @@ local bool: result = network:emitCallback(
 
 --#Client -> Server
 local bool: result = network:emitCallback(
+  thread: cThread,
   string: name,
   bool: isRemote,
   bool: isLatent,
@@ -122,6 +123,7 @@ local bool: result = network:emitCallback(
 
 --#Server -> Client
 local bool: result = network:emitCallback(
+  thread: cThread,
   string: name,
   bool: isRemote,
   bool: isLatent,
