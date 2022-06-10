@@ -20,7 +20,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 --Declare it globally only once
 loadstring(exports.assetify_library:import())()
 
---Optional: To import every module/features Assetify provides use the below mentioned
+--Optional: To import every module/features Assetify provides; Use the below mentioned
 loadstring(exports.assetify_library:import("*"))()
 
 ```
