@@ -45,9 +45,11 @@ local network: cNetwork = network:fetch(
 ### ━ network:on() (Shared)
 ##### @Objective: Subscribes a handler on a valid network.
 ```lua
---Note: Non callback networks can have multiple handlers while callback supports only 1 handler
+--Note #1: Non callback networks can have multiple handlers while callback supports only 1 handler
+--Note #2: When Async handling is enabled, first parameter is always a thread instance 
 local bool: result = self:on(
-  function: exec
+  function: exec,
+  bool: isAsync
 )
 ```
 
