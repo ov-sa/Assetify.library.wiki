@@ -36,7 +36,8 @@ local bool: result = self:destroy()
 ##### @Objective: Fetches network from name.
 ```lua
 local network: cNetwork = network:fetch(
-  string: name
+  string: name,
+  bool: isRemote
 )
 ```
 
