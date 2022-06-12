@@ -1,4 +1,4 @@
-### ━ onAssetifyLoad (Shared)
+### ━ Assetify:onLoad (Shared)
 ##### @Objective: Fired after library gets loaded and assets are downloaded.
 > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconload-shared)
 ```lua
@@ -9,7 +9,7 @@ end)
 
 ---
 
-### ━ onAssetifyUnLoad (Shared)
+### ━ Assetify:onUnload (Shared)
 ##### @Objective: Fired after library & assets get unloaded.
 ```lua
 network:fetch("Assetify:onUnload"):on(function()
@@ -19,7 +19,7 @@ end)
 
 ---
 
-### ━ onAssetifyModuleLoad (Shared)
+### ━ Assetify:onModuleLoad (Shared)
 ##### @Objective: Fired after library's modules are downloaded and loaded.
 > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconmoduleload-shared)
 ```lua
@@ -30,7 +30,7 @@ end)
 
 ---
 
-### ━ onAssetifySyncLoad (Client)
+### ━ Assetify:onSyncLoad (Client)
 ##### @Objective: Fired after library's sync buffer gets loaded.
 ```lua
 network:fetch("Assetify:onSyncLoad"):on(function()
@@ -40,7 +40,7 @@ end)
 
 ---
 
-### ━ onAssetLoad (Client)
+### ━ Assetify:onLoad (Client)
 ##### @Objective: Fired when asset is loaded.
 ```lua
 network:fetch("Assetify:onLoad"):on(function(assetType, assetName)
@@ -50,7 +50,7 @@ end)
 
 ---
 
-### ━ onAssetUnLoad (Client)
+### ━ Assetify:onUnload (Client)
 ##### @Objective: Fired when asset is unloaded.
 ```lua
 network:fetch("Assetify:onUnload"):on(function(assetType, assetName)
