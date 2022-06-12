@@ -30,16 +30,6 @@ end)
 
 ---
 
-### ━ Assetify:onSyncLoad (Client)
-##### @Objective: Fired after library's sync buffer gets loaded.
-```lua
-network:fetch("Assetify:onSyncLoad"):on(function()
-    print("Assetify's sync buffer successfully loaded")
-end)
-```
-
----
-
 ### ━ Assetify:onLoad (Client)
 ##### @Objective: Fired when asset is being loaded.
 ```lua
