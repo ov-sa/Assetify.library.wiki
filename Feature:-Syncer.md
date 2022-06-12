@@ -20,7 +20,8 @@ loadstring(exports.assetify_library:import("syncer"))()
 ```lua
 local bool: result = assetify.syncer.setGlobalData(
   string: data,
-  ~: value
+  ~: value,
+  bool: isSync
 )
 ```
 
@@ -42,7 +43,8 @@ local bool: result = assetify.syncer.getGlobalData(
 local bool: result = assetify.syncer.setEntityData(
   element: element,
   string: data,
-  ~: value
+  ~: value,
+  bool: isSync
 )
 ```
 
