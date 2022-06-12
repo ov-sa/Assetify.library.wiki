@@ -65,6 +65,17 @@ local bool: result = assetify.scheduler.execScheduleOnModuleLoad(
 
 ---
 
+### ━ assetify.scheduler.execScheduleOnSyncLoad() (Client)
+##### @Objective: Schedules an execution to be fired as soon as the library's sync buffer gets loaded.
+> ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+```lua
+local bool: result = assetify.scheduler.execScheduleOnSyncLoad(
+  function: execFunc
+)
+```
+
+---
+
 ### ━ assetify.scheduler.boot() (Shared)
 ##### @Objective: Boots up all scheduled executions.
 ```lua
