@@ -41,7 +41,7 @@ end)
 ---
 
 ### ━ Assetify:onLoad (Client)
-##### @Objective: Fired when asset is loaded.
+##### @Objective: Fired when asset is being loaded.
 ```lua
 network:fetch("Assetify:onLoad"):on(function(assetType, assetName)
     print("Asset Loaded: "..assetName.."("..assetType..")")
@@ -51,7 +51,7 @@ end)
 ---
 
 ### ━ Assetify:onUnload (Client)
-##### @Objective: Fired when asset is unloaded.
+##### @Objective: Fired when asset is being unloaded.
 ```lua
 network:fetch("Assetify:onUnload"):on(function(assetType, assetName)
     print("Asset Unloaded: "..assetName.."("..assetType..")")
