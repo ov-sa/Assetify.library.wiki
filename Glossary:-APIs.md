@@ -52,6 +52,14 @@ local ~: cDep = assetify.getAssetDep(
 
 ---
 
+### ━ assetify.isSyncLoaded() (Shared)
+##### @Objective: Verifies whether the library's sync buffer is loaded.
+```lua
+local bool: state = assetify.isSyncLoaded()
+```
+
+---
+
 ### ━ assetify.getProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
