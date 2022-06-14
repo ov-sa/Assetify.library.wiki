@@ -17,6 +17,7 @@ loadstring(exports.assetify_library:import("syncer"))()
 
 ### ━ assetify.syncer.setGlobalData() (Shared)
 ##### @Objective: Sets a global data's value.
+> ##### ℹ️ You can track any data changes via [Assetify:onGlobalDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonglobaldatachange-shared) as per your requirements!
 ```lua
 local bool: result = assetify.syncer.setGlobalData(
   string: data,
@@ -39,6 +40,7 @@ local bool: result = assetify.syncer.getGlobalData(
 
 ### ━ assetify.syncer.setEntityData() (Shared)
 ##### @Objective: Sets a element's data's value.
+> ##### ℹ️ You can track any data changes via [Assetify:onEntityDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonentitydatachange-shared) as per your requirements!
 ```lua
 local bool: result = assetify.syncer.setEntityData(
   element: element,
