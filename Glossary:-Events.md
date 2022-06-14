@@ -2,7 +2,7 @@
 ##### @Objective: Fired after library gets loaded and assets are downloaded.
 > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconload-shared)
 ```lua
-network:fetch("Assetify:onLoad"):on(function()
+network:fetch("Assetify:onLoad", true):on(function()
     print("Assetify successfully loaded")
 end)
 ```
@@ -12,7 +12,7 @@ end)
 ### ━ Assetify:onUnload (Shared)
 ##### @Objective: Fired after library & assets get unloaded.
 ```lua
-network:fetch("Assetify:onUnload"):on(function()
+network:fetch("Assetify:onUnload", true):on(function()
     print("Assetify successfully unloaded")
 end)
 ```
@@ -23,7 +23,7 @@ end)
 ##### @Objective: Fired after library's modules are downloaded and loaded.
 > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconmoduleload-shared)
 ```lua
-network:fetch("Assetify:onModuleLoad"):on(function()
+network:fetch("Assetify:onModuleLoad", true):on(function()
     print("Assetify's modules successfully loaded")
 end)
 ```
@@ -33,7 +33,7 @@ end)
 ### ━ Assetify:onLoad (Client)
 ##### @Objective: Fired when asset is being loaded.
 ```lua
-network:fetch("Assetify:onLoad"):on(function(assetType, assetName)
+network:fetch("Assetify:onLoad", true):on(function(assetType, assetName)
     print("Asset Loaded: "..assetName.."("..assetType..")")
 end)
 ```
@@ -43,6 +43,15 @@ end)
 ### ━ Assetify:onUnload (Client)
 ##### @Objective: Fired when asset is being unloaded.
 ```lua
-network:fetch("Assetify:onUnload"):on(function(assetType, assetName)
+network:fetch("Assetify:onUnload", true):on(function(assetType, assetName)
     print("Asset Unloaded: "..assetName.."("..assetType..")")
+end)
+
+---
+
+### ━ Assetify:onGlobalDataChange (Shared)
+##### @Objective: Fired when asset is being unloaded.
+```lua
+network:fetch("Assetify:onGlobalDataChange", true):on(function(data, oldValue, newValue)
+    print("Global Data Changed: "..data.." : "..tostring(oldValue).." : "..tostring(newValue))
 end)
