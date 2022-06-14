@@ -46,6 +46,7 @@ end)
 network:fetch("Assetify:onUnload", true):on(function(assetType, assetName)
     print("Asset Unloaded: "..assetName.."("..assetType..")")
 end)
+```
 
 ---
 
@@ -54,5 +55,15 @@ end)
 ```lua
 network:fetch("Assetify:onGlobalDataChange", true):on(function(data, oldValue, newValue)
     print("Global Data Changed: "..data.." : "..tostring(oldValue).." : "..tostring(newValue))
+end)
+```
+
+---
+
+### ━ Assetify:onEntityDataChange (Shared)
+##### @Objective: Fired when asset is being unloaded.
+```lua
+network:fetch("Assetify:onEntityDataChange", true):on(function(element, data, oldValue, newValue)
+    print("Entity Data Changed: "..tostring(element).." : "..data.." : "..tostring(oldValue).." : "..tostring(newValue))
 end)
 ```
