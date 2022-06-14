@@ -43,6 +43,18 @@ local thread: cThread = async(
 
 ---
 
+### ━ thread:createHeartbeat() (Shared)
+##### @Objective: Creates a new heartbeat.
+```lua
+local thread: cThread = thread:createHeartbeat(
+  function: conditionExec,
+  function: exec,
+  int = rate
+)
+```
+
+---
+
 ### ━ thread:destroy() (Shared)
 ##### @Objective: Destroys an existing thread.
 ```lua
