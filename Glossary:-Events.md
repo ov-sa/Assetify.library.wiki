@@ -55,3 +55,4 @@ end)
 network:fetch("Assetify:onGlobalDataChange", true):on(function(data, oldValue, newValue)
     print("Global Data Changed: "..data.." : "..tostring(oldValue).." : "..tostring(newValue))
 end)
+```
