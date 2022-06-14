@@ -51,7 +51,7 @@ end)
 ---
 
 ### ━ Assetify:onGlobalDataChange (Shared)
-##### @Objective: Fired when asset is being unloaded.
+##### @Objective: Fired when global data changes.
 ```lua
 network:fetch("Assetify:onGlobalDataChange", true):on(function(data, oldValue, newValue)
     print("Global Data Changed: "..data.." : "..tostring(oldValue).." : "..tostring(newValue))
@@ -61,7 +61,7 @@ end)
 ---
 
 ### ━ Assetify:onEntityDataChange (Shared)
-##### @Objective: Fired when asset is being unloaded.
+##### @Objective: Fired when entity data changes.
 ```lua
 network:fetch("Assetify:onEntityDataChange", true):on(function(element, data, oldValue, newValue)
     print("Entity Data Changed: "..tostring(element).." : "..data.." : "..tostring(oldValue).." : "..tostring(newValue))
