@@ -13,10 +13,10 @@ loadstring(exports.assetify_library:import("networker"))()
 
 ## ━ APIs
 
-### ━ network:create() (Shared)
+### ━ assetify.network:create() (Shared)
 ##### @Objective: Creates a new network.
 ```lua
-local network: cNetwork = network:create(
+local network: cNetwork = assetify.network:create(
   string: name,
   bool: isCallback
 )
@@ -24,7 +24,7 @@ local network: cNetwork = network:create(
 
 ---
 
-### ━ network:destroy() (Shared)
+### ━ assetify.network:destroy() (Shared)
 ##### @Objective: Destroys an existing network.
 ```lua
 local bool: result = self:destroy()
@@ -32,10 +32,10 @@ local bool: result = self:destroy()
 
 ---
 
-### ━ network:fetch() (Shared)
+### ━ assetify.network:fetch() (Shared)
 ##### @Objective: Fetches network from name.
 ```lua
-local network: cNetwork = network:fetch(
+local network: cNetwork = assetify.network:fetch(
   string: name,
   bool: isRemote
 )
@@ -43,7 +43,7 @@ local network: cNetwork = network:fetch(
 
 ---
 
-### ━ network:on() (Shared)
+### ━ assetify.network:on() (Shared)
 ##### @Objective: Subscribes a handler on a valid network.
 ```lua
 --Note #1: Non callback networks can have multiple handlers while callback supports only 1 handler
@@ -56,7 +56,7 @@ local bool: result = self:on(
 
 ---
 
-### ━ network:off() (Shared)
+### ━ assetify.network:off() (Shared)
 ##### @Objective: Unsubscribes a subscribed handler from the network.
 ```lua
 local bool: result = self:off(
@@ -66,20 +66,20 @@ local bool: result = self:off(
 
 ---
 
-### ━ network:emit() (Shared)
+### ━ assetify.network:emit() (Shared)
 ##### @Objective: Emits to a network.
 ```lua
 --Syntax #1:
 
 --#Local
-local bool: result = network:emit(
+local bool: result = assetify.network:emit(
   string: name,
   bool: isRemote,
   ...
 )
 
 --#Client -> Server
-local bool: result = network:emit(
+local bool: result = assetify.network:emit(
   string: name,
   bool: isRemote,
   bool: isLatent,
@@ -87,7 +87,7 @@ local bool: result = network:emit(
 )
 
 --#Server -> Client
-local bool: result = network:emit(
+local bool: result = assetify.network:emit(
   string: name,
   bool: isRemote,
   bool: isLatent,
@@ -102,13 +102,13 @@ local bool: result = self:emit(...)
 
 ---
 
-### ━ network:emitCallback() (Shared)
+### ━ assetify.network:emitCallback() (Shared)
 ##### @Objective: Emits to a network and awaits for its result.
 ```lua
 --Syntax #1:
 
 --Local
-local bool: result = network:emitCallback(
+local bool: result = assetify.network:emitCallback(
   thread: cThread,
   string: name,
   bool: isRemote,
@@ -116,7 +116,7 @@ local bool: result = network:emitCallback(
 )
 
 --#Client -> Server
-local bool: result = network:emitCallback(
+local bool: result = assetify.network:emitCallback(
   thread: cThread,
   string: name,
   bool: isRemote,
@@ -125,7 +125,7 @@ local bool: result = network:emitCallback(
 )
 
 --#Server -> Client
-local bool: result = network:emitCallback(
+local bool: result = assetify.network:emitCallback(
   thread: cThread,
   string: name,
   bool: isRemote,
