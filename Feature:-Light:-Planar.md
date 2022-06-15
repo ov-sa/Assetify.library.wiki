@@ -1,3 +1,7 @@
+## ━ Description
+
+Planar lights are 2D planes virtually forced to face towards the camera to mimic the behaviour of a 3D shape.
+
 ## ━ APIs
 
 ### ━ assetify.light.planar.create() (Client)
