@@ -12,3 +12,5 @@ loadstring(exports.assetify_library:import("lights"))()
 ```
 
 ## ━ Lights
+
+- ### [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
