@@ -4,6 +4,8 @@
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Features
+- [Threader](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
+- [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Networker)
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler)
 - [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Renderer)
 - [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Syncer)
@@ -12,10 +14,6 @@
 - [Asset Dummies](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Asset-Dummies)
 - Lights
   - [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
-
-### ━ Modules
-- [Threader](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Threader)
-- [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Module:-Networker)
 
 ### ━ Assets
 
