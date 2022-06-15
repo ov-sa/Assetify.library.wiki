@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Assetify offers virtual lightning module powered by custom rendering pipeline to give better visuals in contrast to default lights. All provided light types supports occlusion culling & are integrated w/ Assetify streamer to boost performance.
+Assetify offers virtual lightning powered by custom rendering pipeline to give better visuals in contrast to default lights. All provided light types supports occlusion culling & are integrated w/ Assetify streamer to boost performance in contrast to other 3rd party lightning shaders existing on community.
 
 ## ━ How to Import?
 
