@@ -2,7 +2,6 @@
 
 Planar lights are 2D planes virtually forced to face towards the camera to mimic the behaviour of a 3D shape.
 ![image](https://user-images.githubusercontent.com/103286142/173862770-a1f1dba2-3813-4f9e-bef5-ac40218d696b.png)
-![image](https://user-images.githubusercontent.com/103286142/173862851-a15a1a01-3523-4373-9a3f-4fe919470b16.png)
 
 ## ━ APIs
 
