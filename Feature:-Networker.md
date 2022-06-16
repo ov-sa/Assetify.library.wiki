@@ -97,7 +97,7 @@ local bool: result = assetify.network:emit(
 
 
 --Syntax #2 (Local Only):
-local bool: result = self:emit(...)
+local bool: result = self:emit(...arguments)
 ```
 
 ---
