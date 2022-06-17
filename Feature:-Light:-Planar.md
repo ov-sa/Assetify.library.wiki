@@ -13,7 +13,7 @@ local light: cLight = assetify.light.planar.create(
   table: lightData,
   table: shaderInputs,
   bool: isScoped,
-  bool: isDefaultStreamer
+  bool: isDefaultStreamer --Enabling this will disable custom streamer
 )
 ```
 
