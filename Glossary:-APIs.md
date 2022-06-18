@@ -239,8 +239,8 @@ local bool: result = assetify.setElementAsset(
   element: element,
   string: assetType,
   string: assetName,
-  string: assetClump,
-  table: clumpMaps
+  string: assetClump, --(Optional)
+  table: clumpMaps --(Optional)
 )
 ```
 
