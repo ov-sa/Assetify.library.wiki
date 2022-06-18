@@ -152,14 +152,15 @@ local shader: cShader = assetify.createShader(
   element: element, --(Optional)
   string: shaderCategory,
   string: shaderName,
-  string: textureName,
+  string: textureName, --(Optional) Used only when isStandalone is not enabled
   table: shaderTextures,
   table: shaderInputs,
   table: rwCache,
-  table: shaderMaps,
+  table: shaderMaps, --(Optional)
   string: encryptKey, --(Optional)
   int: shaderPriority, --(Optional)
-  float: shaderDistance --(Optional)
+  float: shaderDistance, --(Optional)
+  bool: isStandalone --(Optional) Enabling this prevents shader from being applied on world elements
 )
 ```
 
