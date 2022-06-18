@@ -149,7 +149,7 @@ local bool: result = assetify.unloadAnim(
 ##### @Objective: Creates a valid Assetify shader.
 ```lua
 local shader: cShader = assetify.createShader(
-  element: element,
+  element: element, --(Optional)
   string: shaderCategory,
   string: shaderName,
   string: textureName,
@@ -157,9 +157,9 @@ local shader: cShader = assetify.createShader(
   table: shaderInputs,
   table: rwCache,
   table: shaderMaps,
-  string: encryptKey,
-  int: shaderPriority,
-  float: shaderDistance
+  string: encryptKey, --(Optional)
+  int: shaderPriority, --(Optional)
+  float: shaderDistance --(Optional)
 )
 ```
 
