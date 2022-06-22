@@ -4,6 +4,7 @@
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Features
+- [Timer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Timer)
 - [Threader](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
 - [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Networker)
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler)
