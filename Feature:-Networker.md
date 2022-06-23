@@ -13,6 +13,18 @@ loadstring(exports.assetify_library:import("networker"))()
 
 ## ━ APIs
 
+### ━ assetify.network:getType() (Shared)
+##### @Objective: Retrieve's instance's type.
+```lua
+--Syntax #1:
+local bool: result = assetify.network:getType(
+  thread: self
+)
+
+--Syntax #2:
+local bool: result = self:getType()
+```
+
 ### ━ assetify.network:create() (Shared)
 ##### @Objective: Creates a new network.
 ```lua
