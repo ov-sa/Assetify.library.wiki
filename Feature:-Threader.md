@@ -13,16 +13,16 @@ loadstring(exports.assetify_library:import("threader"))()
 
 ## ━ APIs
 
-### ━ assetify.thread:isInstance() (Shared)
-##### @Objective: Verifies whether the entity is a thread.
+### ━ assetify.thread:getType() (Shared)
+##### @Objective: Retrieve's instance's type.
 ```lua
 --Syntax #1:
-local bool: result = assetify.thread:isInstance(
+local bool: result = assetify.thread:getType(
   thread: self
 )
 
 --Syntax #2:
-local bool: result = self:isInstance()
+local bool: result = self:getType()
 ```
 
 ---
