@@ -31,7 +31,10 @@ local bool: result = self:getType()
 ##### @Objective: Creates a new timer.
 ```lua
 local timer: cTimer = assetify.timer:create(
-  function: exec
+  function: exec,
+  int: interval,
+  int: executions,
+  ~: arguments...
 )
 ```
 
