@@ -17,12 +17,12 @@ loadstring(exports.assetify_library:import("threader"))()
 ##### @Objective: Retrieve's instance's type.
 ```lua
 --Syntax #1:
-local bool: result = assetify.thread:getType(
+local string: result = assetify.thread:getType(
   thread: self
 )
 
 --Syntax #2:
-local bool: result = self:getType()
+local string: result = self:getType()
 ```
 
 ---
