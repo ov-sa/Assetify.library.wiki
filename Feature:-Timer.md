@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Timer are useful when you've to repeat specific handler at some specified interval for `n` times. MTA's built in Timers are trash for direct usage especially if you've to pass arguments such as tables since by default **Arguments** aren't passed by reference. 
+Timer are useful when you've to repeat specific handler at some specified interval for `n` times. MTA's built in Timers are trash for direct usage especially if you've to pass arguments such as tables since by default Arguments aren't passed by reference. 
 
 ## ━ How to Import?
 
@@ -30,13 +30,7 @@ local bool: result = self:getType()
 ### ━ assetify.timer:create() (Shared)
 ##### @Objective: Creates a new timer.
 ```lua
---Syntax #1:
 local timer: cTimer = assetify.timer:create(
-  function: exec
-)
-
---Syntax #2:
-local timer: cTimer = async(
   function: exec
 )
 ```
