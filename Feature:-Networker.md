@@ -25,6 +25,8 @@ local bool: result = assetify.network:getType(
 local bool: result = self:getType()
 ```
 
+---
+
 ### ━ assetify.network:create() (Shared)
 ##### @Objective: Creates a new network.
 ```lua
