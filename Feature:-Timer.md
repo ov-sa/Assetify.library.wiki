@@ -34,7 +34,7 @@ local timer: cTimer = assetify.timer:create(
   function: exec,
   int: interval,
   int: executions,
-  ~: arguments...
+  ~: ...arguments
 )
 ```
 
