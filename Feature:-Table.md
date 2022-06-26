@@ -48,7 +48,9 @@ local bool: result = table.remove(
 ### ━ table.pack() (Shared)
 ##### @Objective: Packs all specified values into an ordered table.
 ```lua
-local table: result = table.pack(~: ...arguments)
+local table: result = table.pack(
+  ~: ...arguments
+)
 ```
 
 ---
@@ -56,7 +58,9 @@ local table: result = table.pack(~: ...arguments)
 ### ━ table.unpack() (Shared)
 ##### @Objective: Packs all specified values into an ordered table.
 ```lua
-local ~: ...arguments = table.unpack(table: baseTable)
+local ~: ...arguments = table.unpack(
+  table: baseTable
+)
 ```
 
 ---
@@ -64,5 +68,8 @@ local ~: ...arguments = table.unpack(table: baseTable)
 ### ━ table.clone() (Shared)
 ##### @Objective: Clones an existing table.
 ```lua
-local table: result = table.clone(table: baseTable, bool: isRecursive)
+local table: result = table.clone(
+  table: baseTable,
+  bool: isRecursive
+)
 ```
