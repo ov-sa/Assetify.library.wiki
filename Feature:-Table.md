@@ -48,6 +48,7 @@ local bool: result = table.remove(
 ### ━ table.pack() (Shared)
 ##### @Objective: Packs all specified values into an ordered table.
 ```lua
+--Note: This preserves even nil/false values!
 local table: result = table.pack(
   ~: ...arguments
 )
@@ -58,6 +59,7 @@ local table: result = table.pack(
 ### ━ table.unpack() (Shared)
 ##### @Objective: Unpacks all ordered values from an existing table.
 ```lua
+--Note: This unpacks even nil/false values!
 local ~: ...arguments = table.unpack(
   table: baseTable
 )
