@@ -50,3 +50,11 @@ local bool: result = table.remove(
 ```lua
 local table: result = table.pack(~: ...arguments)
 ```
+
+---
+
+### ━ table.unpack() (Shared)
+##### @Objective: Packs all specified values into an ordered table.
+```lua
+local ~: ...arguments = table.unpack(table: baseTable)
+```
