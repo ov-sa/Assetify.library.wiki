@@ -28,20 +28,18 @@ local bool: result = table.insert(
 --Note: This syntax is used to append values at the end of the stack by default.
 local bool: result = table.insert(
   table: baseTable,
-  ~: value, --Note: this can be nil/false as well
+  ~: value --This can be of any type even nil/false!
 )
 ```
 
 ---
 
-### ━ assetify.timer:create() (Shared)
-##### @Objective: Creates a new timer.
+### ━ table.remove() (Shared)
+##### @Objective: Removes specified index from an existing table.
 ```lua
-local timer: cTimer = assetify.timer:create(
-  function: exec,
-  int: interval,
-  int: executions,
-  ~: ...arguments
+local bool: result = table.remove(
+  table: baseTable,
+  int: index
 )
 ```
 
