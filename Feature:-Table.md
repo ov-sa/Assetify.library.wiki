@@ -21,7 +21,7 @@ local bool: result = table.insert(
   table: baseTable,
   int: index,
   ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-  bool: isForced --(Optional) Enabling this forces the value to be inserted
+  bool: isForced --(Optional) Enabling this forces the value to be inserted.
 )
 
 --Syntax #2:
@@ -45,8 +45,8 @@ local bool: result = table.remove(
 
 ---
 
-### ━ assetify.timer:destroy() (Shared)
-##### @Objective: Destroys an existing timer.
+### ━ table.pack() (Shared)
+##### @Objective: Packs all specified values into an ordered table.
 ```lua
-local bool: result = self:destroy()
+local table: result = table.pack(~: ...arguments)
 ```
