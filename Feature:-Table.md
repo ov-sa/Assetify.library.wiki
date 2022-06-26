@@ -4,7 +4,7 @@ Lua's only way to simulate `Arrays`, `Objects`, `Classes` is possible only via `
 
 ## ━ How to Import?
 
-Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+It gets imported automatically by default whenever you initliaze `assetify`.
 
 ```lua
 --Declare it globally only once
