@@ -72,6 +72,6 @@ local ~: ...values = table.unpack(
 ```lua
 local table: result = table.clone(
   table: baseTable,
-  bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables (If any).
+  bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables. (If any)
 )
 ```
