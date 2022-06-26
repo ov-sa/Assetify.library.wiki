@@ -39,7 +39,7 @@ local bool: result = table.insert(
 ```lua
 local bool: result = table.remove(
   table: baseTable,
-  int: index --This works with numeric indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
+  int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
 )
 ```
 
