@@ -58,3 +58,11 @@ local table: result = table.pack(~: ...arguments)
 ```lua
 local ~: ...arguments = table.unpack(table: baseTable)
 ```
+
+---
+
+### ━ table.clone() (Shared)
+##### @Objective: Clones an existing table.
+```lua
+local table: result = table.clone(table: baseTable, bool: isRecursive)
+```
