@@ -46,7 +46,7 @@ local bool: result = table.remove(
 ---
 
 ### ━ table.pack() (Shared)
-##### @Objective: Unpacks all ordered values from an existing table.
+##### @Objective: Packs all specified values into an ordered table.
 ```lua
 local table: result = table.pack(
   ~: ...arguments
@@ -56,7 +56,7 @@ local table: result = table.pack(
 ---
 
 ### ━ table.unpack() (Shared)
-##### @Objective: Packs all specified values into an ordered table.
+##### @Objective: Unpacks all ordered values from an existing table.
 ```lua
 local ~: ...arguments = table.unpack(
   table: baseTable
