@@ -12,6 +12,8 @@ loadstring(exports.assetify_library:import())()
 ```
 
 ## ━ APIs
+> ### ℹ️ Note:
+> **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual!**
 
 ### ━ table.insert() (Shared)
 ##### @Objective: Inserts specified value into an existing table.
