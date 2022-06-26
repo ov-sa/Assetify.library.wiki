@@ -13,16 +13,23 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ APIs
 
-### ━ assetify.timer:getType() (Shared)
-##### @Objective: Retrieve's instance's type.
+### ━ table.insert() (Shared)
+##### @Objective: Inserts specified value into an existing table.
 ```lua
 --Syntax #1:
-local string: result = assetify.timer:getType(
-  timer: self
+local bool: result = table.insert(
+  table: baseTable,
+  int: index,
+  ~: value, --Note: this can be nil/false as well
+  bool: isForced --(Optional) Enabling this forces the value to be inserted
 )
 
 --Syntax #2:
-local string: result = self:getType()
+--Note: This syntax is used to append values at the end of the stack by default.
+local bool: result = table.insert(
+  table: baseTable,
+  ~: value, --Note: this can be nil/false as well
+)
 ```
 
 ---
