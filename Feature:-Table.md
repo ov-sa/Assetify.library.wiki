@@ -20,7 +20,7 @@ loadstring(exports.assetify_library:import())()
 local bool: result = table.insert(
   table: baseTable,
   int: index,
-  ~: value, --Note: this can be nil/false as well
+  ~: value, --This can be of any type even nil/false!
   bool: isForced --(Optional) Enabling this forces the value to be inserted
 )
 
