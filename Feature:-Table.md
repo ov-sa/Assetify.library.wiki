@@ -70,6 +70,6 @@ local ~: ...arguments = table.unpack(
 ```lua
 local table: result = table.clone(
   table: baseTable,
-  bool: isRecursive
+  bool: isRecursive --(Optional) Enabling this recurively clones all deeply nested tables if there exists any.
 )
 ```
