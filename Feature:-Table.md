@@ -50,7 +50,7 @@ local bool: result = table.remove(
 ```lua
 --Note: This preserves even nil/false values!
 local table: result = table.pack(
-  ~: ...arguments
+  ~: ...values
 )
 ```
 
@@ -60,7 +60,7 @@ local table: result = table.pack(
 ##### @Objective: Unpacks all ordered values from an existing table.
 ```lua
 --Note: This unpacks even nil/false values!
-local ~: ...arguments = table.unpack(
+local ~: ...values = table.unpack(
   table: baseTable
 )
 ```
