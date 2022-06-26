@@ -20,7 +20,7 @@ loadstring(exports.assetify_library:import())()
 local bool: result = table.insert(
   table: baseTable,
   int: index,
-  ~: value, --This can be of any type even nil/false!
+  ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
   bool: isForced --(Optional) Enabling this forces the value to be inserted
 )
 
@@ -28,7 +28,7 @@ local bool: result = table.insert(
 --Note: This syntax is used to append values at the end of the stack by default.
 local bool: result = table.insert(
   table: baseTable,
-  ~: value --This can be of any type even nil/false!
+  ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
 )
 ```
 
@@ -39,7 +39,7 @@ local bool: result = table.insert(
 ```lua
 local bool: result = table.remove(
   table: baseTable,
-  int: index
+  int: index --This works with numeric indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
 )
 ```
 
