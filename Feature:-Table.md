@@ -8,7 +8,7 @@ It gets imported automatically by default whenever you initliaze `assetify`.
 
 ```lua
 --Declare it globally only once
-loadstring(exports.assetify_library:import("timer"))()
+loadstring(exports.assetify_library:import())()
 ```
 
 ## ━ APIs
