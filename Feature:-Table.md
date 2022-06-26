@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Timer are useful when you've to repeat specific handler at some specified interval for `n` times. MTA's built in Timers are trash for direct usage especially if you've to pass arguments such as tables since by default `Arguments` aren't passed by reference. 
+Lua's only way to simulate `Arrays`, `Objects`, `Classes` is possible only via `Tables` which pretty much explains how worth it is. This custom modification of the built in `table` was essentially needed for us due to artifacts when trying to insert/remove/unpack/pack indexes with nil/false values. This issue is fixed in newer Lua versions, However MTA is bound to an older for compatibility reasons.
 
 ## ━ How to Import?
 
