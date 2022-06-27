@@ -67,5 +67,15 @@ result: {
     file = string: file --Name of file. (If detected any)
     directory = string: directory  --Directory list the file is located within. (If detected any)
 }
+```
 
+---
+
+### ━ file.resolveURL() (Shared)
+##### @Objective: Resolves & returns resolved url.
+```lua
+local string: result = file.resolveURL(
+  string: path,
+  string: chroot --(Optional) If specified resolver will be limited within specified chroot's scope
+)
 ```
