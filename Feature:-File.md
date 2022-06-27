@@ -63,9 +63,9 @@ local table: result = file.parseURL(
 result: {
     pointer = string: pointer, --rootDir (~/url) / localDir (@/url) / false
     url = string: url
-    extension = string: extension, --Extension of file. (If any)
-    file = string: file --Name of file. (If any)
-    directory = string: directory  --Directory list the file is located within. (If any)
+    extension = string: extension, --Extension of file. (If detected any)
+    file = string: file --Name of file. (If detected any)
+    directory = string: directory  --Directory list the file is located within. (If detected any)
 }
 
 ```
