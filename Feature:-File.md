@@ -32,12 +32,11 @@ local bool: result = file.delete(
 
 ---
 
-### ━ table.pack() (Shared)
-##### @Objective: Packs all specified values into an ordered table.
+### ━ file.read() (Shared)
+##### @Objective: Retrieves specified path's buffer data.
 ```lua
---Note: This preserves even nil/false values!
-local table: result = table.pack(
-  ~: ...values
+local string: result = file.read(
+  string: path
 )
 ```
 
@@ -46,8 +45,7 @@ local table: result = table.pack(
 ### ━ table.unpack() (Shared)
 ##### @Objective: Unpacks all ordered values from an existing table.
 ```lua
---Note: This unpacks even nil/false values!
-local ~: ...values = table.unpack(
+local string: result = table.unpack(
   table: baseTable
 )
 ```
