@@ -53,11 +53,10 @@ local bool: result = file.write(
 
 ---
 
-### ━ table.clone() (Shared)
-##### @Objective: Clones an existing table.
+### ━ file.parseURL() (Shared)
+##### @Objective: Parses url & returns all possible known datas.
 ```lua
-local table: result = table.clone(
-  table: baseTable,
-  bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables. (If any)
+local table: result = file.parseURL(
+  string: path
 )
 ```
