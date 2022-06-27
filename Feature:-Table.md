@@ -4,7 +4,7 @@ Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tabl
 
 ## ━ How to Import?
 
-It gets imported automatically by default whenever you initliaze `assetify`.
+It gets imported automatically by default whenever you initialize `assetify`.
 
 ```lua
 --Declare it globally only once
