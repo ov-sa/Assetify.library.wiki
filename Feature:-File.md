@@ -75,7 +75,7 @@ result: {
 ##### @Objective: Resolves & returns resolved url.
 ```lua
 local string: result = file.resolveURL(
-  string: path,
+  string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
   string: chroot --(Optional) If specified resolver will be limited within specified chroot's scope
 )
 ```
