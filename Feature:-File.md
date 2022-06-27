@@ -15,33 +15,21 @@ loadstring(exports.assetify_library:import())()
 > ### ℹ️ Note:
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual!**
 
-### ━ table.insert() (Shared)
-##### @Objective: Inserts specified value into an existing table.
+### ━ file.exists() (Shared)
+##### @Objective: Verifies whether the specified file exists.
 ```lua
---Syntax #1:
-local bool: result = table.insert(
-  table: baseTable,
-  int: index,
-  ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-  bool: isForced --(Optional) Enabling this forces the value to be inserted.
-)
-
---Syntax #2:
---Note: This syntax is used to append values at the end of the stack by default.
-local bool: result = table.insert(
-  table: baseTable,
-  ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+local bool: result = file.exists(
+  string: path
 )
 ```
 
 ---
 
-### ━ table.remove() (Shared)
-##### @Objective: Removes specified index from an existing table.
+### ━ file.delete() (Shared)
+##### @Objective: Deletes the specified file.
 ```lua
-local bool: result = table.remove(
-  table: baseTable,
-  int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
+local bool: result = file.delete(
+  string: path
 )
 ```
 
