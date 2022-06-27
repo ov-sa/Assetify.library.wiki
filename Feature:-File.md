@@ -42,11 +42,12 @@ local string: result = file.read(
 
 ---
 
-### ━ table.unpack() (Shared)
-##### @Objective: Unpacks all ordered values from an existing table.
+### ━ file.write() (Shared)
+##### @Objective: Writes buffer data to a specified path.
 ```lua
-local string: result = table.unpack(
-  table: baseTable
+local bool: result = file.write(
+  string: path,
+  string: data
 )
 ```
 
