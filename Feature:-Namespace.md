@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Namespaces are useful when you've to control or limit the scope of the variables & handlers. Beside that they are also widely used to organize code into logical groups and to prevent name collisions that can occur especially when you are dealing w/ multiple scripts that utilizes same naming.
+Namespaces are useful when you've to control or limit the scope of the variables & handlers. Beside that they are also widely used to organize code into logical groups and to prevent naming collisions that can occur especially when you are dealing w/ multiple scripts that utilizes same naming.
 This module additionally also features a lightweight way to simulate class & their instances while having public & private members fully supported out of the box!
 
 `Namespace` & `Class` supports public & private member variables & functions. Private members are completely protected from being accessed via global scope unless the user **"INTENTIONALLY"** exposes it. `Class` can be namespaced as well; i.e you can create classes inside namespace without conflicting the global or other namespaced classes while using same namings!
