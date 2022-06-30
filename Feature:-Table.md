@@ -15,11 +15,11 @@ loadstring(exports.assetify_library:import())()
 > ### ℹ️ Note:
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual!**
 
-### ━ table.insert() (Shared)
+### ━ table:insert() (Shared)
 ##### @Objective: Inserts specified value into an existing table.
 ```lua
 --Syntax #1:
-local bool: result = table.insert(
+local bool: result = table:insert(
   table: baseTable,
   int: index,
   ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
@@ -28,7 +28,7 @@ local bool: result = table.insert(
 
 --Syntax #2:
 --Note: This syntax is used to append values at the end of the stack by default.
-local bool: result = table.insert(
+local bool: result = table:insert(
   table: baseTable,
   ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
 )
@@ -36,10 +36,10 @@ local bool: result = table.insert(
 
 ---
 
-### ━ table.remove() (Shared)
+### ━ table:remove() (Shared)
 ##### @Objective: Removes specified index from an existing table.
 ```lua
-local bool: result = table.remove(
+local bool: result = table:remove(
   table: baseTable,
   int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
 )
@@ -47,32 +47,32 @@ local bool: result = table.remove(
 
 ---
 
-### ━ table.pack() (Shared)
+### ━ table:pack() (Shared)
 ##### @Objective: Packs all specified values into an ordered table.
 ```lua
 --Note: This preserves even nil/false values!
-local table: result = table.pack(
+local table: result = table:pack(
   ~: ...values
 )
 ```
 
 ---
 
-### ━ table.unpack() (Shared)
+### ━ table:unpack() (Shared)
 ##### @Objective: Unpacks all ordered values from an existing table.
 ```lua
 --Note: This unpacks even nil/false values!
-local ~: ...values = table.unpack(
+local ~: ...values = table:unpack(
   table: baseTable
 )
 ```
 
 ---
 
-### ━ table.clone() (Shared)
+### ━ table:clone() (Shared)
 ##### @Objective: Clones an existing table.
 ```lua
-local table: result = table.clone(
+local table: result = table:clone(
   table: baseTable,
   bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables. (If any)
 )
