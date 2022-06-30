@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-File module simulates file system as may have been observed in other languages (`Javascript` for example). Custom file manager module was essentially needed for us due to usecase reasons also since MTA not being capable of supporting relative file paths (Cringe?🤣)
+File module simulates file system as may have been observed in other languages (`Javascript` for example). Custom file manager module was essentially needed for us due to our usecase reasons also since MTA not being capable of supporting relative file paths (Cringe?🤣)
 
 ## ━ How to Import?
 
