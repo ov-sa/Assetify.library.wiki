@@ -67,5 +67,13 @@ local bool: result = class:destroy(
 ### ━ class:createInstance() (Shared)
 ##### @Objective: Creates an instance of the specified class.
 ```lua
-local class<instance>: cInstance = self:createInstance()
+local class <instance>: cInstance = self:createInstance()
+```
+
+---
+
+### ━ class:destroyInstance() (Shared)
+##### @Objective: Destroys specified instance.
+```lua
+local bool: result = cInstance:destroyInstance()
 ```
