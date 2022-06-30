@@ -64,6 +64,22 @@ local bool: result = class:destroy(
 
 ---
 
+### ━ class:getType() (Shared)
+##### @Objective: Retrieves class's type.
+```lua
+local string: type = self:getType()
+```
+
+---
+
+### ━ class:isInstance() (Shared)
+##### @Objective: Verifies whether the specified table is an instance of the class.
+```lua
+local bool: result = self:isInstance(cInstance)
+```
+
+---
+
 ### ━ class:createInstance() (Shared)
 ##### @Objective: Creates an instance of the specified class.
 ```lua
@@ -76,12 +92,4 @@ local class <instance>: cInstance = self:createInstance()
 ##### @Objective: Destroys specified instance.
 ```lua
 local bool: result = cInstance:destroyInstance()
-```
-
----
-
-### ━ class:getType() (Shared)
-##### @Objective: Retrieves class's type.
-```lua
-local string: cType = self:getType()
 ```
