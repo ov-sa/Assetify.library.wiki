@@ -47,6 +47,6 @@ local bool: result = namespace:delete(
 local namespace: cNamespace = namespace:create(
   string: type, --Name of your class
   table: parent, --(Optional) Any table that you wish utilize for creating the class. Parent must not be classes inorder to get created if specified.
-  string: namespace --(Optional) Namespace of the class that you want to limit the access to. Prior to specifying, namespace's existence must be ensured.
+  string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance is created in the global scope.
 )
 ```
