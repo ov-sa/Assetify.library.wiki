@@ -73,7 +73,7 @@ local string: type = self:getType()
 ---
 
 ### ━ class:isInstance() (Shared)
-##### @Objective: Verifies whether the specified table is an instance of the class.
+##### @Objective: Verifies whether the table is an instance of the specified class.
 ```lua
 local bool: result = self:isInstance(cInstance)
 ```
