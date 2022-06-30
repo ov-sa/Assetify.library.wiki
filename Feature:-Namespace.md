@@ -17,9 +17,9 @@ loadstring(exports.assetify_library:import())()
 ## ━ APIs
 
 ### ━ namespace:create() (Shared)
-##### @Objective: Creates a namespace.
+##### @Objective: Creates the specified namespace.
+> **⚠️ Always ensure to localize the namespace instance to avoid being exposing to global scope.**
 ```lua
---Note: Always ensure to localize the namespace instance to avoid being exposing to global scope.
 local namespace: cNamespace = namespace:create(
   string: type --Name of your namespace
 )
