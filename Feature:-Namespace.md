@@ -23,7 +23,8 @@ loadstring(exports.assetify_library:import())()
 --Note: Public & Private members can be appended later via namespace.public & namespace.private respectively.
 local namespace: cNamespace = namespace:create(
   string: type --Name of your namespace
-)```
+)
+```
 
 ---
 
