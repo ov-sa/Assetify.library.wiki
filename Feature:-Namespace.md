@@ -45,6 +45,8 @@ local bool: result = namespace:delete(
 ```lua
 --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
 local namespace: cNamespace = namespace:create(
-  string: type --Name of your namespace
+  string: type, --Name of your class
+  table: parent, --(Optional) Any table that you wish utilize for creating the class. Parent must not be classes inorder to get created if specified.
+  string: namespace --(Optional) Namespace of the class that you want to limit the access within. Prior to specifying namespace's validity must be ensured.
 )
 ```
