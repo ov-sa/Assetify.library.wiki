@@ -29,6 +29,7 @@ local namespace: cNamespace = namespace:create(
 
 ### ━ namespace:destroy() (Shared)
 ##### @Objective: Destroys an existing namespace.
+> **⚠️ Destroying namespace also destroys any further classes located within it.**
 ```lua
 local bool: result = namespace:delete(
   string: type --Name of your namespace
