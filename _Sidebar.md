@@ -5,8 +5,8 @@
 
 ### ━ Features
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Table)
-- [File](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-File)
 - [Namespace](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Namespace)
+- [File](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-File)
 - [Timer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Timer)
 - [Threader](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
 - [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Networker)
