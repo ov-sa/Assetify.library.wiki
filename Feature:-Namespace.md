@@ -32,7 +32,7 @@ local namespace: cNamespace = namespace:create(
 ##### @Objective: Destroys an existing namespace.
 > ##### ⚠️ Destroying namespace will also destroy any further classes & their instances located within it.
 ```lua
-local bool: result = namespace:delete(
+local bool: result = namespace:destroy(
   string: type --Name of your namespace
 )
 ```
@@ -57,9 +57,7 @@ local class: cClass = class:create(
 ##### @Objective: Destroys the specified class.
 > ##### ⚠️ Destroying class also destroys all of its belonging instances.
 ```lua
-local class: cClass = class:destrot(
-  string: type, --Name of your class
-  table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
-  string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope.
+local bool: result = class:destroy(
+  class: instance --Public instance of the class cClass.public
 )
 ```
