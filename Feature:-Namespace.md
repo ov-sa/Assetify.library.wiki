@@ -23,19 +23,15 @@ loadstring(exports.assetify_library:import())()
 local namespace: cNamespace = namespace:create(
   string: type --Name of your namespace
 )
---Public & Private members can be appended to namespace.public & namespace.private repsectively
 ```
 
 ---
 
-### ━ assetify.timer:create() (Shared)
-##### @Objective: Creates a new timer.
+### ━ namespace:destroy() (Shared)
+##### @Objective: Destroys an existing namespace.
 ```lua
-local timer: cTimer = assetify.timer:create(
-  function: exec,
-  int: interval,
-  int: executions,
-  ~: ...arguments
+local bool: result = namespace:delete(
+  string: type --Name of your namespace
 )
 ```
 
