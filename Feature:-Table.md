@@ -13,37 +13,7 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ APIs
 > ### ℹ️ Note:
-> **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual!**
-
-### ━ table:insert() (Shared)
-##### @Objective: Inserts specified value into an existing table.
-```lua
---Syntax #1:
-local bool: result = table:insert(
-  table: baseTable,
-  int: index,
-  ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-  bool: isForced --(Optional) Enabling this forces the value to be inserted.
-)
-
---Syntax #2:
---Note: This syntax is used to append values at the end of the stack by default.
-local bool: result = table:insert(
-  table: baseTable,
-  ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-)
-```
-
----
-
-### ━ table:remove() (Shared)
-##### @Objective: Removes specified index from an existing table.
-```lua
-local bool: result = table:remove(
-  table: baseTable,
-  int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
-)
-```
+> **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend to upgrade to newer syntax.**
 
 ---
 
@@ -75,5 +45,37 @@ local ~: ...values = table:unpack(
 local table: result = table:clone(
   table: baseTable,
   bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables. (If any)
+)
+```
+
+---
+
+### ━ table:insert() (Shared)
+##### @Objective: Inserts specified value into an existing table.
+```lua
+--Syntax #1:
+local bool: result = table:insert(
+  table: baseTable,
+  int: index,
+  ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+  bool: isForced --(Optional) Enabling this forces the value to be inserted.
+)
+
+--Syntax #2:
+--Note: This syntax is used to append values at the end of the stack by default.
+local bool: result = table:insert(
+  table: baseTable,
+  ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+)
+```
+
+---
+
+### ━ table:remove() (Shared)
+##### @Objective: Removes specified index from an existing table.
+```lua
+local bool: result = table:remove(
+  table: baseTable,
+  int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
 )
 ```
