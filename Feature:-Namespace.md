@@ -77,3 +77,11 @@ local class <instance>: cInstance = self:createInstance()
 ```lua
 local bool: result = cInstance:destroyInstance()
 ```
+
+---
+
+### ━ class:getType() (Shared)
+##### @Objective: Retrieves class's type.
+```lua
+local string: cType = self:getType()
+```
