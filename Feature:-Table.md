@@ -50,6 +50,19 @@ local table: result = table:clone(
 
 ---
 
+### ━ table:concat() (Shared)
+##### @Objective: Concatenates all table's values and returns the resultant.
+```lua
+local string: result = table:concat(
+  table: baseTable,
+  string: separator, --(Optional)
+  int: startIndex, --(Optional)
+  int: endIndex, --(Optional)
+)
+```
+
+---
+
 ### ━ table:insert() (Shared)
 ##### @Objective: Inserts specified value into an existing table.
 ```lua
