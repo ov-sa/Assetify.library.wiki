@@ -6,7 +6,7 @@
 ### ━ Features
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Table)
 - [File](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-File)
-- [Namespace & Class](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Namespace)
+- [Namespace](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Namespace)
 - [Timer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Timer)
 - [Threader](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
 - [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Networker)
