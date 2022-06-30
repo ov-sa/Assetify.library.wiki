@@ -58,6 +58,6 @@ local class: cClass = class:create(
 > ##### ⚠️ Destroying class also destroys all of its belonging instances.
 ```lua
 local bool: result = class:destroy(
-  class: instance --Public instance of the class cClass.public
+  class: instance
 )
 ```
