@@ -19,9 +19,11 @@ loadstring(exports.assetify_library:import())()
 ### ━ namespace:create() (Shared)
 ##### @Objective: Creates a namespace.
 ```lua
+--Note: Always ensure to localize the namespace instance to avoid being exposing to global scope.
 local namespace: cNamespace = namespace:create(
   string: type --Name of your namespace
 )
+--Public & Private members can be appended to namespace.public & namespace.private repsectively
 ```
 
 ---
