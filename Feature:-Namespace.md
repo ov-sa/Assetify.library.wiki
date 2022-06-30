@@ -47,6 +47,6 @@ local bool: result = namespace:delete(
 local namespace: cNamespace = namespace:create(
   string: type, --Name of your class
   table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
-  string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance is created in the global scope.
+  string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance is created within the global scope.
 )
 ```
