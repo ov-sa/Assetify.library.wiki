@@ -16,16 +16,12 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ APIs
 
-### ━ assetify.timer:getType() (Shared)
-##### @Objective: Retrieve's instance's type.
+### ━ namespace:create() (Shared)
+##### @Objective: Creates a namespace.
 ```lua
---Syntax #1:
-local string: result = assetify.timer:getType(
-  timer: self
+local namespace: cNamespace = namespace:create(
+  string: type --Name of your namespace
 )
-
---Syntax #2:
-local string: result = self:getType()
 ```
 
 ---
