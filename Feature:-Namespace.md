@@ -7,7 +7,7 @@ This module additionally also features a lightweight way to simulate class & the
 
 ## ━ How to Import?
 
-Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+It gets imported automatically by default whenever you initialize `assetify`.
 
 ```lua
 --Declare it globally only once
