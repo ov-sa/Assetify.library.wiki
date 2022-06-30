@@ -37,8 +37,3 @@ local bool: result = namespace:delete(
 
 ---
 
-### ━ assetify.timer:destroy() (Shared)
-##### @Objective: Destroys an existing timer.
-```lua
-local bool: result = self:destroy()
-```
