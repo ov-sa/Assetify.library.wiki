@@ -43,8 +43,8 @@ local bool: result = namespace:delete(
 ##### @Objective: Creates the specified class.
 > ##### ⚠️ Always ensure to localize the class instance to avoid being exposed to global scope.
 ```lua
---Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
-local namespace: cNamespace = namespace:create(
+--Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
+local class: cClass = namespace:create(
   string: type, --Name of your class
   table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
   string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance is created within the global scope.
