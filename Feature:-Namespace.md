@@ -22,7 +22,8 @@ loadstring(exports.assetify_library:import())()
 ```lua
 --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
 local namespace: cNamespace = namespace:create(
-  string: type --Name of your namespace
+  string: type --Name of your namespace,
+  table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace.
 )
 ```
 
