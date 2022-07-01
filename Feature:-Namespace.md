@@ -39,6 +39,15 @@ local bool: result = namespace:destroy(
 
 ---
 
+### ━ class:getType() (Shared)
+##### @Objective: Retrieves class's type.
+```lua
+local string: type = self:getType()
+```
+
+---
+
+
 ### ━ class:create() (Shared)
 ##### @Objective: Creates the specified class.
 > ##### ⚠️ Always ensure to localize the class instance to avoid being exposed to global scope.
@@ -60,14 +69,6 @@ local class: cClass = class:create(
 local bool: result = class:destroy(
   class: instance
 )
-```
-
----
-
-### ━ class:getType() (Shared)
-##### @Objective: Retrieves class's type.
-```lua
-local string: type = self:getType()
 ```
 
 ---
