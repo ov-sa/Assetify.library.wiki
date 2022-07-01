@@ -5,6 +5,8 @@
 
 ### ━ Features
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Table)
+- [Math](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math)
+  - [Quat](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math-Quat)
 - [Namespacer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Namespacer)
 - [File System](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-File-System)
 - [Timer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Timer)
