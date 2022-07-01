@@ -12,40 +12,40 @@ loadstring(exports.assetify_library:import("filesystem"))()
 ```
 
 ## ━ APIs
-### ━ file:exists() (Shared)
+### ━ assetify.file:exists() (Shared)
 ##### @Objective: Verifies whether the specified file exists.
 ```lua
-local bool: result = file:exists(
+local bool: result = assetify.file:exists(
   string: path
 )
 ```
 
 ---
 
-### ━ file:delete() (Shared)
+### ━ assetify.file:delete() (Shared)
 ##### @Objective: Deletes the specified file.
 ```lua
-local bool: result = file:delete(
+local bool: result = assetify.file:delete(
   string: path
 )
 ```
 
 ---
 
-### ━ file:read() (Shared)
+### ━ assetify.file:read() (Shared)
 ##### @Objective: Retrieves specified path's buffer data.
 ```lua
-local string: result = file:read(
+local string: result = assetify.file:read(
   string: path
 )
 ```
 
 ---
 
-### ━ file:write() (Shared)
+### ━ assetify.file:write() (Shared)
 ##### @Objective: Writes buffer data to a specified path.
 ```lua
-local bool: result = file:write(
+local bool: result = assetify.file:write(
   string: path,
   string: data
 )
@@ -53,10 +53,10 @@ local bool: result = file:write(
 
 ---
 
-### ━ file:parseURL() (Shared)
+### ━ assetify.file:parseURL() (Shared)
 ##### @Objective: Parses url & returns all possible known datas.
 ```lua
-local table: result = file:parseURL(
+local table: result = assetify.file:parseURL(
   string: path
 )
 
@@ -71,10 +71,10 @@ result: {
 
 ---
 
-### ━ file:resolveURL() (Shared)
+### ━ assetify.file:resolveURL() (Shared)
 ##### @Objective: Resolves & returns resolved url.
 ```lua
-local string: result = file:resolveURL(
+local string: result = assetify.file:resolveURL(
   string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
   string: chroot --(Optional) If specified resolver will be limited within specified chroot's scope
 )
