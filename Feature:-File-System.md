@@ -4,11 +4,11 @@ File module simulates file system as may have been observed in other languages (
 
 ## ━ How to Import?
 
-It gets imported automatically by default whenever you initialize `assetify`.
+Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
 ```lua
 --Declare it globally only once
-loadstring(exports.assetify_library:import())()
+loadstring(exports.assetify_library:import("filesystem"))()
 ```
 
 ## ━ APIs
