@@ -40,7 +40,7 @@ local bool: result = assetify.namespace:destroy(
 
 ---
 
-### ━ class:getType() (Shared)
+### ━ assetify.class:getType() (Shared)
 ##### @Objective: Retrieves class's type.
 ```lua
 local string: type = self:getType()
@@ -49,12 +49,12 @@ local string: type = self:getType()
 ---
 
 
-### ━ class:create() (Shared)
+### ━ assetify.class:create() (Shared)
 ##### @Objective: Creates the specified class.
 > ##### ⚠️ Always ensure to localize the class instance to avoid being exposed to global scope.
 ```lua
 --Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
-local class: cClass = class:create(
+local assetify.class: cClass = assetify.class:create(
   string: type, --Name of your class
   table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
   string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope.
@@ -63,18 +63,18 @@ local class: cClass = class:create(
 
 ---
 
-### ━ class:destroy() (Shared)
+### ━ assetify.class:destroy() (Shared)
 ##### @Objective: Destroys the specified class.
 > ##### ⚠️ Destroying class also destroys all of its belonging instances.
 ```lua
-local bool: result = class:destroy(
-  class: instance
+local bool: result = assetify.class:destroy(
+  assetify.class: instance
 )
 ```
 
 ---
 
-### ━ class:isInstance() (Shared)
+### ━ assetify.class:isInstance() (Shared)
 ##### @Objective: Verifies whether the table is an instance of the specified class.
 ```lua
 local bool: result = self:isInstance(cInstance)
@@ -82,7 +82,7 @@ local bool: result = self:isInstance(cInstance)
 
 ---
 
-### ━ class:createInstance() (Shared)
+### ━ assetify.class:createInstance() (Shared)
 ##### @Objective: Creates an instance of the specified class.
 ```lua
 local class <instance>: cInstance = self:createInstance()
@@ -90,7 +90,7 @@ local class <instance>: cInstance = self:createInstance()
 
 ---
 
-### ━ class:destroyInstance() (Shared)
+### ━ assetify.class:destroyInstance() (Shared)
 ##### @Objective: Destroys specified instance.
 ```lua
 local bool: result = cInstance:destroyInstance()
