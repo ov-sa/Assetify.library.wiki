@@ -16,12 +16,12 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ APIs
 
-### ━ namespace:create() (Shared)
+### ━ assetify.namespace:create() (Shared)
 ##### @Objective: Creates the specified namespace.
 > ##### ⚠️ Always ensure to localize the namespace instance to avoid being exposed to global scope.
 ```lua
 --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
-local namespace: cNamespace = namespace:create(
+local assetify.namespace: cNamespace = assetify.namespace:create(
   string: type --Name of your namespace,
   table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace.
 )
@@ -29,11 +29,11 @@ local namespace: cNamespace = namespace:create(
 
 ---
 
-### ━ namespace:destroy() (Shared)
+### ━ assetify.namespace:destroy() (Shared)
 ##### @Objective: Destroys an existing namespace.
 > ##### ⚠️ Destroying namespace will also destroy any further classes & their instances located within it.
 ```lua
-local bool: result = namespace:destroy(
+local bool: result = assetify.namespace:destroy(
   string: type --Name of your namespace
 )
 ```
