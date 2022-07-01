@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Lua provides built in `math` module by default; However it lacks certain special vendors & classes that are essentially required for most of the generic cases such as `Quat`, `Matrix` etc; thus, the extension!
+Lua provides built in `math` module by default, however it lacks certain special vendors & classes that are essentially required for most of the generic cases such as `Quat`, `Matrix` etc; thus, the extension!
 
 ## ━ How to Import?
 
