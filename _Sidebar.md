@@ -4,7 +4,7 @@
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ### ━ Features
-- [Namespacer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Namespace)
+- [Namespacer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Namespacer)
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Table)
 - [File System](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-File-System)
 - [Timer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Timer)
