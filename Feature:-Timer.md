@@ -16,12 +16,6 @@ loadstring(exports.assetify_library:import("timer"))()
 ### ━ assetify.timer:getType() (Shared)
 ##### @Objective: Retrieve's instance's type.
 ```lua
---Syntax #1:
-local string: result = assetify.timer:getType(
-  timer: self
-)
-
---Syntax #2:
 local string: result = self:getType()
 ```
 
