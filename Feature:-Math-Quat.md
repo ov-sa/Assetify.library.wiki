@@ -88,7 +88,7 @@ local float: x, float: y, float: z = self:toEuler()
 ---
 
 ### ━ math.quat:fromEuler() (Shared)
-##### @Objective: Retrieves euler angles from quat.
+##### @Objective: Creates a quat w/ specified euler angles.
 ```lua
 local quat: cQuat = math.quat:fromEuler(
   float: x,
