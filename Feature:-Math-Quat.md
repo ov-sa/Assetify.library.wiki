@@ -16,6 +16,14 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ APIs
 
+---
+
+### ━ math.quat:getType() (Shared)
+##### @Objective: Retrieve's instance's type.
+```lua
+local string: type = self:getType()
+```
+
 ### ━ math.quat() (Shared)
 ##### @Objective: Creates a quaternion instance.
 ```lua
@@ -25,14 +33,6 @@ local quat: cQuat = math.quat(
   float: z,
   float: w
 )
-```
-
----
-
-### ━ assetify.class:getType() (Shared)
-##### @Objective: Retrieves class's type.
-```lua
-local string: type = self:getType()
 ```
 
 ---
