@@ -16,12 +16,6 @@ loadstring(exports.assetify_library:import("networker"))()
 ### ━ assetify.network:getType() (Shared)
 ##### @Objective: Retrieve's instance's type.
 ```lua
---Syntax #1:
-local string: result = assetify.network:getType(
-  thread: self
-)
-
---Syntax #2:
 local string: result = self:getType()
 ```
 
