@@ -24,6 +24,8 @@ loadstring(exports.assetify_library:import())()
 local string: type = self:getType()
 ```
 
+---
+
 ### ━ math.quat() (Shared)
 ##### @Objective: Creates a quaternion instance.
 ```lua
