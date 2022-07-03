@@ -1,0 +1,16 @@
+## ━ What's the Objective?
+
+Lua provides built in `string` module by default, however its deprived of `utf8` support. This module extends existing `string` module w/ `utf8` features without breaking backwards compatibility!
+
+## ━ How to Import?
+
+It gets imported automatically by default whenever you initialize `assetify`.
+
+```lua
+--Declare it globally only once
+loadstring(exports.assetify_library:import())()
+```
+
+## ━ APIs
+> ### ℹ️ Note:
+> **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend to upgrade to newer syntax.**
