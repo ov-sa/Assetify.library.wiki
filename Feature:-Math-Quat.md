@@ -76,3 +76,23 @@ local quat: cQuat = math.quat:fromAxisAngle(
   float: angle
 )
 ```
+
+---
+
+### ━ math.quat:toEuler() (Shared)
+##### @Objective: Retrieves euler angles from quat.
+```lua
+local float: x, float: y, float: z = self:toEuler()
+```
+
+---
+
+### ━ math.quat:fromEuler() (Shared)
+##### @Objective: Retrieves euler angles from quat.
+```lua
+local quat: cQuat = math.quat:fromEuler(
+  float: x,
+  float: y,
+  float: z
+)
+```
