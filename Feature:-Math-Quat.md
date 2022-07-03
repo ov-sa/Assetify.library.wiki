@@ -16,8 +16,6 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ APIs
 
----
-
 ### ━ math.quat:getType() (Shared)
 ##### @Objective: Retrieve's instance's type.
 ```lua
