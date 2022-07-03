@@ -5,7 +5,6 @@ numbers on 4 dimensions (1 real & 3 imaginary dimensions). Quats widely known fo
 
 If you still have no idea how useful they are or where to apply/utilize them in the right way, then make sure to watch: https://www.youtube.com/watch?v=jlskQDR8-bY
 
-
 ## ━ How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
