@@ -14,6 +14,32 @@ It gets imported automatically by default whenever you initialize `assetify`.
 loadstring(exports.assetify_library:import())()
 ```
 
+## ━ Operations
+
+### ━ Addition
+```lua
+local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+local resultant = cQuat1 + cQuat2
+```
+
+### ━ Subtraction
+```lua
+local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+local resultant = cQuat1 - cQuat2
+```
+
+### ━ Multiplication
+```lua
+local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+local resultant = cQuat1 * cQuat2
+```
+
+### ━ Division
+```lua
+local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+local resultant = cQuat1 / cQuat2
+```
+
 ## ━ APIs
 
 ### ━ math.quat:getType() (Shared)
