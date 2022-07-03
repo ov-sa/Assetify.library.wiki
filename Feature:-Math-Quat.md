@@ -52,3 +52,16 @@ local quat: self = self:scale(scale)
 ```
 
 ---
+
+### ━ math.quat:setAxisAngle() (Shared)
+##### @Objective: Sets quat's axis angles.
+```lua
+local quat: self = self:setAxisAngle(
+  float: x,
+  float: y,
+  float: z,
+  float: angle
+)
+```
+
+---
