@@ -65,3 +65,14 @@ local quat: self = self:setAxisAngle(
 ```
 
 ---
+
+### ━ math.quat:fromAxisAngle() (Shared)
+##### @Objective: Creates a quat w/ specified axis angles.
+```lua
+local quat: cQuat = math.quat:fromAxisAngle(
+  float: x,
+  float: y,
+  float: z,
+  float: angle
+)
+```
