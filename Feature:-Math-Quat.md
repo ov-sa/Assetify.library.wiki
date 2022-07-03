@@ -45,50 +45,10 @@ local bool: result = self:destroy()
 
 ---
 
-
-### ━ assetify.class:create() (Shared)
-##### @Objective: Creates the specified class.
-> ##### ⚠️ Always ensure to localize the class instance to avoid being exposed to global scope.
+### ━ math.quat:scale() (Shared)
+##### @Objective: Scales quat w/ specified scale.
 ```lua
---Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
-local assetify.class: cClass = assetify.class:create(
-  string: type, --Name of your class
-  table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
-  string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope.
-)
+local quat: self = self:scale(scale)
 ```
 
 ---
-
-### ━ assetify.class:destroy() (Shared)
-##### @Objective: Destroys the specified class.
-> ##### ⚠️ Destroying class also destroys all of its belonging instances.
-```lua
-local bool: result = assetify.class:destroy(
-  assetify.class: instance
-)
-```
-
----
-
-### ━ assetify.class:isInstance() (Shared)
-##### @Objective: Verifies whether the table is an instance of the specified class.
-```lua
-local bool: result = self:isInstance(cInstance)
-```
-
----
-
-### ━ assetify.class:createInstance() (Shared)
-##### @Objective: Creates an instance of the specified class.
-```lua
-local class <instance>: cInstance = self:createInstance()
-```
-
----
-
-### ━ assetify.class:destroyInstance() (Shared)
-##### @Objective: Destroys specified instance.
-```lua
-local bool: result = cInstance:destroyInstance()
-```
