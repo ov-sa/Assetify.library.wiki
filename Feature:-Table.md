@@ -39,6 +39,26 @@ local ~: ...values = table:unpack(
 
 ---
 
+### ━ table:encode() (Shared)
+##### @Objective: Encodes specified table into a valid JSON string.
+```lua
+local string: baseString = table:encode(
+  table: baseTable
+)
+```
+
+---
+
+### ━ table:decode() (Shared)
+##### @Objective: Decodes a valid encoded string into a table.
+```lua
+local table: baseTable = table:decode(
+  table: baseString
+)
+```
+
+---
+
 ### ━ table:clone() (Shared)
 ##### @Objective: Clones an existing table.
 ```lua
