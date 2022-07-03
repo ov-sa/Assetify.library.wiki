@@ -19,7 +19,7 @@ loadstring(exports.assetify_library:import())()
 ### ━ math.quat() (Shared)
 ##### @Objective: Creates a quaternion instance.
 ```lua
-local quaternion: cQuat = math.quat(
+local quat: cQuat = math.quat(
   float: x,
   float: y,
   float: z,
