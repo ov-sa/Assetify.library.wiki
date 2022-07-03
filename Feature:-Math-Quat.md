@@ -7,11 +7,11 @@ If you still have no idea how useful they are or where to apply/utilize them in 
 
 ## ━ How to Import?
 
-Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+It gets imported automatically by default whenever you initialize `assetify`.
 
 ```lua
 --Declare it globally only once
-loadstring(exports.assetify_library:import("namespacer"))()
+loadstring(exports.assetify_library:import())()
 ```
 
 ## ━ APIs
