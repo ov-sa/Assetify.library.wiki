@@ -38,7 +38,7 @@ local quat: cQuat = math.quat(
 ---
 
 ### ━ math.quat:destroy() (Shared)
-##### @Objective: Scales the quat w/ specified value.
+##### @Objective: Destroys an existing quat.
 ```lua
 local bool: result = self:destroy()
 ```
