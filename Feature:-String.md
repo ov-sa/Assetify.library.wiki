@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Lua provides built in `string` module by default, however its deprived of `utf8` support. UTF8 are essential especially when trying to use non ASCII characters such as 'cyrillic' etc. This module extends existing `string` module while adding `utf8` support without breaking backwards compatibility!
+Lua provides built in `string` module by default, however its deprived of `utf8` support. utf8 is essential especially when trying to work w/ non ASCII characters such as 'cyrillic' etc. This module extends existing `string` module while adding `utf8` support without breaking backwards compatibility!
 
 ## ━ How to Import?
 
