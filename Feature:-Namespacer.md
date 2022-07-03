@@ -77,7 +77,9 @@ local bool: result = assetify.class:destroy(
 ### ━ assetify.class:isInstance() (Shared)
 ##### @Objective: Verifies whether the table is an instance of the specified class.
 ```lua
-local bool: result = self:isInstance(cInstance)
+local bool: result = self:isInstance(
+  class <instance>: cInstance
+)
 ```
 
 ---
