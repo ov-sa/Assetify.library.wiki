@@ -29,21 +29,20 @@ local quat: cQuat = math.quat(
 
 ---
 
-### ━ assetify.namespace:destroy() (Shared)
-##### @Objective: Destroys an existing namespace.
-> ##### ⚠️ Destroying namespace will also destroy any further classes & their instances located within it.
-```lua
-local bool: result = assetify.namespace:destroy(
-  string: type --Name of your namespace
-)
-```
-
----
-
 ### ━ assetify.class:getType() (Shared)
 ##### @Objective: Retrieves class's type.
 ```lua
 local string: type = self:getType()
+```
+
+---
+
+### ━ math.quat:scale() (Shared)
+##### @Objective: Scales the quat w/ specified value.
+```lua
+local quat: self = self:scale(
+  float: scale
+)
 ```
 
 ---
