@@ -30,6 +30,7 @@ local resultant = cQuat1 - cQuat2
 
 ### Multiplication
 ```lua
+--Note: Quaternion multiplications aren't commutative!
 local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
 local resultant = cQuat1 * cQuat2
 ```
