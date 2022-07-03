@@ -96,7 +96,7 @@ local bool: result = self:resume({
 ---
 
 ### ━ assetify.thread:sleep() (Shared)
-##### @Objective: Pauses the current for specified duration.
+##### @Objective: Pauses the current thread for specified duration.
 ```lua
 --Duration must in milliseconds
 local bool: result = self:sleep(
