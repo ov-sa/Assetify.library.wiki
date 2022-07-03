@@ -16,25 +16,25 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ Operations
 
-### ━ Addition
+### Addition
 ```lua
 local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
 local resultant = cQuat1 + cQuat2
 ```
 
-### ━ Subtraction
+### Subtraction
 ```lua
 local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
 local resultant = cQuat1 - cQuat2
 ```
 
-### ━ Multiplication
+### Multiplication
 ```lua
 local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
 local resultant = cQuat1 * cQuat2
 ```
 
-### ━ Division
+### Division
 ```lua
 local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
 local resultant = cQuat1 / cQuat2
