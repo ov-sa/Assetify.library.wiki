@@ -21,7 +21,7 @@ loadstring(exports.assetify_library:import("namespacer"))()
 > ##### ⚠️ Always ensure to localize the namespace instance to avoid being exposed to global scope.
 ```lua
 --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
-local assetify.namespace: cNamespace = assetify.namespace:create(
+local namespace: cNamespace = assetify.namespace:create(
   string: type --Name of your namespace,
   table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace.
 )
@@ -54,7 +54,7 @@ local string: type = self:getType()
 > ##### ⚠️ Always ensure to localize the class instance to avoid being exposed to global scope.
 ```lua
 --Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
-local assetify.class: cClass = assetify.class:create(
+local class: cClass = assetify.class:create(
   string: type, --Name of your class
   table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
   string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope.
@@ -68,7 +68,7 @@ local assetify.class: cClass = assetify.class:create(
 > ##### ⚠️ Destroying class also destroys all of its belonging instances.
 ```lua
 local bool: result = assetify.class:destroy(
-  assetify.class: instance
+  class: instance
 )
 ```
 
