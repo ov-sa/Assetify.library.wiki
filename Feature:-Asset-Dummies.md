@@ -12,7 +12,7 @@ Dummies are used to create static clones of pre-existing assets, which could be 
         rotation = {x = 0, y = 0, z = 0}, --(Optional)
         dimension = 0, --(Optional)
         interior = 0, --(Optional)
-        syncRate = 0 --(Optional) Higher the sync rate, better the FPS (Use it wisely for example dynamically controlling depending distance of remote players from client)
+        syncRate = 0 --(Optional) Higher the sync rate, better the FPS (Use it wisely for example dynamically controlling depending on the distance of remote players from client)
     }
     ```
 
