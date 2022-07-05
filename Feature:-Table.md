@@ -123,3 +123,14 @@ local bool: result = table:remove(
   int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
 )
 ```
+
+---
+
+### ━ table:forEach() (Shared)
+##### @Objective: Removes specified index from an existing table.
+```lua
+local bool: result = table:forEach(
+  table: baseTable,
+  function: exec(int: index, ~: value)
+)
+```
