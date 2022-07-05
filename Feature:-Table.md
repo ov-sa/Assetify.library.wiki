@@ -86,6 +86,7 @@ local string: result = table:concat(
 ### ━ table:keys() (Shared)
 ##### @Objective: Retrieves a list of keys an existing table.
 ```lua
+--Note: This retrieves keys even the ones allocated w/ nil/false values!
 local string: result = table:keys(
   table: baseTable
 )
