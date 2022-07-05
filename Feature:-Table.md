@@ -83,6 +83,16 @@ local string: result = table:concat(
 
 ---
 
+### ━ table:keys() (Shared)
+##### @Objective: Retrieves a list of keys an existing table.
+```lua
+local string: result = table:keys(
+  table: baseTable
+)
+```
+
+---
+
 ### ━ table:insert() (Shared)
 ##### @Objective: Inserts specified value into an existing table.
 ```lua
