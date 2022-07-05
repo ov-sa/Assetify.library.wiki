@@ -129,7 +129,7 @@ local bool: result = table:remove(
 ### ━ table:forEach() (Shared)
 ##### @Objective: Loops throughout the numeric indexes of the table while retrieving its value.
 ```lua
---Note: This works even w/ indexes allocated w/ nil/false values!
+--Note: This works even for the indexes allocated w/ nil/false values!
 local bool: result = table:forEach(
   table: baseTable,
   function: exec(int: index, ~: value)
