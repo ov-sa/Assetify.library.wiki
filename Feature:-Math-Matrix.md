@@ -15,19 +15,19 @@ loadstring(exports.assetify_library:import())()
 
 ### Addition
 ```lua
-local cMatrix1, cMatrix2 = math.matrix(1, 1, 1, 1), math.matrix(2, 2, 2, 2)
+local cMatrix1, cMatrix2 = math.matrix({1, 1, 1, 1}, {1, 1, 1, 1}), math.matrix({2, 2, 2, 2}, {2, 2, 2, 2})
 local resultant = cMatrix1 + cMatrix2
 ```
 
 ### Subtraction
 ```lua
-local cMatrix1, cMatrix2 = math.matrix(1, 1, 1, 1), math.matrix(2, 2, 2, 2)
+local cMatrix1, cMatrix2 = math.matrix({1, 1, 1, 1}, {1, 1, 1, 1}), math.matrix({2, 2, 2, 2}, {2, 2, 2, 2})
 local resultant = cMatrix1 - cMatrix2
 ```
 
 ### Multiplication
 ```lua
-local cMatrix1, cMatrix2 = math.matrix(1, 1, 1, 1), math.matrix(2, 2, 2, 2)
+local cMatrix1, cMatrix2 = math.matrix({1, 1, 1, 1}, {1, 1, 1, 1}), math.matrix({2, 2, 2, 2}, {2, 2, 2, 2})
 local resultant = cMatrix1 * cMatrix2
 ```
 
@@ -50,7 +50,7 @@ local string: type = self:getType()
 ### ━ math.matrix() (Shared)
 ##### @Objective: Creates a matrix instance.
 ```lua
-local matrix: cQuat = math.matrix(
+local matrix: cMatrix = math.matrix(
   ~: ...{~float: ...values}
 )
 ```
