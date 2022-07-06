@@ -115,5 +115,7 @@ local bool: result = self:await(
 ### ━ assetify.thread:resolve() (Shared)
 ##### @Objective: Explicitly resolves an awaiting thread.
 ```lua
-local bool: result = self:resolve(...)
+local bool: result = self:resolve(
+  ~: ...arguments
+)
 ```
