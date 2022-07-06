@@ -58,7 +58,10 @@ local network: cNetwork = assetify.network:fetch(
 --Note #2: When Async handling is enabled, first parameter is always a thread instance 
 local bool: result = self:on(
   function: exec,
-  bool: isAsync
+  table: {
+    isAsync = true, --Enabling this makes the handler to run asynchronously 
+    subscriptionLimit = 5 --Enabling this limits the number of subscription
+  }
 )
 ```
 
