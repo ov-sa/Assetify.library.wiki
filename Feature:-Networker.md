@@ -59,8 +59,8 @@ local network: cNetwork = assetify.network:fetch(
 local bool: result = self:on(
   function: exec,
   table: {
-    isAsync = true, --Enabling this makes the handler to run asynchronously 
-    subscriptionLimit = 5 --Enabling this limits the number of subscription
+    bool: isAsync = true, --Enabling this makes the handler to run asynchronously 
+    int: subscriptionLimit = 5 --Enabling this limits the number of subscription
   }
 )
 ```
