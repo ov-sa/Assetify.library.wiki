@@ -68,5 +68,20 @@ local bool: result = self:destroy()
 ### ━ math.matrix:scale() (Shared)
 ##### @Objective: Scales matrix w/ specified scale.
 ```lua
-local matrix: self = self:scale(scale)
+local matrix: self = self:scale(
+  float: scale
+)
+```
+
+---
+
+### ━ math.matrix:transform() (Shared)
+##### @Objective: Transforms a valid location matrix.
+```lua
+local matrix: self = self:transform(
+  matrix: rotationMatrix,
+  float: x, --Note: All coordinates must be relative
+  float: y, --Note: All coordinates must be relative
+  float: z --Note: All coordinates must be relative
+)
 ```
