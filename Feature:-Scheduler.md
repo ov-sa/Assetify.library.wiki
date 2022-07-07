@@ -17,7 +17,7 @@ loadstring(exports.assetify_library:import("scheduler"))()
 ##### @Objective: Executes specified function as soon as the library gets loaded.
 ```lua
 local bool: result = assetify.scheduler.execOnLoad(
-  function: execFunc
+  function: exec
 )
 ```
 
@@ -27,7 +27,7 @@ local bool: result = assetify.scheduler.execOnLoad(
 ##### @Objective: Executes specified function as soon as the library's modules gets loaded.
 ```lua
 local bool: result = assetify.scheduler.execOnModuleLoad(
-  function: execFunc
+  function: exec
 )
 ```
 
@@ -38,7 +38,7 @@ local bool: result = assetify.scheduler.execOnModuleLoad(
 > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
 ```lua
 local bool: result = assetify.scheduler.execScheduleOnLoad(
-  function: execFunc
+  function: exec
 )
 ```
 
@@ -49,7 +49,7 @@ local bool: result = assetify.scheduler.execScheduleOnLoad(
 > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
 ```lua
 local bool: result = assetify.scheduler.execScheduleOnModuleLoad(
-  function: execFunc
+  function: exec
 )
 ```
 
