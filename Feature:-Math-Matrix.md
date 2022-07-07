@@ -79,7 +79,7 @@ local matrix: self = self:scale(
 ##### @Objective: Transforms a valid location matrix.
 ```lua
 --Note: All coordinates must be offsets, i.e, they must be relative
-local matrix: self = self:transform(
+local matrix: cMatrix = self:transform(
   matrix: rotationMatrix,
   float: x,
   float: y,
