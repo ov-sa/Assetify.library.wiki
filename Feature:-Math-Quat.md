@@ -75,7 +75,9 @@ local bool: result = self:destroy()
 ### ━ math.quat:scale() (Shared)
 ##### @Objective: Scales quat w/ specified scale.
 ```lua
-local quat: self = self:scale(scale)
+local quat: self = self:scale(
+  float: scale
+)
 ```
 
 ---
