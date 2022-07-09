@@ -13,8 +13,8 @@ loadstring(exports.assetify_library:import())()
 
 ## ━ Modules
 
-- #### [Quat](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Quat)
-- #### [Matrix](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Matrix)
+- [**Quat**](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Quat)
+- [**Matrix**](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Matrix)
 
 ## ━ APIs
 > ### ℹ️ Note:
