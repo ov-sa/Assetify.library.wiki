@@ -76,7 +76,7 @@ local table: result = table:clone(
 local string: result = table:inspect(
   table: baseTable,
   bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
-  int: limit --(Optional) Recursive limit. By default its restricted to 1
+  int: limit --(Optional) Recursive limit. By default its restricted to 1.
 )
 ```
 
