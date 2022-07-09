@@ -15,8 +15,6 @@ loadstring(exports.assetify_library:import())()
 > ### ℹ️ Note:
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend to upgrade to newer syntax.**
 
----
-
 ### ━ table:pack() (Shared)
 ##### @Objective: Packs all specified values into an ordered table.
 ```lua
