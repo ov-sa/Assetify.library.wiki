@@ -71,12 +71,12 @@ local table: result = table:clone(
 ---
 
 ### ━ table:inspect() (Shared)
-##### @Objective: Clones an existing table.
+##### @Objective: Retrieves human readable format of the table.
 ```lua
-local table: result = table:inspect(
+local string: result = table:inspect(
   table: baseTable,
   bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
-  int: limit, --(Optional) Recursive limit. By default its restricted to 1
+  int: limit --(Optional) Recursive limit. By default its restricted to 1
 )
 ```
 
