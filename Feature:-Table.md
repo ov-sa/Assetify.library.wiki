@@ -70,19 +70,6 @@ local table: result = table:clone(
 
 ---
 
-### ━ table:concat() (Shared)
-##### @Objective: Concatenates all table's values and returns the resultant.
-```lua
-local string: result = table:concat(
-  table: baseTable,
-  string: separator, --(Optional)
-  int: startIndex, --(Optional)
-  int: endIndex, --(Optional)
-)
-```
-
----
-
 ### ━ table:keys() (Shared)
 ##### @Objective: Retrieves a list of keys an existing table.
 ```lua
