@@ -6,8 +6,8 @@
 ### ━ Features
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Table)
 - [Math](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math)
-  - [Quat](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math-Quat)
-  - [Matrix](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math-Matrix)
+  - [Quat](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Quat)
+  - [Matrix](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Matrix)
 - [String](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-String)
 - [Namespacer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Namespacer)
 - [File System](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-File-System)
