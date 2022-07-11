@@ -21,3 +21,13 @@ loadstring(exports.assetify_library:import())()
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
 
 ---
+
+### ━ math.pack() (Shared)
+##### @Objective: Packs all specified values into an ordered table.
+```lua
+--Note: This preserves even nil/false values!
+local float: result = math.pack(
+  ~: ...values
+)
+```
+
