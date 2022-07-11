@@ -20,7 +20,7 @@ loadstring(exports.assetify_library:import())()
 ### ━ string.parse() (Shared)
 ##### @Objective: Parses and returns possible value out of the string.
 ```lua
-local float: result = string.parse(
+local ~: result = string.parse(
   string: baseString
 )
 ```
@@ -30,7 +30,7 @@ local float: result = string.parse(
 ### ━ string.encode() (Shared)
 ##### @Objective: Encodes the data using specified options.
 ```lua
-local float: result = string.encode(
+local string: result = string.encode(
   string: type,
   string: baseString
   table: options
@@ -42,7 +42,7 @@ local float: result = string.encode(
 ### ━ string.decode() (Shared)
 ##### @Objective: Decodes the encoded data using specified options.
 ```lua
-local float: result = string.decode(
+local string: result = string.decode(
   string: type,
   string: baseString
   table: options
@@ -65,7 +65,7 @@ local table: result = string.split(
 ### ━ string.kern() (Shared)
 ##### @Objective: Kerns the data using specified kerner.
 ```lua
-local table: result = string.kern(
+local string: result = string.kern(
   string: baseString
   string: kerner --(Optional) By default it use " " as kerner if left unspecified
 )
