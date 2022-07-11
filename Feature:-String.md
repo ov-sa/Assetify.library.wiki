@@ -48,3 +48,25 @@ local float: result = string.decode(
   table: options
 )
 ```
+
+---
+
+### ━ string.split() (Shared)
+##### @Objective: Splits the data using specified separator.
+```lua
+local table: result = string.split(
+  string: baseString
+  string: separator
+)
+```
+
+---
+
+### ━ string.kern() (Shared)
+##### @Objective: Kerns the data using specified kerner.
+```lua
+local table: result = string.kern(
+  string: baseString
+  string: kerner --(Optional) By default it use " " as kerner if left unspecified
+)
+```
