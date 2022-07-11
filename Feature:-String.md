@@ -24,3 +24,27 @@ local float: result = string.parse(
   string: baseString
 )
 ```
+
+---
+
+### ━ string.encode() (Shared)
+##### @Objective: Encodes the data using specified options.
+```lua
+local float: result = string.encode(
+  string: type,
+  string: baseString
+  table: options
+)
+```
+
+---
+
+### ━ string.decode() (Shared)
+##### @Objective: Decodes the encoded data using specified options.
+```lua
+local float: result = string.decode(
+  string: type,
+  string: baseString
+  table: options
+)
+```
