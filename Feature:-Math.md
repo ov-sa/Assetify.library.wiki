@@ -45,7 +45,7 @@ local float: result = math.percent(
 ---
 
 ### ━ math.findDistance2D() (Shared)
-##### @Objective: Retrieves distance b/w two 2D-Coords.
+##### @Objective: Retrieves distance b/w two 2D-Points.
 ```lua
 local float: result = math.findDistance2D(
   float: x1,
@@ -59,7 +59,7 @@ local float: result = math.findDistance2D(
 ---
 
 ### ━ math.findDistance3D() (Shared)
-##### @Objective: Retrieves distance b/w two 3D-Coords.
+##### @Objective: Retrieves distance b/w two 3D-Points.
 ```lua
 local float: result = math.findDistance3D(
   float: x1,
@@ -74,7 +74,7 @@ local float: result = math.findDistance3D(
 ---
 
 ### ━ math.findRotation2D() (Shared)
-##### @Objective: Generates nearest possible rotation b/w two 2D-Coords.
+##### @Objective: Generates nearest possible rotation b/w two 2D-Points.
 ```lua
 local float: result = math.findRotation2D(
   float: x1,
@@ -87,7 +87,7 @@ local float: result = math.findRotation2D(
 ---
 
 ### ━ math.findPointByRotation2D() (Shared)
-##### @Objective: Generates new coordinates of an existing 2D-Point after rotating it by specified distance & rotation angle.
+##### @Objective: Generates new coords of an existing 2D-Point after rotating it by specified distance & rotation angle.
 ```lua
 local float: result = math.findPointByRotation2D(
   float: x,
