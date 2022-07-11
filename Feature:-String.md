@@ -31,8 +31,8 @@ local ~: result = string.parse(
 ##### @Objective: Encodes the data using specified options.
 ```lua
 local string: result = string.encode(
+  string: baseString,
   string: type,
-  string: baseString
   table: options
 )
 
@@ -48,8 +48,8 @@ options: {
 ##### @Objective: Decodes the encoded data using specified options.
 ```lua
 local string: result = string.decode(
+  string: baseString,
   string: type,
-  string: baseString
   table: options
 )
 
