@@ -34,7 +34,7 @@ local float: result = math.round(
 ---
 
 ### ━ math.percent() (Shared)
-##### @Objective: Retrieves specified percentage of specified value.
+##### @Objective: Retrieves specified percentage of the value.
 ```lua
 local float: result = math.percent(
   float: value,
@@ -87,7 +87,7 @@ local float: result = math.findRotation2D(
 ---
 
 ### ━ math.findPointByRotation2D() (Shared)
-##### @Objective: Generates new coordinates of an existing 2D-Point after rotating it.
+##### @Objective: Generates new coordinates of an existing 2D-Point after rotating it by using specified distance & rotation angle.
 ```lua
 local float: result = math.findPointByRotation2D(
   float: x,
