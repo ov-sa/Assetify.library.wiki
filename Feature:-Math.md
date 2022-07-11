@@ -70,3 +70,16 @@ local float: result = math.findDistance3D(
   float: z2
 )
 ```
+
+---
+
+### ━ math.findRotation2D() (Shared)
+##### @Objective: Generates nearest possible rotation b/w two 2D-Coords.
+```lua
+local float: result = math.findRotation2D(
+  float: x1,
+  float: y1,
+  float: x2,
+  float: y2
+)
+```
