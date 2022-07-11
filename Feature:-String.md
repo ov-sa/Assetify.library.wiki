@@ -16,3 +16,11 @@ loadstring(exports.assetify_library:import())()
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
 
 ---
+
+### ━ string.parse() (Shared)
+##### @Objective: Parses and returns possible value out of the string.
+```lua
+local float: result = string.parse(
+  string: baseString
+)
+```
