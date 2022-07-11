@@ -36,6 +36,7 @@ local string: result = string.encode(
   table: options
 )
 
+type: tea, aes128
 options: {
   string: key = encryptKey
 }
@@ -52,6 +53,7 @@ local string: result = string.decode(
   table: options
 )
 
+type: tea, aes128
 options: {
   string: key = encryptKey
 }
