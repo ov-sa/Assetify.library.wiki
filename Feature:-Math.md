@@ -87,7 +87,7 @@ local float: result = math.findRotation2D(
 ---
 
 ### ━ math.findPointByRotation2D() (Shared)
-##### @Objective: Generates new coordinates of an existing 2D-Point after rotating it by using specified distance & rotation angle.
+##### @Objective: Generates new coordinates of an existing 2D-Point after rotating it by specified distance & rotation angle.
 ```lua
 local float: result = math.findPointByRotation2D(
   float: x,
