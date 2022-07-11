@@ -27,7 +27,7 @@ loadstring(exports.assetify_library:import())()
 ```lua
 local float: result = math.round(
   float: number,
-  int: decimals --(Optional) By default its 0 if left unspecified.
+  int: decimals --(Optional) By default its 0 if left unspecified
 )
 ```
 
