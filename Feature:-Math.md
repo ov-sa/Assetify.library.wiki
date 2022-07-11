@@ -59,7 +59,7 @@ local float: result = math.findDistance2D(
 ---
 
 ### ━ math.findDistance3D() (Shared)
-##### @Objective: Retrieves distance b/w two 2D-Coords.
+##### @Objective: Retrieves distance b/w two 3D-Coords.
 ```lua
 local float: result = math.findDistance3D(
   float: x1,
