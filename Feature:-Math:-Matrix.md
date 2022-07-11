@@ -1,6 +1,8 @@
 ## ━ What's the Objective?
 
+Matrices are collection of variables represented in tabular format (Rows & Columns). Often we've have to deal with multiple coordinates when either dealing with general or complex mathematics; Matrices do help a lot to make the workflow even easier. Moreover they are also widely used in games for representing element's positional/rotational matrix.
 
+If you still have no idea how useful they are or where to apply/utilize them in the right way, then make sure to read: https://personalpages.manchester.ac.uk/staff/ctdodson/matrices.pdf
 
 ## ━ How to Import?
 
