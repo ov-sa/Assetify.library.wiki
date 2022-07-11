@@ -45,7 +45,21 @@ local float: result = math.percent(
 ---
 
 ### ━ math.findDistance2D() (Shared)
-##### @Objective: Retrieves distance b/w 2 2D-Coords.
+##### @Objective: Retrieves distance b/w two 2D-Coords.
+```lua
+local float: result = math.findDistance2D(
+  float: x1,
+  float: x2,
+  float: y1,
+  float: y2
+)
+```
+
+
+---
+
+### ━ math.findDistance2D() (Shared)
+##### @Objective: Retrieves distance b/w two 2D-Coords.
 ```lua
 local float: result = math.findDistance2D(
   float: x1,
