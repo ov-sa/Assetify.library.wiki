@@ -35,6 +35,10 @@ local string: result = string.encode(
   string: baseString
   table: options
 )
+
+options: {
+  string: key = encryptKey
+}
 ```
 
 ---
@@ -49,7 +53,7 @@ local string: result = string.decode(
 )
 
 options: {
-  string: key = encryptionKey
+  string: key = encryptKey
 }
 ```
 
@@ -62,10 +66,6 @@ local table: result = string.split(
   string: baseString
   string: separator
 )
-
-options: {
-  string: key = encryptionKey
-}
 ```
 
 ---
