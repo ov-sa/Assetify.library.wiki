@@ -22,8 +22,8 @@ loadstring(exports.assetify_library:import())()
 
 ---
 
-### ━ math.pack() (Shared)
-##### @Objective: Packs all specified values into an ordered table.
+### ━ math.round() (Shared)
+##### @Objective: Rounds a floating point number by specified decimals.
 ```lua
 local float: result = math.round(
   float: number,
