@@ -26,8 +26,9 @@ loadstring(exports.assetify_library:import())()
 ##### @Objective: Packs all specified values into an ordered table.
 ```lua
 --Note: This preserves even nil/false values!
-local float: result = math.pack(
-  ~: ...values
+local float: result = math.round(
+  float: number,
+  int: decimals --(Optional) By default its 0 if left unspecified.
 )
 ```
 
