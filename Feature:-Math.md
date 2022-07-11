@@ -23,11 +23,34 @@ loadstring(exports.assetify_library:import())()
 ---
 
 ### ━ math.round() (Shared)
-##### @Objective: Rounds a floating point number by specified decimals.
+##### @Objective: Rounds a floating point value by specified decimals.
 ```lua
 local float: result = math.round(
-  float: number,
+  float: value,
   int: decimals --(Optional) By default its 0 if left unspecified
 )
 ```
 
+---
+
+### ━ math.percent() (Shared)
+##### @Objective: Retrieves specified percentage of specified value.
+```lua
+local float: result = math.percent(
+  float: value,
+  float: percent
+)
+```
+
+---
+
+### ━ math.findDistance2D() (Shared)
+##### @Objective: Retrieves distance b/w 2 2D-Coords.
+```lua
+local float: result = math.findDistance2D(
+  float: x1,
+  float: x2,
+  float: y1,
+  float: y2
+)
+```
