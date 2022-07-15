@@ -55,7 +55,7 @@ local ~: cDep = assetify.getAssetDep(
 ### ━ assetify.getDownloadProgress() (Client)
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
---Syntax 1: Retrieves overall library's total progress
+--Syntax 1: Retrieves overall library's overall progress
 local float: cDownloaded, float: cBandwidth, float: cProgress, string: cETA = assetify.getDownloadProgress()
 
 --Syntax 2: Retrieves specifically an asset's progress
