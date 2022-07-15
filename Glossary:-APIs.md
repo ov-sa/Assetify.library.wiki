@@ -67,6 +67,17 @@ local bool: cDownloaded, float: cBandwidth, float: cProgress = assetify.getProgr
 
 ---
 
+### ━ assetify.isAssetLoaded() (Client)
+##### @Objective: Fetches valid asset's load state.
+```lua
+local bool: state = assetify.isAssetLoaded(
+  string: assetType,
+  string: assetName
+)
+```
+
+---
+
 ### ━ assetify.getAssetID() (Client)
 ##### @Objective: Fetches loaded asset's model ID.
 ```lua
@@ -74,17 +85,6 @@ local int: modelID = assetify.getAssetID(
   string: assetType,
   string: assetName,
   string: assetClump
-)
-```
-
----
-
-### ━ assetify.isAssetLoaded() (Client)
-##### @Objective: Fetches valid asset's load state.
-```lua
-local bool: state = assetify.isAssetLoaded(
-  string: assetType,
-  string: assetName
 )
 ```
 
