@@ -13,6 +13,16 @@ loadstring(exports.assetify_library:import("scheduler"))()
 
 ## ━ APIs
 
+### ━ assetify.scheduler.execOnBoot() (Shared)
+##### @Objective: Executes specified function as soon as the library gets booted.
+```lua
+local bool: result = assetify.scheduler.execOnBoot(
+  function: exec
+)
+```
+
+---
+
 ### ━ assetify.scheduler.execOnLoad() (Shared)
 ##### @Objective: Executes specified function as soon as the library gets loaded.
 ```lua
@@ -27,6 +37,17 @@ local bool: result = assetify.scheduler.execOnLoad(
 ##### @Objective: Executes specified function as soon as the library's modules gets loaded.
 ```lua
 local bool: result = assetify.scheduler.execOnModuleLoad(
+  function: exec
+)
+```
+
+---
+
+### ━ assetify.scheduler.execScheduleOnBoot() (Shared)
+##### @Objective: Schedules an execution to be fired as soon as the library gets booted.
+> ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+```lua
+local bool: result = assetify.scheduler.execScheduleOnBoot(
   function: exec
 )
 ```
