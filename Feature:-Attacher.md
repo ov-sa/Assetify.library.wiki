@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-None of public 3rd party bone-attachment resources meets/suits our criteria of optimization; We've carefully implemented our port with dynamically controllable sync rate to avoid overusing CPU %. Moreover, Its integrated w/ our custom streamer to boost performance which none of those public ones provide 🤷‍♀️
+None of public 3rd party or built it attachments (bone-attachment etc) resources meets/suits our criteria of optimization; We've carefully implemented our port with dynamically controllable sync rate to avoid overusing CPU %. Moreover, Its integrated w/ our custom streamer to boost performance which none of those built-in or public ones provide 🤷‍♀️
 
 ## ━ How to Import?
 
