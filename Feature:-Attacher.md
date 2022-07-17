@@ -25,8 +25,18 @@ local bool: result = assetify.attacher.setAttachment(
 
 ---
 
-### ━ assetify.attacher.clearAttachment() (Shared)
+### ━ assetify.attacher.setDetachment() (Shared)
 ##### @Objective: Detaches an element from attached parent.
+```lua
+local bool: result = assetify.attacher.setDetachment(
+  element: element
+)
+```
+
+---
+
+### ━ assetify.attacher.clearAttachment() (Shared)
+##### @Objective: Clears element's/parent's attachments.
 ```lua
 local bool: result = assetify.attacher.clearAttachment(
   element: element
