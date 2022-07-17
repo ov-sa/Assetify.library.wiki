@@ -19,7 +19,12 @@ loadstring(exports.assetify_library:import("attacher"))()
 local bool: result = assetify.attacher.setAttachment(
   element: element,
   element: parent,
-  table: boneData
+  float: offX, --(Optional) By default it uses '0' as fallback
+  float: offY, --(Optional) By default it uses '0' as fallback
+  float: offZ, --(Optional) By default it uses '0' as fallback
+  float: rotX, --(Optional) By default it uses '0' as fallback
+  float: rotY, --(Optional) By default it uses '0' as fallback
+  float: rotZ --(Optional) By default it uses '0' as fallback
 )
 ```
 
