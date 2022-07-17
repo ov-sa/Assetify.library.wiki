@@ -19,7 +19,7 @@
 
 ## ━ APIs
 
-### ━ assetify.setBoneAttach() (Shared)
+### ━ assetify.attacher.setBoneAttach() (Shared)
 ##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
 local bool: result = assetify.attacher.setBoneAttach(
