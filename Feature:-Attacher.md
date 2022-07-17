@@ -13,10 +13,10 @@ loadstring(exports.assetify_library:import("attacher"))()
 
 ## ━ APIs
 
-### ━ assetify.setBoneAttach() (Shared)
+### ━ assetify.attacher.setAttachment() (Shared)
 ##### @Objective: Attaches an element to a valid parent's bone.
 ```lua
-local bool: result = assetify.attacher.setBoneAttach(
+local bool: result = assetify.attacher.setAttachment(
   element: element,
   element: parent,
   table: boneData
@@ -25,10 +25,10 @@ local bool: result = assetify.attacher.setBoneAttach(
 
 ---
 
-### ━ assetify.setBoneDetach() (Shared)
+### ━ assetify.attacher.clearAttachment() (Shared)
 ##### @Objective: Detaches an element from attached parent.
 ```lua
-local bool: result = assetify.attacher.setBoneDetach(
+local bool: result = assetify.attacher.clearAttachment(
   element: element
 )
 ```
