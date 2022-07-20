@@ -80,3 +80,13 @@ local string: result = string.kern(
   string: kerner --(Optional) By default it use " " as kerner if left unspecified
 )
 ```
+
+---
+
+### ━ string.minify() (Shared)
+##### @Objective: Minifies the specified data.
+```lua
+local string: result = string.minify(
+  string: baseString
+)
+```
