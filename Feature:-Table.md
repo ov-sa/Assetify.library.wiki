@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tables` which pretty much explains how much worth it is. This custom modification of the built in `table` module was essentially needed for us due to artifacts when trying to insert/remove/unpack/pack indexes with nil/false values. This issue is fixed on newer Lua versions; However MTA is bound to an older version for compatibility reasons.
+REST APIs are software interface that allows you to `GET`, `PUT`, `POST` & `DELETE` data via HTTP queries. It’s based on RESTful technology, an architectural style, and a communication strategy that’s common in web services development. Rest APIs are widely used due to its flexibility, scalability and ease of integration in everyday web applications.
 
 ## ━ How to Import?
 
