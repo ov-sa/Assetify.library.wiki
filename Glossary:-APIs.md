@@ -167,7 +167,7 @@ local shader: cShader = assetify.createShader(
 ---
 
 ### ━ assetify.clearWorld() (Client)
-##### @Objective: Clears default environment.
+##### @Objective: Clears native environment.
 ```lua
 local bool: result = assetify.clearWorld()
 ```
@@ -175,7 +175,7 @@ local bool: result = assetify.clearWorld()
 ---
 
 ### ━ assetify.restoreWorld() (Client)
-##### @Objective: Restores default environment.
+##### @Objective: Restores native environment.
 ```lua
 local bool: result = assetify.restoreWorld()
 ```
@@ -183,7 +183,7 @@ local bool: result = assetify.restoreWorld()
 ---
 
 ### ━ assetify.toggleOcclusions() (Client)
-##### @Objective: Toggles default occlusions.
+##### @Objective: Toggles native occlusions.
 ```lua
 local bool: result = assetify.toggleOcclusions(
   bool: state
