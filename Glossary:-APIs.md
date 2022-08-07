@@ -182,6 +182,16 @@ local bool: result = assetify.restoreWorld()
 
 ---
 
+### ━ assetify.toggleOcclusions() (Client)
+##### @Objective: Toggles default occlusions.
+```lua
+local bool: result = assetify.toggleOcclusions(
+  bool: state
+)
+```
+
+---
+
 ### ━ assetify.clearModel() (Client)
 ##### @Objective: Clears model's buffer and dict.
 ```lua
