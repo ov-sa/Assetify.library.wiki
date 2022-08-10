@@ -75,3 +75,13 @@ local bool: result = assetify.renderer.setMinuteDuration(
   float: duration
 )
 ```
+
+---
+
+### ━ assetify.renderer.setAntiAliasing() (Client)
+##### @Objective: Sets anti-aliasing intensity.
+```lua
+local bool: result = assetify.renderer.setAntiAliasing(
+  float: intensity
+)
+```
