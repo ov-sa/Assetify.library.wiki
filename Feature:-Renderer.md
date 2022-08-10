@@ -91,5 +91,5 @@ local bool: result = assetify.renderer.setAntiAliasing(
 ### ━ assetify.renderer.getAntiAliasing() (Client)
 ##### @Objective: Retrieves anti-aliasing intensity.
 ```lua
-local float: intensity = assetify.renderer.getAntiAliasing()
+local float: result = assetify.renderer.getAntiAliasing()
 ```
