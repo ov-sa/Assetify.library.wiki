@@ -93,3 +93,11 @@ local bool: result = assetify.renderer.setAntiAliasing(
 ```lua
 local float: result = assetify.renderer.getAntiAliasing()
 ```
+
+---
+
+### ━ assetify.renderer.isDynamicSky() (Client)
+##### @Objective: Retrieves dynamic sky's state.
+```lua
+local bool: result = assetify.renderer.isDynamicSky()
+```
