@@ -27,6 +27,16 @@ local ~: result = string.parse(
 
 ---
 
+### ━ string.parseHex() (Shared)
+##### @Objective: Parses and returns possible value out of the string.
+```lua
+local float: r, float: g, float: b = string.parseHex(
+  string: baseString
+)
+```
+
+---
+
 ### ━ string.encode() (Shared)
 ##### @Objective: Encodes the data using specified options.
 ```lua
