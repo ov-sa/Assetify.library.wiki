@@ -28,7 +28,7 @@ local ~: result = string.parse(
 ---
 
 ### ━ string.parseHex() (Shared)
-##### @Objective: Parses and returns possible color values of the string.
+##### @Objective: Parses and returns possible color values of the hex.
 ```lua
 local float: r, float: g, float: b = string.parseHex(
   string: baseString
