@@ -102,6 +102,7 @@ local float: result = assetify.renderer.getAntiAliasing()
 local bool: result = assetify.renderer.isDynamicSky()
 ```
 
+---
 
 ---
 
@@ -110,5 +111,25 @@ local bool: result = assetify.renderer.isDynamicSky()
 ```lua
 local bool: result = assetify.renderer.setDynamicSky(
   bool: state
+)
+```
+
+---
+
+### ━ assetify.renderer.getTimeCycle() (Client)
+##### @Objective: Retrieves dynamic sky's timecyclc.
+```lua
+local table: timecyc = assetify.renderer.getTimeCycle()
+```
+
+---
+
+---
+
+### ━ assetify.renderer.setTimeCycle() (Client)
+##### @Objective: Sets dynamic sky's timecycle.
+```lua
+local bool: result = assetify.renderer.setTimeCycle(
+  table: timecyc
 )
 ```
