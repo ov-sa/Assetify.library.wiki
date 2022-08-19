@@ -124,8 +124,6 @@ local table: timecyc = assetify.renderer.getTimeCycle()
 
 ---
 
----
-
 ### ━ assetify.renderer.setTimeCycle() (Client)
 ##### @Objective: Sets dynamic sky's timecycle.
 ```lua
