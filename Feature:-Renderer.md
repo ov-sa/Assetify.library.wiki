@@ -104,8 +104,6 @@ local bool: result = assetify.renderer.isDynamicSky()
 
 ---
 
----
-
 ### ━ assetify.renderer.setDynamicSky() (Client)
 ##### @Objective: Sets dynamic sky's state.
 ```lua
