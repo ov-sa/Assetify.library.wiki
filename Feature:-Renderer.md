@@ -78,20 +78,20 @@ local bool: result = assetify.renderer.setMinuteDuration(
 
 ---
 
+### ━ assetify.renderer.getAntiAliasing() (Client)
+##### @Objective: Retrieves anti-aliasing intensity.
+```lua
+local float: result = assetify.renderer.getAntiAliasing()
+```
+
+---
+
 ### ━ assetify.renderer.setAntiAliasing() (Client)
 ##### @Objective: Sets anti-aliasing intensity.
 ```lua
 local bool: result = assetify.renderer.setAntiAliasing(
   float: intensity
 )
-```
-
----
-
-### ━ assetify.renderer.getAntiAliasing() (Client)
-##### @Objective: Retrieves anti-aliasing intensity.
-```lua
-local float: result = assetify.renderer.getAntiAliasing()
 ```
 
 ---
@@ -114,8 +114,28 @@ local bool: result = assetify.renderer.setDynamicSky(
 
 ---
 
+### ━ assetify.renderer.getDynamicSunColor() (Client)
+##### @Objective: Retrieves dynamic sun's color.
+```lua
+local float: r, float: g, float: b = assetify.renderer.getDynamicSunColor()
+```
+
+---
+
+### ━ assetify.renderer.setDynamicSunColor() (Client)
+##### @Objective: Sets dynamic sun's color.
+```lua
+local bool: result = assetify.renderer.setDynamicSunColor(
+  float: r,
+  float: g,
+  float: b
+)
+```
+
+---
+
 ### ━ assetify.renderer.isDynamicStars() (Client)
-##### @Objective: Retrieves dynamic sky's stars' state.
+##### @Objective: Retrieves dynamic stars' state.
 ```lua
 local bool: result = assetify.renderer.isDynamicStars()
 ```
@@ -123,7 +143,7 @@ local bool: result = assetify.renderer.isDynamicStars()
 ---
 
 ### ━ assetify.renderer.setDynamicStars() (Client)
-##### @Objective: Sets dynamic sky's stars' state.
+##### @Objective: Sets dynamic stars' state.
 ```lua
 local bool: result = assetify.renderer.setDynamicStars(
   bool: state
