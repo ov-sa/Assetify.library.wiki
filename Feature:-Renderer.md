@@ -178,6 +178,24 @@ local bool: result = assetify.renderer.setDynamicCloudDensity(
 
 ---
 
+### ━ assetify.renderer.getDynamicCloudScale() (Client)
+##### @Objective: Retrieves dynamic cloud's scale.
+```lua
+local float: result = assetify.renderer.getDynamicCloudScale()
+```
+
+---
+
+### ━ assetify.renderer.setDynamicCloudScale() (Client)
+##### @Objective: Sets dynamic cloud's scale.
+```lua
+local bool: result = assetify.renderer.setDynamicCloudScale(
+  float: scale
+)
+```
+
+---
+
 ### ━ assetify.renderer.getDynamicCloudColor() (Client)
 ##### @Objective: Retrieves dynamic cloud's color.
 ```lua
