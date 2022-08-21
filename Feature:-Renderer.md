@@ -114,18 +114,18 @@ local bool: result = assetify.renderer.setDynamicSky(
 
 ---
 
-### ━ assetify.renderer.isDynamicSkyStars() (Client)
+### ━ assetify.renderer.isDynamicStars() (Client)
 ##### @Objective: Retrieves dynamic sky's stars' state.
 ```lua
-local bool: result = assetify.renderer.isDynamicSkyStars()
+local bool: result = assetify.renderer.isDynamicStars()
 ```
 
 ---
 
-### ━ assetify.renderer.setDynamicSkyStars() (Client)
+### ━ assetify.renderer.setDynamicStars() (Client)
 ##### @Objective: Sets dynamic sky's stars' state.
 ```lua
-local bool: result = assetify.renderer.setDynamicSkyStars(
+local bool: result = assetify.renderer.setDynamicStars(
   bool: state
 )
 ```
