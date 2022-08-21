@@ -48,6 +48,14 @@ local table: cVRTs = assetify.renderer.getVirtualRTs()
 
 ---
 
+### ━ assetify.renderer.isTimeSynced() (Client)
+##### @Objective: Retrieves time-sync's state.
+```lua
+local bool: result = assetify.renderer.isTimeSynced()
+```
+
+---
+
 ### ━ assetify.renderer.setTimeSync() (Client)
 ##### @Objective: Sets time-sync's state.
 ```lua
