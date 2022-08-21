@@ -160,6 +160,26 @@ local bool: result = assetify.renderer.setDynamicStars(
 
 ---
 
+### ━ assetify.renderer.getDynamicCloudColor() (Client)
+##### @Objective: Retrieves dynamic cloud's color.
+```lua
+local float: r, float: g, float: b = assetify.renderer.getDynamicCloudColor()
+```
+
+---
+
+### ━ assetify.renderer.setDynamicCloudColor() (Client)
+##### @Objective: Sets dynamic cloud's color.
+```lua
+local bool: result = assetify.renderer.setDynamicCloudColor(
+  float: r,
+  float: g,
+  float: b
+)
+```
+
+---
+
 ### ━ assetify.renderer.getTimeCycle() (Client)
 ##### @Objective: Retrieves dynamic sky's timecyclc.
 ```lua
