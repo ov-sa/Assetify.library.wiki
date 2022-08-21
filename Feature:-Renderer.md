@@ -160,6 +160,24 @@ local bool: result = assetify.renderer.setDynamicStars(
 
 ---
 
+### ━ assetify.renderer.getDynamicCloudDensity() (Client)
+##### @Objective: Retrieves dynamic cloud's density.
+```lua
+local float: result = assetify.renderer.getDynamicCloudDensity()
+```
+
+---
+
+### ━ assetify.renderer.setDynamicCloudDensity() (Client)
+##### @Objective: Sets dynamic cloud's density.
+```lua
+local bool: result = assetify.renderer.setDynamicCloudDensity(
+  float: density
+)
+```
+
+---
+
 ### ━ assetify.renderer.getDynamicCloudColor() (Client)
 ##### @Objective: Retrieves dynamic cloud's color.
 ```lua
