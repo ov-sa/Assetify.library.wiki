@@ -226,6 +226,7 @@ local table: timecyc = assetify.renderer.getTimeCycle()
 
 ### ━ assetify.renderer.setTimeCycle() (Client)
 ##### @Objective: Sets dynamic sky's timecycle.
+> ##### ℹ️ Refer [Assetify:onEntityDataChange](https://github.com/ov-sa/vRPZ-Framework/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecyc.rw) to know more about `timecyc` format!
 ```lua
 local bool: result = assetify.renderer.setTimeCycle(
   table: timecyc
