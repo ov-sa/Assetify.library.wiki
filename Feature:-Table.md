@@ -40,10 +40,11 @@ local ~: ...values = table.unpack(
 ---
 
 ### ━ table.encode() (Shared)
-##### @Objective: Encodes specified table into a valid JSON string.
+##### @Objective: Encodes specified table into a valid string.
 ```lua
 local string: baseString = table.encode(
   table: baseTable
+  string: encoding // (Optional): If left unspecified, it'd falllback to vcl. Supported encodings: vcl & json.
 )
 ```
 
@@ -53,7 +54,8 @@ local string: baseString = table.encode(
 ##### @Objective: Decodes a valid encoded string into a table.
 ```lua
 local table: baseTable = table.decode(
-  table: baseString
+  table: baseString,
+  string: encoding // (Optional): If left unspecified, it'd falllback to vcl. Supported encodings: vcl & json.
 )
 ```
 
