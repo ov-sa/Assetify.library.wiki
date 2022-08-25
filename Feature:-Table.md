@@ -44,7 +44,7 @@ local ~: ...values = table.unpack(
 ```lua
 local string: baseString = table.encode(
   table: baseTable
-  string: encoding // (Optional): If left unspecified, it'd falllback to vcl. Supported encodings: vcl & json.
+  string: encoding --(Optional): If left unspecified, it'd falllback to vcl. Supported encodings: vcl & json.
 )
 ```
 
@@ -55,7 +55,7 @@ local string: baseString = table.encode(
 ```lua
 local table: baseTable = table.decode(
   table: baseString,
-  string: encoding // (Optional): If left unspecified, it'd falllback to vcl. Supported encodings: vcl & json.
+  string: encoding --(Optional): If left unspecified, it'd falllback to vcl. Supported encodings: vcl & json.
 )
 ```
 
