@@ -17,6 +17,16 @@ loadstring(exports.assetify_library:import())()
 
 ---
 
+### ━ string.isVoid() (Shared)
+##### @Objective: Verifies whether the string is void.
+```lua
+local bool: result = string.isVoid(
+  string: baseString
+)
+```
+
+---
+
 ### ━ string.parse() (Shared)
 ##### @Objective: Parses and returns possible value out of the string.
 ```lua
