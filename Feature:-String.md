@@ -104,7 +104,7 @@ local string: result = string.kern(
 ---
 
 ### ━ string.detab() (Shared)
-##### @Objective: Convert tabs to spaces of specified string.
+##### @Objective: Converts specified string's tabs to spaces.
 ```lua
 local string: result = string.detab(
   string: baseString
