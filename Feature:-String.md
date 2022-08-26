@@ -103,6 +103,16 @@ local string: result = string.kern(
 
 ---
 
+### ━ string.detab() (Shared)
+##### @Objective: Convert tabs to spaces of specified string.
+```lua
+local bool: result = string.detab(
+  string: baseString
+)
+```
+
+---
+
 ### ━ string.minify() (Shared)
 ##### @Objective: Minifies the specified data.
 ```lua
