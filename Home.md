@@ -1,5 +1,3 @@
----
-
 ## ━ How to get started?
 
 1. Head over to [Assetify's Releases](https://github.com/ov-sa/Assetify-Library/releases) and download the latest build.
