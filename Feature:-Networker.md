@@ -85,14 +85,14 @@ local bool: result = self:off(
 --#Local
 local bool: result = assetify.network:emit(
   string: name,
-  bool: isRemote,
+  bool: isRemote = false,
   ~: ...arguments
 )
 
 --#Client -> Server
 local bool: result = assetify.network:emit(
   string: name,
-  bool: isRemote,
+  bool: isRemote = true,
   bool: isLatent,
   ~: ...arguments
 )
@@ -100,7 +100,7 @@ local bool: result = assetify.network:emit(
 --#Server -> Client
 local bool: result = assetify.network:emit(
   string: name,
-  bool: isRemote,
+  bool: isRemote = true,
   bool: isLatent,
   player: isReceiver,
   ~: ...arguments
@@ -122,7 +122,7 @@ local bool: result = self:emit(...arguments)
 local bool: result = assetify.network:emitCallback(
   thread: cThread,
   string: name,
-  bool: isRemote,
+  bool: isRemote = false,
   ~: ...arguments
 )
 
@@ -130,7 +130,7 @@ local bool: result = assetify.network:emitCallback(
 local bool: result = assetify.network:emitCallback(
   thread: cThread,
   string: name,
-  bool: isRemote,
+  bool: isRemote = true,
   bool: isLatent,
   ~: ...arguments
 )
@@ -139,7 +139,7 @@ local bool: result = assetify.network:emitCallback(
 local bool: result = assetify.network:emitCallback(
   thread: cThread,
   string: name,
-  bool: isRemote,
+  bool: isRemote = true,
   bool: isLatent,
   player: isReceiver,
   ~: ...arguments
@@ -147,7 +147,7 @@ local bool: result = assetify.network:emitCallback(
 
 
 --Syntax #2 (Local Only):
-local bool: result = self:emit(
+local bool: result = self:emitCallback(
   thread: cThread,
   ~: ...arguments
 )
