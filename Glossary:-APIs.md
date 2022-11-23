@@ -112,6 +112,16 @@ local bool: result = assetify.unloadAsset(
 
 ---
 
+### ━ assetify.loadResource() (Server)
+##### @Objective: Loads hooked resources.
+```lua
+local bool: result = assetify.loadResource(
+  table: resourceFiles
+)
+```
+
+---
+
 ### ━ assetify.loadModule() (Shared)
 ##### @Objective: Loads modules of a valid asset.
 ```lua
