@@ -113,7 +113,7 @@ local bool: result = assetify.unloadAsset(
 ---
 
 ### ━ assetify.loadResource() (Server)
-##### @Objective: Loads hooked resources.
+##### @Objective: Loads hooked resource.
 ```lua
 local bool: result = assetify.loadResource(
   table: resourceFiles
