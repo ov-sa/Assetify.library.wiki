@@ -17,6 +17,30 @@ local bool: state = assetify.isModuleLoaded()
 
 ---
 
+### ━ assetify.isResourceLoaded() (Shared)
+##### @Objective: Verifies whether the current hooked resource's loaded.
+```lua
+local bool: state = assetify.isResourceLoaded()
+```
+
+---
+
+### ━ assetify.isResourceFlushed() (Shared)
+##### @Objective: Verifies whether the current hooked resource's flushed.
+```lua
+local bool: state = assetify.isResourceFlushed()
+```
+
+---
+
+### ━ assetify.isResourceUnloaded() (Shared)
+##### @Objective: Verifies whether the current hooked resource's unloaded.
+```lua
+local bool: state = assetify.isResourceUnloaded()
+```
+
+---
+
 ### ━ assetify.getAssets() (Shared)
 ##### @Objective: Fetches list of valid assets within a pack.
 ```lua
