@@ -116,7 +116,7 @@ local bool: result = assetify.unloadAsset(
 ##### @Objective: Loads hooked resource.
 ```lua
 local bool: result = assetify.loadResource(
-  element: player --(Optional) Request resync of resource to specified player; Requires resource to be loaded prior to resync request
+  element: player --(Optional) Requests resync of resource w/ specified player; Requires resource to be loaded prior to resync request
   table: resourceFiles
 )
 ```
