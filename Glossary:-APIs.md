@@ -118,7 +118,7 @@ local bool: result = assetify.unloadAsset(
 local bool: result = assetify.loadResource(
   element: player --(Optional) Requests sync/resync of resource for selected clients; Requires resource to be loaded prior to resync request
   table: resourceFiles, --Required only while loading the resource
-  bool: isSilent --(Optional) Enabling this prevents auto download unless manually requested for selected clients
+  bool: isSilent --(Optional) Enabling this prevents auto download unless manually requested for selected clients; Required only while loading the resource
 )
 ```
 
