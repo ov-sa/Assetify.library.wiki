@@ -43,6 +43,36 @@ local bool: result = assetify.scheduler.execOnModuleLoad(
 
 ---
 
+### ━ assetify.scheduler.execOnResourceLoad() (Shared)
+##### @Objective: Executes specified function as soon as the current hooked resource gets loaded.
+```lua
+local bool: result = assetify.scheduler.execOnResourceLoad(
+  function: exec
+)
+```
+
+---
+
+### ━ assetify.scheduler.execOnResourceFlush() (Shared)
+##### @Objective: Executes specified function as soon as the current hooked resource gets flushed.
+```lua
+local bool: result = assetify.scheduler.execOnResourceFlush(
+  function: exec
+)
+```
+
+---
+
+### ━ assetify.scheduler.execOnResourceUnload() (Shared)
+##### @Objective: Executes specified function as soon as the current hooked resource gets unloaded.
+```lua
+local bool: result = assetify.scheduler.execOnResourceUnload(
+  function: exec
+)
+```
+
+---
+
 ### ━ assetify.scheduler.execScheduleOnBoot() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the library gets booted.
 > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
