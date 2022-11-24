@@ -128,11 +128,11 @@ local bool: result = assetify.scheduler.execScheduleOnResourceFlush(
 
 ---
 
-### ━ assetify.scheduler.execScheduleOnResourceUnLoad() (Shared)
+### ━ assetify.scheduler.execScheduleOnResourceUnload() (Shared)
 ##### @Objective: Schedules an execution to be fired as soon as the current hooked resource gets unloaded.
 > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
 ```lua
-local bool: result = assetify.scheduler.execScheduleOnResourceUnLoad(
+local bool: result = assetify.scheduler.execScheduleOnResourceUnload(
   function: exec
 )
 ```
