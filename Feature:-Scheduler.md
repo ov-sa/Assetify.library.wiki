@@ -106,6 +106,39 @@ local bool: result = assetify.scheduler.execScheduleOnModuleLoad(
 
 ---
 
+### ━ assetify.scheduler.execScheduleOnResourceLoad() (Shared)
+##### @Objective: Schedules an execution to be fired as soon as the current hooked resource gets loaded.
+> ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+```lua
+local bool: result = assetify.scheduler.execScheduleOnResourceLoad(
+  function: exec
+)
+```
+
+---
+
+### ━ assetify.scheduler.execScheduleOnResourceFlush() (Shared)
+##### @Objective: Schedules an execution to be fired as soon as the current hooked resource gets flushed.
+> ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+```lua
+local bool: result = assetify.scheduler.execScheduleOnResourceFlush(
+  function: exec
+)
+```
+
+---
+
+### ━ assetify.scheduler.execScheduleOnResourceUnLoad() (Shared)
+##### @Objective: Schedules an execution to be fired as soon as the current hooked resource gets unloaded.
+> ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+```lua
+local bool: result = assetify.scheduler.execScheduleOnResourceUnLoad(
+  function: exec
+)
+```
+
+---
+
 ### ━ assetify.scheduler.boot() (Shared)
 ##### @Objective: Boots up all scheduled executions.
 ```lua
