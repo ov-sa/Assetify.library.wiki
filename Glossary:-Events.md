@@ -30,6 +30,36 @@ end)
 
 ---
 
+### ━ Assetify:onResourceLoad (Shared)
+##### @Objective: Fired after hooked resource's loaded.
+```lua
+assetify.network:fetch("Assetify:onResourceLoad", true):on(function(resourceName, resourceSource)
+    print("Resource: "..resourceName.." successfully loaded")
+end)
+```
+
+---
+
+### ━ Assetify:onResourceFlush (Shared)
+##### @Objective: Fired after hooked resource's flushed.
+```lua
+assetify.network:fetch("Assetify:onResourceFlush", true):on(function(resourceName, resourceSource)
+    print("Resource: "..resourceName.." successfully flushed")
+end)
+```
+
+---
+
+### ━ Assetify:onResourceUnload (Shared)
+##### @Objective: Fired after hooked resource's unloaded.
+```lua
+assetify.network:fetch("Assetify:onResourceUnload ", true):on(function(resourceName, resourceSource)
+    print("Resource: "..resourceName.." successfully unloaded")
+end)
+```
+
+---
+
 ### ━ Assetify:onAssetLoad (Client)
 ##### @Objective: Fired when asset is being loaded.
 ```lua
