@@ -91,6 +91,14 @@ local float: cDownloaded, float: cBandwidth, float: cProgress, string: cETA = as
 
 ---
 
+### ━ assetify.getResourceDownloadProgress() (Client)
+##### @Objective: Retrieves current hooked resource's download progress.
+```lua
+local float: cDownloaded, float: cBandwidth, float: cProgress, string: cETA = assetify.getResourceDownloadProgress()
+```
+
+---
+
 ### ━ assetify.isAssetLoaded() (Client)
 ##### @Objective: Fetches valid asset's load state.
 ```lua
