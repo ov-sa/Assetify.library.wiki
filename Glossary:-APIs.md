@@ -80,10 +80,10 @@ local ~: cDep = assetify.getAssetDep(
 ##### @Objective: Retrieves library/asset's download progress.
 ```lua
 --Syntax 1: Retrieves overall library's overall progress
-local float: cDownloaded, float: cBandwidth, float: cProgress, string: cETA = assetify.getDownloadProgress()
+local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getDownloadProgress()
 
 --Syntax 2: Retrieves specifically an asset's progress
-local float: cDownloaded, float: cBandwidth, float: cProgress, string: cETA = assetify.getDownloadProgress(
+local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getDownloadProgress(
   string: assetType,
   string: assetName
 )
@@ -94,7 +94,7 @@ local float: cDownloaded, float: cBandwidth, float: cProgress, string: cETA = as
 ### ━ assetify.getResourceDownloadProgress() (Client)
 ##### @Objective: Retrieves current hooked resource's download progress.
 ```lua
-local float: cDownloaded, float: cBandwidth, float: cProgress, string: cETA = assetify.getResourceDownloadProgress()
+local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getResourceDownloadProgress()
 ```
 
 ---
