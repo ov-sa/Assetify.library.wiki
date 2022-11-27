@@ -60,7 +60,7 @@ local bool: result = self:on(
   function: exec,
   table: {
     bool: isAsync = true, --Enabling this makes the handler to run asynchronously
-    bool: isPrioritized = true --Enabling this prioritizes the handler to execute in the order they were registered
+    bool: isPrioritized = true, --Enabling this prioritizes the handler to execute in the order they were registered
     int: subscriptionLimit = 5 --Enabling this limits the number of subscription
   }
 )
