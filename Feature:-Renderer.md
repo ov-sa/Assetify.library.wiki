@@ -122,6 +122,24 @@ local bool: result = assetify.renderer.setDynamicSky(
 
 ---
 
+### ━ assetify.renderer.isDynamicPrelights() (Client)
+##### @Objective: Retrieves dynamic prelights' state.
+```lua
+local bool: result = assetify.renderer.isDynamicPrelights()
+```
+
+---
+
+### ━ assetify.renderer.setDynamicPrelights() (Client)
+##### @Objective: Sets dynamic prelights' state.
+```lua
+local bool: result = assetify.renderer.setDynamicPrelights(
+  bool: state
+)
+```
+
+---
+
 ### ━ assetify.renderer.getDynamicSunColor() (Client)
 ##### @Objective: Retrieves dynamic sun's color.
 ```lua
