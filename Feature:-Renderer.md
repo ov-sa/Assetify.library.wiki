@@ -104,6 +104,24 @@ local bool: result = assetify.renderer.setAntiAliasing(
 
 ---
 
+### ━ assetify.renderer.isEmissiveMode() (Client)
+##### @Objective: Retrieves emissive mode's state.
+```lua
+local bool: result = assetify.renderer.isEmissiveMode()
+```
+
+---
+
+### ━ assetify.renderer.setEmissiveMode() (Client)
+##### @Objective: Sets emissive mode's state.
+```lua
+local bool: result = assetify.renderer.setEmissiveMode(
+  bool: state
+)
+```
+
+---
+
 ### ━ assetify.renderer.isDynamicSky() (Client)
 ##### @Objective: Retrieves dynamic sky's state.
 ```lua
