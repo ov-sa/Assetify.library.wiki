@@ -31,14 +31,9 @@ local thread: cThread = assetify.thread:getThread()
 
 ### ━ assetify.thread:create() (Shared)
 ##### @Objective: Creates a new thread.
+> ##### ℹ️ Acronym: async()
 ```lua
---Syntax #1:
 local thread: cThread = assetify.thread:create(
-  function: exec
-)
-
---Syntax #2:
-local thread: cThread = async(
   function: exec
 )
 ```
@@ -47,6 +42,7 @@ local thread: cThread = async(
 
 ### ━ assetify.thread:createHeartbeat() (Shared)
 ##### @Objective: Creates a new heartbeat.
+> ##### ℹ️ Acronym: heartbeat()
 ```lua
 local thread: cThread = assetify.thread:createHeartbeat(
   function: conditionExec,
@@ -59,6 +55,7 @@ local thread: cThread = assetify.thread:createHeartbeat(
 
 ### ━ assetify.thread:createPromise() (Shared)
 ##### @Objective: Creates a new promise.
+> ##### ℹ️ Acronym: promise()
 ```lua
 local promise: cPromise = assetify.thread:createPromise(
   function: callback(resolve, reject), --(Optional) Note: Thread instance is passed as param if Async is enabled; i.e, callback(cThread, resolve, reject)
