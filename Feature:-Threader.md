@@ -21,6 +21,14 @@ local string: type = self:getType()
 
 ---
 
+### ━ assetify.thread:getThread() (Shared)
+##### @Objective: Retrieve's current running thread.
+```lua
+local thread: cThread = assetify.thread:getThread()
+```
+
+---
+
 ### ━ assetify.thread:create() (Shared)
 ##### @Objective: Creates a new thread.
 ```lua
@@ -107,15 +115,5 @@ local bool: result = self:sleep(
 ```lua
 local bool: result = self:await(
   function: exec
-)
-```
-
----
-
-### ━ assetify.thread:resolve() (Shared)
-##### @Objective: Explicitly resolves an awaiting thread.
-```lua
-local bool: result = self:resolve(
-  ~: ...arguments
 )
 ```
