@@ -116,6 +116,7 @@ local bool: result = self:emit(...arguments)
 
 ### ━ assetify.network:emitCallback() (Shared)
 ##### @Objective: Emits to a network and awaits for its result.
+> ##### ⚠️ This method is only executable inside a valid [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
 ```lua
 --Syntax #1:
 
