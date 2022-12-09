@@ -57,6 +57,19 @@ local thread: cThread = assetify.thread:createHeartbeat(
 
 ---
 
+### ━ assetify.thread:createPromise() (Shared)
+##### @Objective: Creates a new promise.
+```lua
+local thread: cThread = assetify.thread:createPromise(
+  function: callback(resolve, reject), --(Optional) Note: Thread instance is passed as param if Async is enabled; i.e, callback(cThread, resolve, reject)
+  table: {
+    isAsync = false
+  }
+)
+```
+
+---
+
 ### ━ assetify.thread:destroy() (Shared)
 ##### @Objective: Destroys an existing thread.
 ```lua
