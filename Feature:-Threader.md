@@ -68,8 +68,8 @@ local thread: cPromise = assetify.thread:createPromise(
 )
 
 cPromise: {
-  resolve = resolve,
-  reject = reject
+  resolve = resolve(...),
+  reject = reject(...)
 }
 ```
 
