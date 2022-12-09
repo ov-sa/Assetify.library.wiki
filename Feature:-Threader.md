@@ -135,3 +135,21 @@ local bool: result = self:await(
   function: exec
 )
 ```
+
+---
+
+### ━ assetify.thread:try() (Shared)
+##### @Objective: Safely executes provided handle while catching its exceptions.
+```lua
+local bool: ...results = self:try(
+  table: {
+    exec = function(self)
+       --Your codeblocks here
+       return a, b, c
+    end,
+    catch = function(...)
+        iprint(table.pack(...))
+    end
+  }
+)
+```
