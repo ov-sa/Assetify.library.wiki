@@ -119,6 +119,7 @@ local bool: result = self:resume(
 
 ### ━ assetify.thread:sleep() (Shared)
 ##### @Objective: Pauses the current thread for specified duration.
+> ##### ℹ️ Acronym: sleep()
 ```lua
 --Duration must in milliseconds
 local bool: result = self:sleep(
@@ -130,6 +131,7 @@ local bool: result = self:sleep(
 
 ### ━ assetify.thread:await() (Shared)
 ##### @Objective: Pauses the current thread & awaits the exec to be resolved.
+> ##### ℹ️ Acronym: await()
 ```lua
 local bool: result = self:await(
   function: exec
@@ -140,6 +142,7 @@ local bool: result = self:await(
 
 ### ━ assetify.thread:try() (Shared)
 ##### @Objective: Safely executes provided handle while catching its exceptions.
+> ##### ℹ️ Acronym: try()
 ```lua
 local ~: ...results = self:try(
   table: {
