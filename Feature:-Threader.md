@@ -149,6 +149,7 @@ local ~: ...results = self:try(
     end,
     catch = function(...)
         iprint(table.pack(...))
+        return false
     end
   }
 )
