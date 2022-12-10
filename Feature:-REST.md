@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Wanting more straightforward, simplistic and optimized version of `fetchRemote` & `callRemote` to increase your productivity? Switch to Assetify's REST module and let us manage it natively for you! 😃
+Longing for more straightforward, simplistic and optimized version of `fetchRemote` & `callRemote` to increase your productivity? Switch to Assetify's REST module and let us manage it natively for you! 😃
 
 ## ━ How to Import?
 
