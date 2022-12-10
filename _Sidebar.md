@@ -15,6 +15,7 @@
 - [Timer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Timer)
 - [Threader](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
 - [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Networker)
+- [REST](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-REST)
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler)
 - [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Renderer)
 - [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Syncer)
