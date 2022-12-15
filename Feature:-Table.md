@@ -17,6 +17,16 @@ loadstring(exports.assetify_library:import())()
 
 ---
 
+### ━ table.length() (Shared)
+##### @Objective: Packs all specified values into an ordered table.
+```lua
+local int: result = table.length(
+  table: baseTable
+)
+```
+
+---
+
 ### ━ table.pack() (Shared)
 ##### @Objective: Packs all specified values into an ordered table.
 ```lua
