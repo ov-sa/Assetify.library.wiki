@@ -18,7 +18,7 @@ loadstring(exports.assetify_library:import())()
 ---
 
 ### ━ table.length() (Shared)
-##### @Objective: Retrieves length of the table.
+##### @Objective: Retrieves the length of an existing table.
 ```lua
 local int: result = table.length(
   table: baseTable
