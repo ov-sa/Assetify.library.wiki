@@ -18,7 +18,7 @@ loadstring(exports.assetify_library:import())()
 ---
 
 ### ━ table.length() (Shared)
-##### @Objective: Packs all specified values into an ordered table.
+##### @Objective: Retrieves length of the table.
 ```lua
 local int: result = table.length(
   table: baseTable
