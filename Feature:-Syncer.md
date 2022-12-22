@@ -38,6 +38,14 @@ local bool: result = assetify.syncer.getGlobalData(
 
 ---
 
+### ━ assetify.syncer.getAllGlobalDatas() (Shared)
+##### @Objective: Retrieves all stored global datas.
+```lua
+local table: result = assetify.syncer.getAllGlobalDatas()
+```
+
+---
+
 ### ━ assetify.syncer.setEntityData() (Shared)
 ##### @Objective: Sets a element's data's value.
 > ##### ℹ️ You can track any data changes via [Assetify:onEntityDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonentitydatachange-shared) as per your requirements!
@@ -58,5 +66,15 @@ local bool: result = assetify.syncer.setEntityData(
 local bool: result = assetify.syncer.getEntityData(
   element: element,
   string: data
+)
+```
+
+---
+
+### ━ assetify.syncer.getAllEntityDatas() (Shared)
+##### @Objective: Retrieves specified element's all stored datas.
+```lua
+local table: result = assetify.syncer.getAllEntityDatas(
+  element: element
 )
 ```
