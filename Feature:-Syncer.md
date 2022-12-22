@@ -72,7 +72,7 @@ local bool: result = assetify.syncer.getEntityData(
 ---
 
 ### ━ assetify.syncer.getAllEntityDatas() (Shared)
-##### @Objective: Retrieves specified element's all stored datas.
+##### @Objective: Retrieves specified element's all stored entity datas.
 ```lua
 local table: result = assetify.syncer.getAllEntityDatas(
   element: element
