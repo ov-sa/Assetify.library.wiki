@@ -301,10 +301,10 @@ local bool: result = assetify.setElementAsset(
 
 ---
 
-### ━ assetify.getElementAssetInfo() (Shared)
-##### @Objective: Retrieves element's asset details.
+### ━ assetify.getElementAsset() (Shared)
+##### @Objective: Retrieves element's asset.
 ```lua
-local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAssetInfo(
+local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAsset(
   element: element
 )
 ```
