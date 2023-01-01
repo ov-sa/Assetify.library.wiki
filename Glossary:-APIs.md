@@ -334,4 +334,9 @@ local table: tone = assetify.getElementClumpTone(
   string: textureName,
   bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
 )
+
+tone: {
+  number: brightness,
+  number: contrast
+}
 ```
