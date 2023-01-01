@@ -308,3 +308,23 @@ local string: assetType, string: assetName, string: assetClump, table: clumpMaps
   element: element
 )
 ```
+
+---
+
+### ━ assetify.setElementClumpTone() (Shared)
+##### @Objective: Retrieves element's clump tone.
+```lua
+local bool: result = assetify.setElementClumpTone(
+  element: element
+)
+```
+
+---
+
+### ━ assetify.getElementClumpTone() (Shared)
+##### @Objective: Retrieves element's clump tone.
+```lua
+local table: tone = assetify.getElementClumpTone(
+  element: element
+)
+```
