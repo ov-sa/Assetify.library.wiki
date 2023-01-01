@@ -329,6 +329,7 @@ local bool: state = assetify.setElementClumpTone(
 ```lua
 local table: tone = assetify.getElementClumpTone(
   element: element,
-  string: textureName
+  string: textureName,
+  bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
 )
 ```
