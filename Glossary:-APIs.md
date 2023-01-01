@@ -312,7 +312,7 @@ local string: assetType, string: assetName, string: assetClump, table: clumpMaps
 ---
 
 ### ━ assetify.setElementAssetTone() (Shared)
-##### @Objective: Updates element's clump tone.
+##### @Objective: Updates element's asset tone.
 > ##### ⚠️ Applicable only on a valid clumped asset
 ```lua
 local bool: state = assetify.setElementAssetTone(
@@ -331,7 +331,7 @@ local bool: state = assetify.setElementAssetTone(
 ---
 
 ### ━ assetify.getElementAssetTone() (Shared)
-##### @Objective: Retrieves element's clump tone.
+##### @Objective: Retrieves element's asset tone.
 > ##### ⚠️ Applicable only on a valid clumped asset
 ```lua
 local table: tone = assetify.getElementAssetTone(
