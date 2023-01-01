@@ -317,6 +317,8 @@ local string: assetType, string: assetName, string: assetClump, table: clumpMaps
 ```lua
 local bool: state = assetify.setElementAssetTone(
   element: element,
+  string: assetType,
+  string: assetName,
   string: textureName,
   table: tone: {
     number: brightness, --Range: 0 - 100
@@ -334,6 +336,8 @@ local bool: state = assetify.setElementAssetTone(
 ```lua
 local table: tone = assetify.getElementAssetTone(
   element: element,
+  string: assetType,
+  string: assetName,
   string: textureName,
   bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
 )
