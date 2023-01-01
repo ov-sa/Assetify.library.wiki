@@ -318,7 +318,10 @@ local string: assetType, string: assetName, string: assetClump, table: clumpMaps
 local bool: state = assetify.setElementClumpTone(
   element: element,
   string: textureName,
-  table: tone,
+  table: tone: {
+    number: brightness, --Range: 0 - 100
+    number: contrast --Range: 0 - 100
+  },
   bool: isBumpTone --(Optional) Enabling this applies the specified tone on bump map if available
 )
 ```
@@ -334,9 +337,4 @@ local table: tone = assetify.getElementClumpTone(
   string: textureName,
   bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
 )
-
-tone: {
-  number: brightness,
-  number: contrast
-}
 ```
