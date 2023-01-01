@@ -311,11 +311,11 @@ local string: assetType, string: assetName, string: assetClump, table: clumpMaps
 
 ---
 
-### ━ assetify.setElementClumpTone() (Shared)
+### ━ assetify.setElementAssetTone() (Shared)
 ##### @Objective: Updates element's clump tone.
-> ##### ⚠️ Applicable only if element has an asset clump set currently
+> ##### ⚠️ Applicable only on a valid clumped asset
 ```lua
-local bool: state = assetify.setElementClumpTone(
+local bool: state = assetify.setElementAssetTone(
   element: element,
   string: textureName,
   table: tone: {
@@ -328,11 +328,11 @@ local bool: state = assetify.setElementClumpTone(
 
 ---
 
-### ━ assetify.getElementClumpTone() (Shared)
+### ━ assetify.getElementAssetTone() (Shared)
 ##### @Objective: Retrieves element's clump tone.
-> ##### ⚠️ Applicable only if element has an asset clump set currently
+> ##### ⚠️ Applicable only on a valid clumped asset
 ```lua
-local table: tone = assetify.getElementClumpTone(
+local table: tone = assetify.getElementAssetTone(
   element: element,
   string: textureName,
   bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
