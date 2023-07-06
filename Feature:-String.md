@@ -47,6 +47,16 @@ local float: r, float: g, float: b = string.parseHex(
 
 ---
 
+### ━ string.formatTime() (Shared)
+##### @Objective: Formats milliseconds into `hours:minutes:seconds` time format.
+```lua
+local string: result = string.formatTime(
+  number: milliseconds
+)
+```
+
+---
+
 ### ━ string.encode() (Shared)
 ##### @Objective: Encodes the data using specified options.
 ```lua
