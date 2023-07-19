@@ -264,6 +264,7 @@ local sound: cSound = assetify.playSound(
   string: soundCategory,
   int: soundIndex,
   float: soundVolume,
+  bool: isScoped,
   bool: isLooped
 )
 ```
@@ -278,6 +279,7 @@ local sound: cSound = assetify.playSound3D(
   string: soundCategory,
   int: soundIndex,
   float: soundVolume,
+  bool: isScoped,
   float: posX,
   float: posY,
   float: posZ,
