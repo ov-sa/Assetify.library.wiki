@@ -25,6 +25,7 @@ local element: cDummy = assetify.createDummy(
   string: assetName,
   string: assetClump,
   table: clumpMaps,
-  table: dummyData
+  table: dummyData,
+  bool: isScoped
 )
 ```
