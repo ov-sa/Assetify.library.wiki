@@ -60,8 +60,8 @@ local thread: cThread = assetify.thread:createHeartbeat(
 local promise: cPromise = assetify.thread:createPromise(
   function: callback(resolve, reject), --(Optional) Note: Thread instance is passed as param if Async is enabled; i.e, callback(cThread, resolve, reject)
   table: {
-    isAsync = false, --(Optional): Bool flag indicating whether the handle should be asynchronous
-    timeout = 6000 --(Optional): Timeout duration in milliseconds
+    isAsync = false, --(Optional) Bool flag indicating whether the handle should be asynchronous
+    timeout = 6000 --(Optional) Timeout duration in milliseconds
   }
 )
 
