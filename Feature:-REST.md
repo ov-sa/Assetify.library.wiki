@@ -13,12 +13,21 @@ loadstring(exports.assetify_library:import("rest"))()
 
 ## ━ APIs
 
-### ━ assetify.rest:fetch() (Shared)
-##### @Objective: Retrieve's instance's type.
+### ━ assetify.rest:get() (Shared)
+##### @Objective: Executes a GET request on specified URL.
 ```lua
-local promise: cPromise = assetify.rest:fetch(
-  string: method, --"post", "get"
+local promise: cPromise = assetify.rest:get(
   string: route, --Remote URL
-  table: data --(Optional) Note: Mandatory for "post" request
+  int: timeout --(Optional)
+)
+```
+
+### ━ assetify.rest:post() (Shared)
+##### @Objective: Executes a POST request on specified URL.
+```lua
+local promise: cPromise = assetify.rest:post(
+  string: route, --Remote URL
+  ~: data,
+  int: timeout --(Optional)
 )
 ```
