@@ -5,7 +5,8 @@
 3. Head over to `assetify_library/settings/server.lua` & `assetify_library/settings/shared.lua` and modify settings depending on your requirements & infrastructure.
 4. Type `refresh` in the console to load the library.
 5. Execute `aclrequest allow assetify_library all` in the console inorder to grant all mandatory rights to the library.
-6. Type `start assetify_library` in the console and the library shall be successfully started. [**Note: Make sure this library should be started prior to scripts using it**]
+6. Setup [Assetify.webserver](https://github.com/ov-sa/Assetify.webserver) as explained on [wiki](https://github.com/ov-sa/Assetify.webserver/wiki)
+7. Type `start assetify_library` in the console and the library shall be successfully started. [**Note: Make sure this library should be started prior to scripts using it**]
 7. Presuming you have installed the library, this page guides you on how to get started with the framework!
 8. Initialize **Assetify's** module within the resource you want to use it.
 
