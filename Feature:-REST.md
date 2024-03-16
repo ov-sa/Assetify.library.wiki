@@ -13,7 +13,7 @@ loadstring(exports.assetify_library:import("rest"))()
 
 ## ━ APIs
 
-### ━ assetify.rest:get() (Server)
+### ━ assetify.rest:get() (Shared)
 ##### @Objective: Executes a GET request on specified URL.
 ```lua
 local promise: cPromise = assetify.rest:get(
@@ -27,7 +27,7 @@ local promise: cPromise = assetify.rest:get(
 ```lua
 local promise: cPromise = assetify.rest:post(
   string: route, --Remote URL
-  ~: data,
+  table: data,
   int: timeout --(Optional)
 )
 ```
