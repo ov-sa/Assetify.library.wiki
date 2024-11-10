@@ -22,6 +22,8 @@ local promise: cPromise = assetify.rest:get(
 )
 ```
 
+---
+
 ### ━ assetify.rest:post() (Shared)
 ##### @Objective: Executes a POST request on specified URL.
 ```lua
