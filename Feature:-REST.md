@@ -28,6 +28,7 @@ local promise: cPromise = assetify.rest:get(
 local promise: cPromise = assetify.rest:post(
   string: route, --Remote URL
   table: data,
-  int: timeout --(Optional)
+  int: timeout --(Optional),
+  table: credentials --(Optional) Essentially required for protected requests.
 )
 ```
