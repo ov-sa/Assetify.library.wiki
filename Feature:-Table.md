@@ -43,7 +43,8 @@ local table: result = table.pack(
 ```lua
 --Note: This unpacks even nil/false values!
 local ~: ...values = table.unpack(
-  table: baseTable
+  table: baseTable,
+  number: length --(Optional) If left unspecified, it'd unpack with table's actual length.
 )
 ```
 
