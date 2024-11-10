@@ -44,7 +44,7 @@ local table: result = table.pack(
 --Note: This unpacks even nil/false values!
 local ~: ...values = table.unpack(
   table: baseTable,
-  number: length --(Optional) If left unspecified, it'd unpack with table's actual length.
+  int: length --(Optional) If left unspecified, it'd unpack with table's actual length.
 )
 ```
 
