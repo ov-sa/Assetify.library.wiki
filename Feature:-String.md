@@ -59,34 +59,26 @@ local string: result = string.formatTime(
 
 ### ━ string.encode() (Shared)
 ##### @Objective: Encodes the data using specified options.
+> ##### ℹ️ For `type` and `options` [refer](https://wiki.multitheftauto.com/wiki/EncodeString)
 ```lua
 local string: result = string.encode(
   string: baseString,
   string: type,
   table: options
 )
-
-type: "tea", "aes128"
-options: {
-  string: key = encryptKey
-}
 ```
 
 ---
 
 ### ━ string.decode() (Shared)
 ##### @Objective: Decodes the encoded data using specified options.
+> ##### ℹ️ For `type` and `options` [refer](https://wiki.multitheftauto.com/wiki/EncodeString)
 ```lua
 local string: result = string.decode(
   string: baseString,
   string: type,
   table: options
 )
-
-type: "tea", "aes128"
-options: {
-  string: key = encryptKey
-}
 ```
 
 ---
