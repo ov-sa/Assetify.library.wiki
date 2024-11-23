@@ -142,7 +142,7 @@ local bool: result = table.insert(
 ### ━ table.remove() (Shared)
 ##### @Objective: Removes specified index from an existing table.
 ```lua
-local bool: result = table.remove(
+local ~: value = table.remove(
   table: baseTable,
   int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
 )
