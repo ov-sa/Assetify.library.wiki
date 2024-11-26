@@ -41,8 +41,24 @@ local bool: state = assetify.isResourceUnloaded()
 
 ---
 
+### ━ assetify.getSerial() (Shared)
+##### @Objective: Retrieves Assetify's serial.
+```lua
+local ~: serial = assetify.getSerial()
+```
+
+---
+
+### ━ assetify.getWebserver() (Shared)
+##### @Objective: Retrieves Assetify's webserver URL.
+```lua
+local ~: webserver = assetify.getWebserver()
+```
+
+---
+
 ### ━ assetify.getAssets() (Shared)
-##### @Objective: Fetches list of valid assets within a pack.
+##### @Objective: Fetches list containing valid assets within specified pack.
 ```lua
 local table: packAssets = assetify.getAssets(
   string: assetType
