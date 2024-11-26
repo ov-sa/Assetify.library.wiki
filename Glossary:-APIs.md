@@ -49,6 +49,14 @@ local ~: serial = assetify.getSerial()
 
 ---
 
+### ━ assetify.getVersion() (Shared)
+##### @Objective: Retrieves Assetify's version.
+```lua
+local ~: version = assetify.getVersion()
+```
+
+---
+
 ### ━ assetify.getWebserver() (Shared)
 ##### @Objective: Retrieves Assetify's webserver URL.
 ```lua
