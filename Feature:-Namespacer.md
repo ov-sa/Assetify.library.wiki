@@ -22,7 +22,7 @@ loadstring(exports.assetify_library:import("namespacer"))()
 ```lua
 --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
 local namespace: cNamespace = assetify.namespace:create(
-  string: type --Name of your namespace,
+  string: name --Name of your namespace,
   table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace.
 )
 ```
@@ -34,16 +34,16 @@ local namespace: cNamespace = assetify.namespace:create(
 > ##### ⚠️ Destroying namespace will also destroy any further classes & their instances located within it.
 ```lua
 local bool: result = assetify.namespace:destroy(
-  string: type --Name of your namespace
+  string: name --Name of your namespace
 )
 ```
 
 ---
 
-### ━ assetify.class:getType() (Shared)
-##### @Objective: Retrieves class's type.
+### ━ assetify.class:getName() (Shared)
+##### @Objective: Retrieves class's name.
 ```lua
-local string: type = self:getType()
+local string: name = self:getName()
 ```
 
 ---
@@ -55,7 +55,7 @@ local string: type = self:getType()
 ```lua
 --Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
 local class: cClass = assetify.class:create(
-  string: type, --Name of your class
+  string: name, --Name of your class
   table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
   string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope.
 )
