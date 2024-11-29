@@ -278,28 +278,28 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    _Updates element's asset's tone._
 > ##### ⚠️ Applicable only on a valid clumped asset
    ```lua
-local bool: state = assetify.setElementAssetTone(
-  element: element,
-  string: assetType,
-  string: assetName,
-  string: textureName,
-  table: tone: {
-    number: brightness, --Range: 0 - 100
-    number: contrast --Range: 0 - 100
-  },
-  bool: isBumpTone --(Optional) Enabling this applies the specified tone on bump map if available
-)
+   local bool: state = assetify.setElementAssetTone(
+     element: element,
+     string: assetType,
+     string: assetName,
+     string: textureName,
+     table: tone: {
+       number: brightness, --Range: 0 - 100
+       number: contrast --Range: 0 - 100
+     },
+     bool: isBumpTone --(Optional) Enabling this applies the specified tone on bump map if available
+   )
    ```
 
 ## • assetify.getElementAssetTone() - _shared_
    _Retrieves element's asset's tone._
 > ##### ⚠️ Applicable only on a valid clumped asset
    ```lua
-local table: tone = assetify.getElementAssetTone(
-  element: element,
-  string: assetType,
-  string: assetName,
-  string: textureName,
-  bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
-)
+   local table: tone = assetify.getElementAssetTone(
+     element: element,
+     string: assetType,
+     string: assetName,
+     string: textureName,
+     bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
+   )
    ```
