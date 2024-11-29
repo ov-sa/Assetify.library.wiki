@@ -20,7 +20,7 @@
    ```
 
 ## » Can I utilize Assetify with the default map?
-   Certainly! You can deactivate the [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) setting by adjusting it to `false`. 
+   Certainly! Just make sure [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) is set to `false`. 
 
    Moreover, you can manage this feature directly through [**assetify.clearWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearworld-client) and [**assetify.restoreWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyrestoreworld-client).
 
