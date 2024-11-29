@@ -1,8 +1,8 @@
-## ━ What's the Objective?
+## » What's the Objective?
 
 Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tables` which pretty much explains how much worth it is. This custom modification of the built in `table` module was essentially needed for us due to artifacts when trying to insert/remove/unpack/pack indexes with nil/false values. This issue is fixed on newer Lua versions; However MTA is bound to an older version for compatibility reasons.
 
-## ━ How to Import?
+## » How to Import?
 
 It gets imported automatically by default whenever you initialize `assetify`.
 
@@ -11,13 +11,13 @@ It gets imported automatically by default whenever you initialize `assetify`.
 loadstring(exports.assetify_library:import())()
 ```
 
-## ━ APIs
+## » APIs
 > ### ℹ️ Note:
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
 
 ---
 
-### ━ table.length() (Shared)
+### » table.length() (Shared)
 ##### @Objective: Retrieves the length of an existing table.
 ```lua
 local int: result = table.length(
