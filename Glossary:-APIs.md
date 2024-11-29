@@ -14,19 +14,19 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    ```
 
 ## • assetify.isResourceLoaded() - *shared*
-   ✨ *Verifies whether the current hooked resource's loaded.*
+   ✨ *Verifies whether the current hooked resource is loaded.*
    ```lua
    local bool: state = assetify.isResourceLoaded()
    ```
 
 ## • assetify.isResourceFlushed() - *shared*
-   ✨*Verifies whether the current hooked resource's flushed.*
+   ✨*Verifies whether the current hooked resource is flushed.*
    ```lua
    local bool: state = assetify.isResourceFlushed()
    ```
 
 ## • assetify.isResourceUnloaded() - *shared*
-   ✨*Verifies whether the current hooked resource's unloaded.*
+   ✨*Verifies whether the current hooked resource is unloaded.*
    ```lua
    local bool: state = assetify.isResourceUnloaded()
    ```
