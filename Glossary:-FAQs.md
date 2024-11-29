@@ -31,7 +31,7 @@
    We do not recommend employing a single scene asset for larger maps. Instead, it is beneficial to segment your map into multiple scenes, which allows for improved control.
 
 ## » How can I encrypt my models?
-   We offer a built-in feature to encrypt your models using the `encryptKey` asset property. For example:
+   We offer a built-in feature to encrypt your models using the `encryptKey` & `encryptMode` asset property as below mentioned:
    ```vcl
    
    "encryptKey": "yourSecureKeyHere"
