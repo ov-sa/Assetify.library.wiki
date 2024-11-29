@@ -1,18 +1,18 @@
-## » What's the Objective?
-   Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tables` which pretty much explains how much worth it is. This custom modification of the built in `table` module was essentially needed for us due to artifacts when trying to insert/remove/unpack/pack indexes with nil/false values. This issue is fixed on newer Lua versions; However MTA is bound to an older version for compatibility reasons.
+## Objective
+The Lua programming language relies on Tables to simulate Arrays, Objects, and Classes, highlighting their significant utility. Our modifications to the inherent `table` module were necessary to address challenges encountered when inserting, removing, or unpacking indices associated with nil or false values. While this issue has been resolved in more recent Lua versions, MTA remains constrained to an earlier version for compatibility purposes.
 
-## » How to Import?
-   It gets imported automatically by default whenever you initialize `assetify`.
-   ```lua
-   --Declare it globally only once
-   loadstring(exports.assetify_library:import())()
-   ```
+## Importing the Module
+The module is automatically imported whenever you initialize `assetify`. You only need to declare it globally once:
+```lua
+-- Declare it globally only once
+loadstring(exports.assetify_library:import())()
+```
 
-## » APIs
-   ℹ️ *Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.*
+## APIs
+ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
    * ## table.length() - *shared*
-      ✨*Retrieves the length of an existing table.*
+      ✨ *Returns the length of a specified table.*
       ```lua
       local int: result = table.length(
          table: baseTable
@@ -20,8 +20,8 @@
       ```
 
    * ## table.pack() - *shared*
-      ✨*Packs all specified values into an ordered table.*
-      ✨*Preserves `nil` values as well!*
+      ✨ *Encapsulates all specified values into an ordered table.*
+      ✨ *Retains `nil` values as well!*
       ```lua
       local table: result = table.pack(
          ~: ...values
@@ -29,103 +29,103 @@
       ```
 
    * ## table.unpack() - *shared*
-      ✨*Unpacks all ordered values from an existing table.*
-      ✨*Preserves `nil` values as well!*
+      ✨ *Extracts all ordered values from a specified table.*
+      ✨ *Retains `nil` values as well!*
       ```lua
       local ~: ...values = table.unpack(
          table: baseTable,
-         int: length --Optional
+         int: length -- Optional
       )
       ```
 
    * ## table.encode() - *shared*
-      ✨*Encodes specified table into a valid string.*
+      ✨ *Encodes specified table into a valid string format.*
       ```lua
       local string: baseString = table.encode(
-         table: baseTable
-         string: encoding --Optional: If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
+         table: baseTable,
+         string: encoding -- Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json.
       )
       ```
 
    * ## table.decode() - *shared*
-      ✨*Decodes a valid encoded string into a table.*
+      ✨ *Decodes a valid encoded string back into a table.*
       ```lua
       local table: baseTable = table.decode(
          table: baseString,
-         string: encoding --Optional: If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
+         string: encoding -- Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json.
       )
       ```
 
    * ## table.clone() - *shared*
-      ✨*Clones an existing table.*
+      ✨ *Creates a copy of an existing table.*
       ```lua
       local table: result = table.clone(
          table: baseTable,
-         bool: isRecursive --Optional: Enabling this recursively clones all deeply nested tables.
+         bool: isRecursive -- Optional: When enabled, this recursively clones all nested tables.
       )
       ```
 
    * ## table.inspect() - *shared*
-      ✨*Retrieves human readable format of the table.*
+      ✨ *Obtains a human-readable representation of the table.*
       ```lua
       local string: result = table.inspect(
          table: baseTable,
-         bool: showHidden, --Optional: Enabling this recursively prints all available data.
-         int: limit --Optional: Recursive limit. By default its restricted to 1.
+         bool: showHidden, -- Optional: When enabled, this recursively displays all available data.
+         int: limit -- Optional: Sets a recursive limit, defaulting to 1.
       )
       ```
 
    * ## table.print() - *shared*
-      ✨*Prints human readable format of the table.*
+      ✨ *Outputs a human-readable representation of the table.*
       ```lua
       local string: result = table.print(
          table: baseTable,
-         bool: showHidden, --Optional: Enabling this recursively prints all available metadatas. (If any)
-         int: limit --Optional: Recursive limit. By default its restricted to 1.
+         bool: showHidden, -- Optional: When enabled, this recursively displays all available metadata (if any).
+         int: limit -- Optional: Sets a recursive limit, defaulting to 1.
       )
       ```
 
    * ## table.keys() - *shared*
-      ✨*Retrieves a list of keys an existing table.*
+      ✨ *Retrieves a list of keys from an existing table.*
       ```lua
-      --Note: This retrieves keys even the ones allocated w/ nil/false values!
+      -- Note: This retrieves keys, including those assigned nil/false values!
       local table: result = table.keys(
          table: baseTable
       )
       ```
 
    * ## table.insert() - *shared*
-      ✨*Inserts specified value into an existing table.*
+      ✨ *Inserts a specified value into an existing table.*
       ```lua
-      --Syntax #1:
+      -- Syntax #1:
       local bool: result = table.insert(
          table: baseTable,
          int: index,
-         ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-         bool: isForced --Optional: Enabling this forces the value to be inserted.
+         ~: value, -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order.
+         bool: isForced -- Optional: When enabled, it forces the value to be inserted.
       )
 
-      --Syntax #2:
-      --Note: This syntax is used to append values at the end of the stack by default.
+      -- Syntax #2:
+      -- Note: This syntax appends values at the end of the table by default.
       local bool: result = table.insert(
          table: baseTable,
-         ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+         ~: value -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order.
       )
       ```
 
    * ## table.remove() - *shared*
-      ✨*Removes specified index from an existing table.*
+      ✨ *Removes a specified index from an existing table.*
       ```lua
       local ~: value = table.remove(
          table: baseTable,
-         int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
+         int: index -- Operates on indices with any value type, including nil/false. All adjacent elements will be pulled up to maintain order.
       )
       ```
 
    * ## table.forEach() - *shared*
-      ✨*Loops throughout the numeric indexes of the table while retrieving its value.*
+      ✨ *Iterates through the numeric indices of the table while retrieving their values.*
       ```lua
-      --Note: This works even for the indexes allocated w/ nil/false values!
+      -- Note: This works even for indices assigned nil/false values!
       local bool: result = table.forEach(
          table: baseTable,
          function: exec(int: index, ~: value)
