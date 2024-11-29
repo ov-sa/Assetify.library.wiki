@@ -9,10 +9,9 @@
    ```
 
 ## » APIs
-> ### ℹ️ Note:
-> **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
+   ℹ️ *Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.*
 
-## • table.length() - *shared*
+* ## table.length() - *shared*
    ✨*Retrieves the length of an existing table.*
    ```lua
    local int: result = table.length(
