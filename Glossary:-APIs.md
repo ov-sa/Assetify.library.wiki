@@ -82,7 +82,7 @@ local ~: cDep = assetify.getAssetDep(
 
 ---
 
-## • assetify.getDownloadProgress() (Client)
+## • assetify.getDownloadProgress() - _client_
    _Retrieves library/asset's download progress._
    ```lua
 --Syntax 1: Retrieves overall library's overall progress
@@ -97,7 +97,7 @@ local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = ass
 
 ---
 
-## • assetify.getResourceDownloadProgress() (Client)
+## • assetify.getResourceDownloadProgress() - _client_
    _Retrieves current hooked resource's download progress._
    ```lua
 local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getResourceDownloadProgress()
@@ -105,7 +105,7 @@ local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = ass
 
 ---
 
-## • assetify.isAssetLoaded() (Client)
+## • assetify.isAssetLoaded() - _client_
    _Fetches valid asset's load state._
    ```lua
 local bool: state = assetify.isAssetLoaded(
@@ -116,7 +116,7 @@ local bool: state = assetify.isAssetLoaded(
 
 ---
 
-## • assetify.getAssetID() (Client)
+## • assetify.getAssetID() - _client_
    _Fetches loaded asset's model ID._
    ```lua
 local int: modelID = assetify.getAssetID(
@@ -128,7 +128,7 @@ local int: modelID = assetify.getAssetID(
 
 ---
 
-## • assetify.loadAsset() (Client)
+## • assetify.loadAsset() - _client_
    _Loads a valid unloaded asset._
    ```lua
 local bool: result = assetify.loadAsset(
@@ -139,7 +139,7 @@ local bool: result = assetify.loadAsset(
 
 ---
 
-## • assetify.unloadAsset() (Client)
+## • assetify.unloadAsset() - _client_
    _Unloads a valid loaded asset._
    ```lua
 local bool: result = assetify.unloadAsset(
@@ -150,7 +150,7 @@ local bool: result = assetify.unloadAsset(
 
 ---
 
-## • assetify.loadResource() (Server)
+## • assetify.loadResource() - _server_
    _Loads hooked resource._
    ```lua
 local bool: result = assetify.loadResource(
@@ -173,7 +173,7 @@ local bool: result = assetify.loadModule(
 
 ---
 
-## • assetify.loadAnim() (Client)
+## • assetify.loadAnim() - _client_
    _Loads a valid animation asset on element._
    ```lua
 local bool: result = assetify.loadAnim(
@@ -184,7 +184,7 @@ local bool: result = assetify.loadAnim(
 
 ---
 
-## • assetify.unloadAnim() (Client)
+## • assetify.unloadAnim() - _client_
    _Unloads a valid animation asset from element._
    ```lua
 local bool: result = assetify.unloadAnim(
@@ -195,7 +195,7 @@ local bool: result = assetify.unloadAnim(
 
 ---
 
-## • assetify.createShader() (Client)
+## • assetify.createShader() - _client_
    _Creates a valid Assetify shader._
    ```lua
 local shader: cShader = assetify.createShader(
@@ -215,7 +215,7 @@ local shader: cShader = assetify.createShader(
 
 ---
 
-## • assetify.clearWorld() (Client)
+## • assetify.clearWorld() - _client_
    _Clears native environment._
    ```lua
 local bool: result = assetify.clearWorld()
@@ -223,7 +223,7 @@ local bool: result = assetify.clearWorld()
 
 ---
 
-## • assetify.restoreWorld() (Client)
+## • assetify.restoreWorld() - _client_
    _Restores native environment._
    ```lua
 local bool: result = assetify.restoreWorld()
@@ -231,7 +231,7 @@ local bool: result = assetify.restoreWorld()
 
 ---
 
-## • assetify.toggleOcclusions() (Client)
+## • assetify.toggleOcclusions() - _client_
    _Toggles native occlusions._
    ```lua
 local bool: result = assetify.toggleOcclusions(
@@ -241,7 +241,7 @@ local bool: result = assetify.toggleOcclusions(
 
 ---
 
-## • assetify.clearModel() (Client)
+## • assetify.clearModel() - _client_
    _Clears model's buffer and dict._
    ```lua
 local bool: result = assetify.clearModel(
@@ -251,7 +251,7 @@ local bool: result = assetify.clearModel(
 
 ---
 
-## • assetify.restoreModel() (Client)
+## • assetify.restoreModel() - _client_
    _Restores model's buffer and dict._
    ```lua
 local bool: result = assetify.restoreModel(
@@ -261,7 +261,7 @@ local bool: result = assetify.restoreModel(
 
 ---
 
-## • assetify.playSound() (Client)
+## • assetify.playSound() - _client_
    _Plays a valid sound asset._
    ```lua
 local sound: cSound = assetify.playSound(
@@ -276,7 +276,7 @@ local sound: cSound = assetify.playSound(
 
 ---
 
-## • assetify.playSound3D() (Client)
+## • assetify.playSound3D() - _client_
    _Plays a valid sound asset in 3D._
    ```lua
 local sound: cSound = assetify.playSound3D(
