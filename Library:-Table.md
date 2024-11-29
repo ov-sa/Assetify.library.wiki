@@ -5,7 +5,6 @@ Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tabl
 ## » How to Import?
 
 It gets imported automatically by default whenever you initialize `assetify`.
-
 ```lua
 --Declare it globally only once
 loadstring(exports.assetify_library:import())()
@@ -15,147 +14,123 @@ loadstring(exports.assetify_library:import())()
 > ### ℹ️ Note:
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
 
----
-
-### ━ table.length() (Shared)
+## • table.length() (Shared)
 ##### @Objective: Retrieves the length of an existing table.
-```lua
-local int: result = table.length(
-  table: baseTable
-)
-```
+   ```lua
+   local int: result = table.length(
+   table: baseTable
+   )
+   ```
 
----
-
-### ━ table.pack() (Shared)
+## • table.pack() (Shared)
 ##### @Objective: Packs all specified values into an ordered table.
-```lua
---Note: This preserves even nil/false values!
-local table: result = table.pack(
-  ~: ...values
-)
-```
+   ```lua
+   --Note: This preserves even nil/false values!
+   local table: result = table.pack(
+   ~: ...values
+   )
+   ```
 
----
-
-### ━ table.unpack() (Shared)
+## • table.unpack() (Shared)
 ##### @Objective: Unpacks all ordered values from an existing table.
-```lua
---Note: This unpacks even nil/false values!
-local ~: ...values = table.unpack(
-  table: baseTable,
-  int: length --(Optional).
-)
-```
+   ```lua
+   --Note: This unpacks even nil/false values!
+   local ~: ...values = table.unpack(
+   table: baseTable,
+   int: length --(Optional).
+   )
+   ```
 
----
-
-### ━ table.encode() (Shared)
+## • table.encode() (Shared)
 ##### @Objective: Encodes specified table into a valid string.
-```lua
-local string: baseString = table.encode(
-  table: baseTable
-  string: encoding --(Optional) If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
-)
-```
+   ```lua
+   local string: baseString = table.encode(
+   table: baseTable
+   string: encoding --(Optional) If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
+   )
+   ```
 
----
-
-### ━ table.decode() (Shared)
+## • table.decode() (Shared)
 ##### @Objective: Decodes a valid encoded string into a table.
-```lua
-local table: baseTable = table.decode(
-  table: baseString,
-  string: encoding --(Optional) If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
-)
-```
+   ```lua
+   local table: baseTable = table.decode(
+   table: baseString,
+   string: encoding --(Optional) If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
+   )
+   ```
 
----
-
-### ━ table.clone() (Shared)
+## • table.clone() (Shared)
 ##### @Objective: Clones an existing table.
-```lua
-local table: result = table.clone(
-  table: baseTable,
-  bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables. (If any)
-)
-```
+   ```lua
+   local table: result = table.clone(
+   table: baseTable,
+   bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables. (If any)
+   )
+   ```
 
----
-
-### ━ table.inspect() (Shared)
+## • table.inspect() (Shared)
 ##### @Objective: Retrieves human readable format of the table.
-```lua
-local string: result = table.inspect(
-  table: baseTable,
-  bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
-  int: limit --(Optional) Recursive limit. By default its restricted to 1.
-)
-```
+   ```lua
+   local string: result = table.inspect(
+   table: baseTable,
+   bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
+   int: limit --(Optional) Recursive limit. By default its restricted to 1.
+   )
+   ```
 
----
-
-### ━ table.print() (Shared)
+## • table.print() (Shared)
 ##### @Objective: Prints human readable format of the table.
-```lua
-local string: result = table.print(
-  table: baseTable,
-  bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
-  int: limit --(Optional) Recursive limit. By default its restricted to 1.
-)
-```
+   ```lua
+   local string: result = table.print(
+   table: baseTable,
+   bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
+   int: limit --(Optional) Recursive limit. By default its restricted to 1.
+   )
+   ```
 
----
-
-### ━ table.keys() (Shared)
+## • table.keys() (Shared)
 ##### @Objective: Retrieves a list of keys an existing table.
-```lua
---Note: This retrieves keys even the ones allocated w/ nil/false values!
-local table: result = table.keys(
-  table: baseTable
-)
-```
+   ```lua
+   --Note: This retrieves keys even the ones allocated w/ nil/false values!
+   local table: result = table.keys(
+   table: baseTable
+   )
+   ```
 
----
-
-### ━ table.insert() (Shared)
+## • table.insert() (Shared)
 ##### @Objective: Inserts specified value into an existing table.
-```lua
---Syntax #1:
-local bool: result = table.insert(
-  table: baseTable,
-  int: index,
-  ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-  bool: isForced --(Optional) Enabling this forces the value to be inserted.
-)
+   ```lua
+   --Syntax #1:
+   local bool: result = table.insert(
+   table: baseTable,
+   int: index,
+   ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+   bool: isForced --(Optional) Enabling this forces the value to be inserted.
+   )
 
---Syntax #2:
---Note: This syntax is used to append values at the end of the stack by default.
-local bool: result = table.insert(
-  table: baseTable,
-  ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-)
-```
+   --Syntax #2:
+   --Note: This syntax is used to append values at the end of the stack by default.
+   local bool: result = table.insert(
+   table: baseTable,
+   ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+   )
+   ```
 
----
-
-### ━ table.remove() (Shared)
+## • table.remove() (Shared)
 ##### @Objective: Removes specified index from an existing table.
-```lua
-local ~: value = table.remove(
-  table: baseTable,
-  int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
-)
-```
+   ```lua
+   local ~: value = table.remove(
+   table: baseTable,
+   int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
+   )
+   ```
 
----
-
-### ━ table.forEach() (Shared)
+## • table.forEach() (Shared)
 ##### @Objective: Loops throughout the numeric indexes of the table while retrieving its value.
-```lua
---Note: This works even for the indexes allocated w/ nil/false values!
-local bool: result = table.forEach(
-  table: baseTable,
-  function: exec(int: index, ~: value)
-)
-```
+   ```lua
+   --Note: This works even for the indexes allocated w/ nil/false values!
+   local bool: result = table.forEach(
+   table: baseTable,
+   function: exec(int: index, ~: value)
+   )
+   ```
