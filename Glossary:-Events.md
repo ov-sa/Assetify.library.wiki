@@ -1,4 +1,4 @@
-## • Assetify:onLoad (Shared)
+## • Assetify:onLoad - *shared*
    ✨*Fired after library gets loaded and assets are downloaded.*
    > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconload-shared)
    ```lua
@@ -7,7 +7,7 @@
    end)
    ```
 
-## • Assetify:onUnload (Shared)
+## • Assetify:onUnload - *shared*
    ✨*Fired after library & assets get unloaded.*
    ```lua
    assetify.network:fetch("Assetify:onUnload", true):on(function()
@@ -15,7 +15,7 @@
    end)
    ```
 
-## • Assetify:onModuleLoad (Shared)
+## • Assetify:onModuleLoad - *shared*
    ✨*Fired after library's modules are downloaded and loaded.*
    > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconmoduleload-shared)
    ```lua
@@ -24,7 +24,7 @@
    end)
    ```
 
-## • Assetify:onResourceLoad (Shared)
+## • Assetify:onResourceLoad - *shared*
    ✨*Fired after hooked resource's loaded.*
    ```lua
    assetify.network:fetch("Assetify:onResourceLoad", true):on(function(resourceName, resourceSource)
@@ -32,7 +32,7 @@
    end)
    ```
 
-## • Assetify:onResourceFlush (Shared)
+## • Assetify:onResourceFlush - *shared*
    ✨*Fired after hooked resource's flushed.*
    ```lua
    assetify.network:fetch("Assetify:onResourceFlush", true):on(function(resourceName, resourceSource)
@@ -40,7 +40,7 @@
    end)
    ```
 
-## • Assetify:onResourceUnload (Shared)
+## • Assetify:onResourceUnload - *shared*
    ✨*Fired after hooked resource's unloaded.*
    ```lua
    assetify.network:fetch("Assetify:onResourceUnload ", true):on(function(resourceName, resourceSource)
@@ -48,7 +48,7 @@
    end)
    ```
 
-## • Assetify:onAssetLoad (Client)
+## • Assetify:onAssetLoad - *client*
    ✨*Fired when asset is being loaded.*
    ```lua
    assetify.network:fetch("Assetify:onAssetLoad", true):on(function(assetType, assetName)
@@ -56,7 +56,7 @@
    end)
    ```
 
-## • Assetify:onAssetUnload (Client)
+## • Assetify:onAssetUnload - *client*
    ✨*Fired when asset is being unloaded.*
    ```lua
    assetify.network:fetch("Assetify:onAssetUnload", true):on(function(assetType, assetName)
@@ -64,7 +64,7 @@
    end)
    ```
 
-## • Assetify:onGlobalDataChange (Shared)
+## • Assetify:onGlobalDataChange - *shared*
    ✨*Fired when global data changes.*
    ```lua
    assetify.network:fetch("Assetify:onGlobalDataChange", true):on(function(data, oldValue, newValue)
@@ -72,7 +72,7 @@
    end)
    ```
 
-## • Assetify:onEntityDataChange (Shared)
+## • Assetify:onEntityDataChange - *shared*
    ✨*Fired when entity data changes.*
    ```lua
    assetify.network:fetch("Assetify:onEntityDataChange", true):on(function(element, data, oldValue, newValue)
