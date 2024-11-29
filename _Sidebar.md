@@ -1,5 +1,3 @@
-![](https://avatars.githubusercontent.com/u/48655846?v=4)
-
 ### ━ Glossary
 - [CLI](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-CLI)
 - [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs)
