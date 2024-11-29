@@ -1,6 +1,3 @@
-> ### ⚠️ Disclaimer:
-> **For Additional APIs, Refer our `Features` section** 👉🏻 
-
 ### ━ assetify.isLoaded() (Shared)
 ##### @Objective: Verifies whether the library is loaded and assets are downloaded.
 ```lua
