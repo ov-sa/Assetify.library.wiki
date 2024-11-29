@@ -12,16 +12,16 @@
 > ### ℹ️ Note:
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
 
-## • table.length() (Shared)
-##### @Objective: Retrieves the length of an existing table.
+## • table.length() - *shared*
+   ✨*Retrieves the length of an existing table.*
    ```lua
    local int: result = table.length(
    table: baseTable
    )
    ```
 
-## • table.pack() (Shared)
-##### @Objective: Packs all specified values into an ordered table.
+## • table.pack() - *shared*
+   ✨*Packs all specified values into an ordered table.*
    ```lua
    --Note: This preserves even nil/false values!
    local table: result = table.pack(
@@ -29,8 +29,8 @@
    )
    ```
 
-## • table.unpack() (Shared)
-##### @Objective: Unpacks all ordered values from an existing table.
+## • table.unpack() - *shared*
+   ✨*Unpacks all ordered values from an existing table.*
    ```lua
    --Note: This unpacks even nil/false values!
    local ~: ...values = table.unpack(
@@ -39,8 +39,8 @@
    )
    ```
 
-## • table.encode() (Shared)
-##### @Objective: Encodes specified table into a valid string.
+## • table.encode() - *shared*
+   ✨*Encodes specified table into a valid string.*
    ```lua
    local string: baseString = table.encode(
    table: baseTable
@@ -48,8 +48,8 @@
    )
    ```
 
-## • table.decode() (Shared)
-##### @Objective: Decodes a valid encoded string into a table.
+## • table.decode() - *shared*
+   ✨*Decodes a valid encoded string into a table.*
    ```lua
    local table: baseTable = table.decode(
    table: baseString,
@@ -57,8 +57,8 @@
    )
    ```
 
-## • table.clone() (Shared)
-##### @Objective: Clones an existing table.
+## • table.clone() - *shared*
+   ✨*Clones an existing table.*
    ```lua
    local table: result = table.clone(
    table: baseTable,
@@ -66,8 +66,8 @@
    )
    ```
 
-## • table.inspect() (Shared)
-##### @Objective: Retrieves human readable format of the table.
+## • table.inspect() - *shared*
+   ✨*Retrieves human readable format of the table.*
    ```lua
    local string: result = table.inspect(
    table: baseTable,
@@ -76,8 +76,8 @@
    )
    ```
 
-## • table.print() (Shared)
-##### @Objective: Prints human readable format of the table.
+## • table.print() - *shared*
+   ✨*Prints human readable format of the table.*
    ```lua
    local string: result = table.print(
    table: baseTable,
@@ -86,8 +86,8 @@
    )
    ```
 
-## • table.keys() (Shared)
-##### @Objective: Retrieves a list of keys an existing table.
+## • table.keys() - *shared*
+   ✨*Retrieves a list of keys an existing table.*
    ```lua
    --Note: This retrieves keys even the ones allocated w/ nil/false values!
    local table: result = table.keys(
@@ -95,8 +95,8 @@
    )
    ```
 
-## • table.insert() (Shared)
-##### @Objective: Inserts specified value into an existing table.
+## • table.insert() - *shared*
+   ✨*Inserts specified value into an existing table.*
    ```lua
    --Syntax #1:
    local bool: result = table.insert(
@@ -114,8 +114,8 @@
    )
    ```
 
-## • table.remove() (Shared)
-##### @Objective: Removes specified index from an existing table.
+## • table.remove() - *shared*
+   ✨*Removes specified index from an existing table.*
    ```lua
    local ~: value = table.remove(
    table: baseTable,
@@ -123,8 +123,8 @@
    )
    ```
 
-## • table.forEach() (Shared)
-##### @Objective: Loops throughout the numeric indexes of the table while retrieving its value.
+## • table.forEach() - *shared*
+   ✨*Loops throughout the numeric indexes of the table while retrieving its value.*
    ```lua
    --Note: This works even for the indexes allocated w/ nil/false values!
    local bool: result = table.forEach(
