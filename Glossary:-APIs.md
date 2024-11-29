@@ -1,18 +1,17 @@
-### ━ assetify.isLoaded() (Shared)
-##### @Objective: Verifies whether the library is loaded and assets are downloaded.
-```lua
-local bool: state = assetify.isLoaded()
-```
+## API Documentation 🌟
+Welcome to the Assetify API Documentation! This guide provides an overview of various functions that you can use to manage assets effortlessly. Each function comes with a clear objective and code examples to help you get started swiftly. Let's dive in! 🎉
 
----
+## • assetify.isLoaded() (Shared)
+   _Verifies whether the library is loaded and assets are downloaded._
+   ```lua
+   local bool: state = assetify.isLoaded()
+   ```
 
-### ━ assetify.isModuleLoaded() (Shared)
-##### @Objective: Verifies whether the library's modules are downloaded and loaded.
-```lua
-local bool: state = assetify.isModuleLoaded()
-```
-
----
+## • assetify.isModuleLoaded() (Shared)
+   _Verifies whether the library's modules are downloaded and loaded._
+   ```lua
+   local bool: state = assetify.isModuleLoaded()
+   ```
 
 ### ━ assetify.isResourceLoaded() (Shared)
 ##### @Objective: Verifies whether the current hooked resource's loaded.
