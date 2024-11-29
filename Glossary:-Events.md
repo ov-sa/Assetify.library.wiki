@@ -51,7 +51,7 @@
    ```
 
 ## • Assetify:onAssetLoad - *client*
-   ✨*Fired after asset gets loaded.*
+   ✨*Fired after asset is loaded.*
    ```lua
    assetify.network:fetch("Assetify:onAssetLoad", true):on(function(assetType, assetName)
       print("Asset Loaded: "..assetName.."("..assetType..")")
@@ -59,7 +59,7 @@
    ```
 
 ## • Assetify:onAssetUnload - *client*
-   ✨*Fired after asset gets unloaded.*
+   ✨*Fired after asset is unloaded.*
    ```lua
    assetify.network:fetch("Assetify:onAssetUnload", true):on(function(assetType, assetName)
       print("Asset Unloaded: "..assetName.."("..assetType..")")
