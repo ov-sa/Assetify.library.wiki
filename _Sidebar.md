@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/ov-studio/.github/main/profile/banner.png)
+![](https://avatars.githubusercontent.com/u/48655846?v=4)
 
 ### ━ Glossary
 - [CLI](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-CLI)
