@@ -9,7 +9,7 @@
    ```
 
 ## • Assetify:onUnload - *shared*
-   ✨*Fired after library & assets get unloaded.*
+   ✨*Fired after library & assets is unloaded.*
    ```lua
    assetify.network:fetch("Assetify:onUnload", true):on(function()
       print("Assetify successfully unloaded")
@@ -51,7 +51,7 @@
    ```
 
 ## • Assetify:onAssetLoad - *client*
-   ✨*Fired when asset is being loaded.*
+   ✨*Fired after asset gets loaded.*
    ```lua
    assetify.network:fetch("Assetify:onAssetLoad", true):on(function(assetType, assetName)
       print("Asset Loaded: "..assetName.."("..assetType..")")
@@ -59,7 +59,7 @@
    ```
 
 ## • Assetify:onAssetUnload - *client*
-   ✨*Fired when asset is being unloaded.*
+   ✨*Fired after asset gets unloaded.*
    ```lua
    assetify.network:fetch("Assetify:onAssetUnload", true):on(function(assetType, assetName)
       print("Asset Unloaded: "..assetName.."("..assetType..")")
