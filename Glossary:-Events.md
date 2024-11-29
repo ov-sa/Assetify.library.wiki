@@ -25,7 +25,7 @@
    ```
 
 ## • Assetify:onResourceLoad - *shared*
-   ✨*Fired after hooked resource's loaded.*
+   ✨*Fired after hooked resource is loaded.*
    ```lua
    assetify.network:fetch("Assetify:onResourceLoad", true):on(function(resourceName, resourceSource)
       print("Resource: "..resourceName.." successfully loaded")
@@ -33,7 +33,7 @@
    ```
 
 ## • Assetify:onResourceFlush - *shared*
-   ✨*Fired after hooked resource's flushed.*
+   ✨*Fired after hooked resource is flushed.*
    ```lua
    assetify.network:fetch("Assetify:onResourceFlush", true):on(function(resourceName, resourceSource)
       print("Resource: "..resourceName.." successfully flushed")
@@ -41,7 +41,7 @@
    ```
 
 ## • Assetify:onResourceUnload - *shared*
-   ✨*Fired after hooked resource's unloaded.*
+   ✨*Fired after hooked resource is unloaded.*
    ```lua
    assetify.network:fetch("Assetify:onResourceUnload ", true):on(function(resourceName, resourceSource)
       print("Resource: "..resourceName.." successfully unloaded")
