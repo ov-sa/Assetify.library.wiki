@@ -21,7 +21,7 @@
 
 ## » Can I utilize Assetify with the default map?
    Certainly! Just make sure [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) is set to `false`. 
-
+   <br>
    Moreover, you can manage this feature directly through [**assetify.clearWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearworld-client) and [**assetify.restoreWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyrestoreworld-client).
 
 ## » Can custom maps lead to lag?
@@ -32,8 +32,8 @@
 
 ## » How can I encrypt my models?
    We offer a built-in feature to encrypt your models using the `encryptKey` asset property. For example:
-   ```json
-   {
-      "encryptKey": "yourSecureKeyHere"
-   }
+   ```vcl
+   
+   "encryptKey": "yourSecureKeyHere"
+   "encryptMode": "aes128"
    ```
