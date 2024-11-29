@@ -276,7 +276,7 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
 
 ## • assetify.setElementAssetTone() - *shared*
    ✨*Updates element's asset's tone.*<br>
-   🚨 *Applicable only on a valid clumped asset*
+   🚨 *Applicable only on a valid clumped asset.*
    ```lua
    local bool: state = assetify.setElementAssetTone(
      element: element,
@@ -294,7 +294,7 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
 ## • assetify.getElementAssetTone() - *shared*
    ✨*Retrieves element's asset's tone.*
    <br>
-   🚨 *Applicable only on a valid clumped asset*
+   🚨 *Applicable only on a valid clumped asset.*
    ```lua
    local table: tone = assetify.getElementAssetTone(
      element: element,
