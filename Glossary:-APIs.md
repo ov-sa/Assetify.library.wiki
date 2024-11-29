@@ -138,9 +138,9 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    ✨*Loads hooked resource.*
    ```lua
    local bool: result = assetify.loadResource(
-     element: player --(Optional) Requests sync/resync of resource for selected clients; Requires resource to be loaded prior to resync request
+     element: player --Optional: Requests sync/resync of resource for selected clients; Requires resource to be loaded prior to resync request
      table: resourceFiles, --Required only while loading the resource
-     bool: isSilent --(Optional) Enabling this prevents auto download unless manually requested for selected clients; Required only while loading the resource
+     bool: isSilent --Optional: Enabling this prevents auto download unless manually requested for selected clients; Required only while loading the resource
    )
    ```
 
@@ -178,14 +178,14 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
      element: element, --(Optional)
      string: shaderCategory,
      string: shaderName,
-     string: textureName, --(Optional) Used only when isStandalone is not enabled
+     string: textureName, --Optional: Used only when isStandalone is not enabled
      table: shaderTextures,
      table: shaderInputs,
      table: rwCache,
      table: shaderMaps, --(Optional)
      int: shaderPriority, --(Optional)
      float: shaderDistance, --(Optional)
-     bool: isStandalone --(Optional) Enabling this prevents shader from being applied on world elements
+     bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
    )
    ```
 
@@ -287,7 +287,7 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
        number: brightness, --Range: 0 - 100
        number: contrast --Range: 0 - 100
      },
-     bool: isBumpTone --(Optional) Enabling this applies the specified tone on bump map if available
+     bool: isBumpTone --Optional: Enabling this applies the specified tone on bump map if available
    )
    ```
 
@@ -301,6 +301,6 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
      string: assetType,
      string: assetName,
      string: textureName,
-     bool: isBumpTone --(Optional) Enabling this retrieves the tone from bump map if available
+     bool: isBumpTone --Optional: Enabling this retrieves the tone from bump map if available
    )
    ```
