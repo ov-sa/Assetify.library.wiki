@@ -1,64 +1,64 @@
 ## API Documentation 🌟
 Welcome to the Assetify API Documentation! This guide provides an overview of various functions that you can use to manage assets effortlessly. Each function comes with a clear objective and code examples to help you get started swiftly. Let's dive in! 🎉
 
-## • assetify.isLoaded() - _shared_
-   _Verifies whether the library is loaded and assets are downloaded._
+## • assetify.isLoaded() - *shared*
+   ✨*Verifies whether the library is loaded and assets are downloaded.*
    ```lua
    local bool: state = assetify.isLoaded()
    ```
 
-## • assetify.isModuleLoaded() - _shared_
-   _Verifies whether the library's modules are downloaded and loaded._
+## • assetify.isModuleLoaded() - *shared*
+   ✨*Verifies whether the library's modules are downloaded and loaded.*
    ```lua
    local bool: state = assetify.isModuleLoaded()
    ```
 
-## • assetify.isResourceLoaded() - _shared_
-   _Verifies whether the current hooked resource's loaded._
+## • assetify.isResourceLoaded() - *shared*
+   ✨ *Verifies whether the current hooked resource's loaded.*
    ```lua
    local bool: state = assetify.isResourceLoaded()
    ```
 
-## • assetify.isResourceFlushed() - _shared_
-   _Verifies whether the current hooked resource's flushed._
+## • assetify.isResourceFlushed() - *shared*
+   ✨*Verifies whether the current hooked resource's flushed.*
    ```lua
    local bool: state = assetify.isResourceFlushed()
    ```
 
-## • assetify.isResourceUnloaded() - _shared_
-   _Verifies whether the current hooked resource's unloaded._
+## • assetify.isResourceUnloaded() - *shared*
+   ✨*Verifies whether the current hooked resource's unloaded.*
    ```lua
    local bool: state = assetify.isResourceUnloaded()
    ```
 
-## • assetify.getSerial() - _shared_
-   _Retrieves Assetify's serial._
+## • assetify.getSerial() - *shared*
+   ✨*Retrieves Assetify's serial.*
    ```lua
    local ~: serial = assetify.getSerial()
    ```
 
-## • assetify.getVersion() - _shared_
-   _Retrieves Assetify's version._
+## • assetify.getVersion() - *shared*
+   ✨*Retrieves Assetify's version.*
    ```lua
    local ~: version = assetify.getVersion()
    ```
 
-## • assetify.getWebserver() - _shared_
-   _Retrieves Assetify's webserver URL._
+## • assetify.getWebserver() - *shared*
+   ✨*Retrieves Assetify's webserver URL.*
    ```lua
    local ~: webserver = assetify.getWebserver()
    ```
 
-## • assetify.getAssets() - _shared_
-   _Fetches list containing valid assets within specified pack._
+## • assetify.getAssets() - *shared*
+   ✨*Fetches list containing valid assets within specified pack.*
    ```lua
    local table: packAssets = assetify.getAssets(
      string: assetType
    )
    ```
 
-## • assetify.getAsset() - _shared_
-   _Fetches valid asset's datas._
+## • assetify.getAsset() - *shared*
+   ✨*Fetches valid asset's datas.*
    ```lua
    local table: cAsset, table: cData = assetify.getAsset(
      string: assetType,
@@ -66,8 +66,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.getAssetDep() - _shared_
-   _Fetches loaded asset's dependency._
+## • assetify.getAssetDep() - *shared*
+   ✨*Fetches loaded asset's dependency.*
    ```lua
    local ~: cDep = assetify.getAssetDep(
      string: assetType,
@@ -78,8 +78,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.getDownloadProgress() - _client_
-   _Retrieves library/asset's download progress._
+## • assetify.getDownloadProgress() - *client*
+   ✨*Retrieves library/asset's download progress.*
    ```lua
    --Syntax 1: Retrieves overall library's overall progress
    local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getDownloadProgress()
@@ -91,14 +91,14 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.getResourceDownloadProgress() - _client_
-   _Retrieves current hooked resource's download progress._
+## • assetify.getResourceDownloadProgress() - *client*
+   ✨*Retrieves current hooked resource's download progress.*
    ```lua
    local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getResourceDownloadProgress()
    ```
 
-## • assetify.isAssetLoaded() - _client_
-   _Fetches valid asset's load state._
+## • assetify.isAssetLoaded() - *client*
+   ✨*Fetches valid asset's load state.*
    ```lua
    local bool: state = assetify.isAssetLoaded(
      string: assetType,
@@ -106,8 +106,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.getAssetID() - _client_
-   _Fetches loaded asset's model ID._
+## • assetify.getAssetID() - *client*
+   ✨*Fetches loaded asset's model ID.*
    ```lua
    local int: modelID = assetify.getAssetID(
      string: assetType,
@@ -116,8 +116,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.loadAsset() - _client_
-   _Loads a valid unloaded asset._
+## • assetify.loadAsset() - *client*
+   ✨*Loads a valid unloaded asset.*
    ```lua
    local bool: result = assetify.loadAsset(
      string: assetType,
@@ -125,8 +125,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.unloadAsset() - _client_
-   _Unloads a valid loaded asset._
+## • assetify.unloadAsset() - *client*
+   ✨*Unloads a valid loaded asset.*
    ```lua
    local bool: result = assetify.unloadAsset(
      string: assetType,
@@ -134,8 +134,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.loadResource() - _server_
-   _Loads hooked resource._
+## • assetify.loadResource() - *server*
+   ✨*Loads hooked resource.*
    ```lua
    local bool: result = assetify.loadResource(
      element: player --(Optional) Requests sync/resync of resource for selected clients; Requires resource to be loaded prior to resync request
@@ -144,8 +144,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.loadModule() - _shared_
-   _Loads modules of a valid asset._
+## • assetify.loadModule() - *shared*
+   ✨*Loads modules of a valid asset.*
    ```lua
    local bool: result = assetify.loadModule(
      string: assetName,
@@ -153,8 +153,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.loadAnim() - _client_
-   _Loads a valid animation asset on element._
+## • assetify.loadAnim() - *client*
+   ✨*Loads a valid animation asset on element.*
    ```lua
    local bool: result = assetify.loadAnim(
      element: element,
@@ -162,8 +162,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.unloadAnim() - _client_
-   _Unloads a valid animation asset from element._
+## • assetify.unloadAnim() - *client*
+   ✨*Unloads a valid animation asset from element.*
    ```lua
    local bool: result = assetify.unloadAnim(
      element: element,
@@ -171,8 +171,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
   )
    ```
 
-## • assetify.createShader() - _client_
-   _Creates a valid Assetify shader._
+## • assetify.createShader() - *client*
+   ✨*Creates a valid Assetify shader.*
    ```lua
    local shader: cShader = assetify.createShader(
      element: element, --(Optional)
@@ -189,44 +189,44 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.clearWorld() - _client_
-   _Clears native environment._
+## • assetify.clearWorld() - *client*
+   ✨*Clears native environment.*
    ```lua
    local bool: result = assetify.clearWorld()
    ```
 
-## • assetify.restoreWorld() - _client_
-   _Restores native environment._
+## • assetify.restoreWorld() - *client*
+   ✨*Restores native environment.*
    ```lua
    local bool: result = assetify.restoreWorld()
    ```
 
-## • assetify.toggleOcclusions() - _client_
-   _Toggles native occlusions._
+## • assetify.toggleOcclusions() - *client*
+   ✨*Toggles native occlusions.*
    ```lua
    local bool: result = assetify.toggleOcclusions(
      bool: state
    )
    ```
 
-## • assetify.clearModel() - _client_
-   _Clears model's buffer and dict._
+## • assetify.clearModel() - *client*
+   ✨*Clears model's buffer and dict.*
    ```lua
    local bool: result = assetify.clearModel(
      int: modelID
    )
    ```
 
-## • assetify.restoreModel() - _client_
-   _Restores model's buffer and dict._
+## • assetify.restoreModel() - *client*
+   ✨*Restores model's buffer and dict.*
    ```lua
    local bool: result = assetify.restoreModel(
      int: modelID
    )
    ```
 
-## • assetify.playSound() - _client_
-   _Plays a valid sound asset._
+## • assetify.playSound() - *client*
+   ✨*Plays a valid sound asset.*
    ```lua
    local sound: cSound = assetify.playSound(
      string: assetName,
@@ -238,8 +238,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.playSound3D() - _client_
-   _Plays a valid sound asset in 3D._
+## • assetify.playSound3D() - *client*
+   ✨*Plays a valid sound asset in 3D.*
    ```lua
    local sound: cSound = assetify.playSound3D(
      string: assetName,
@@ -254,8 +254,8 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.setElementAsset() - _shared_
-   _Updates element's asset._
+## • assetify.setElementAsset() - *shared*
+   ✨*Updates element's asset.*
    ```lua
    local bool: result = assetify.setElementAsset(
      element: element,
@@ -266,17 +266,17 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.getElementAsset() - _shared_
-   _Retrieves element's asset._
+## • assetify.getElementAsset() - *shared*
+   ✨*Retrieves element's asset.*
    ```lua
    local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAsset(
      element: element
    )
    ```
 
-## • assetify.setElementAssetTone() - _shared_
-   _Updates element's asset's tone._<br>
-   🚨 _Applicable only on a valid clumped asset_
+## • assetify.setElementAssetTone() - *shared*
+   ✨*Updates element's asset's tone.*<br>
+   🚨 *Applicable only on a valid clumped asset*
    ```lua
    local bool: state = assetify.setElementAssetTone(
      element: element,
@@ -291,9 +291,10 @@ Welcome to the Assetify API Documentation! This guide provides an overview of va
    )
    ```
 
-## • assetify.getElementAssetTone() - _shared_
-   _Retrieves element's asset's tone._<br>
-   🚨 _Applicable only on a valid clumped asset_
+## • assetify.getElementAssetTone() - *shared*
+   ✨*Retrieves element's asset's tone.*
+   <br>
+   🚨 *Applicable only on a valid clumped asset*
    ```lua
    local table: tone = assetify.getElementAssetTone(
      element: element,
