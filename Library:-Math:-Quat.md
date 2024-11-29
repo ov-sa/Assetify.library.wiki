@@ -1,11 +1,11 @@
-## ━ What's the Objective?
+## » What's the Objective?
 
 Quaternions are simplified representation of complex
 numbers on 4 dimensions (1 real & 3 imaginary dimensions). Quats widely known for representing rotations precisely have special desirable properties compared to other form of representation such as 'Euler', 'Matrix' where you would end up with bottleneck due to Gimbal locks. Beside rotations quats are also pretty useful for generic math. 
 
 If you still have no idea how useful they are or where to apply/utilize them in the right way, then make sure to read: https://math.dartmouth.edu/~jvoight/quat-book.pdf
 
-## ━ How to Import?
+## » How to Import?
 
 It gets imported automatically by default whenever you initialize `assetify`.
 
@@ -14,7 +14,7 @@ It gets imported automatically by default whenever you initialize `assetify`.
 loadstring(exports.assetify_library:import())()
 ```
 
-## ━ Operations
+## » Operations
 
 ### Addition
 ```lua
@@ -41,7 +41,7 @@ local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
 local resultant = cQuat1 / cQuat2
 ```
 
-## ━ APIs
+## » APIs
 
 ### ━ math.quat:getType() (Shared)
 ##### @Objective: Retrieve's instance's type.
