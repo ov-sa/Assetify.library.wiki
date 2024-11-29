@@ -21,8 +21,8 @@
 
    * ## table.pack() - *shared*
       ✨*Packs all specified values into an ordered table.*
+      ✨*Preserves `nil` values as well!*
       ```lua
-      --Note: This preserves even nil/false values!
       local table: result = table.pack(
          ~: ...values
       )
@@ -30,8 +30,8 @@
 
    * ## table.unpack() - *shared*
       ✨*Unpacks all ordered values from an existing table.*
+      ✨*Preserves `nil` values as well!*
       ```lua
-      --Note: This unpacks even nil/false values!
       local ~: ...values = table.unpack(
          table: baseTable,
          int: length --Optional
@@ -61,7 +61,7 @@
       ```lua
       local table: result = table.clone(
          table: baseTable,
-         bool: isRecursive --Optional: Enabling this recursively clones all deeply nested tables. (If any)
+         bool: isRecursive --Optional: Enabling this recursively clones all deeply nested tables.
       )
       ```
 
