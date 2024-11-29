@@ -1,8 +1,8 @@
-## ━ What's the Objective?
+## » What's the Objective?
 
 Dummies are used to create static clones of pre-existing assets, which could be useful especially for the purpose of custom mapping. Dummies are integrated w/ custom streamer to provide better FPS.
 
-## ━ Usage
+## » Usage
 
 1. Pick your desired asset based on based which the dummy should be created.
 2. Pass your `dummyData` to necessary dummy APIs as per the below indicated format:
@@ -15,7 +15,7 @@ Dummies are used to create static clones of pre-existing assets, which could be 
     }
     ```
 
-## ━ APIs
+## » APIs
 
 ### ━ assetify.createDummy() (Shared)
 ##### @Objective: Creates a dummy of a valid asset.
