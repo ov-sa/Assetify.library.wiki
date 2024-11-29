@@ -1,8 +1,8 @@
-## ━ What's the Objective?
+## » What's the Objective?
 
 Assetify offers virtual rendering pipeline alongside default to enhance graphics (Optional). Some shared rendering functions are bundled within the same module as well to make migrating easier.
 
-## ━ How to Import?
+## » How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
@@ -11,7 +11,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 loadstring(exports.assetify_library:import("renderer"))()
 ```
 
-## ━ APIs
+## » APIs
 
 ### ━ assetify.renderer.isVirtualRendering() (Client)
 ##### @Objective: Retrieves virtual rendering's state.
