@@ -19,7 +19,7 @@
    )
    ```
 
-## • table.pack() - *shared*
+* ## table.pack() - *shared*
    ✨*Packs all specified values into an ordered table.*
    ```lua
    --Note: This preserves even nil/false values!
@@ -28,7 +28,7 @@
    )
    ```
 
-## • table.unpack() - *shared*
+* ## table.unpack() - *shared*
    ✨*Unpacks all ordered values from an existing table.*
    ```lua
    --Note: This unpacks even nil/false values!
@@ -38,7 +38,7 @@
    )
    ```
 
-## • table.encode() - *shared*
+* ## table.encode() - *shared*
    ✨*Encodes specified table into a valid string.*
    ```lua
    local string: baseString = table.encode(
@@ -47,7 +47,7 @@
    )
    ```
 
-## • table.decode() - *shared*
+* ## table.decode() - *shared*
    ✨*Decodes a valid encoded string into a table.*
    ```lua
    local table: baseTable = table.decode(
@@ -56,7 +56,7 @@
    )
    ```
 
-## • table.clone() - *shared*
+* ## table.clone() - *shared*
    ✨*Clones an existing table.*
    ```lua
    local table: result = table.clone(
@@ -65,7 +65,7 @@
    )
    ```
 
-## • table.inspect() - *shared*
+* ## table.inspect() - *shared*
    ✨*Retrieves human readable format of the table.*
    ```lua
    local string: result = table.inspect(
@@ -75,7 +75,7 @@
    )
    ```
 
-## • table.print() - *shared*
+* ## table.print() - *shared*
    ✨*Prints human readable format of the table.*
    ```lua
    local string: result = table.print(
@@ -85,7 +85,7 @@
    )
    ```
 
-## • table.keys() - *shared*
+* ## table.keys() - *shared*
    ✨*Retrieves a list of keys an existing table.*
    ```lua
    --Note: This retrieves keys even the ones allocated w/ nil/false values!
@@ -94,7 +94,7 @@
    )
    ```
 
-## • table.insert() - *shared*
+* ## table.insert() - *shared*
    ✨*Inserts specified value into an existing table.*
    ```lua
    --Syntax #1:
@@ -113,7 +113,7 @@
    )
    ```
 
-## • table.remove() - *shared*
+* ## table.remove() - *shared*
    ✨*Removes specified index from an existing table.*
    ```lua
    local ~: value = table.remove(
@@ -122,7 +122,7 @@
    )
    ```
 
-## • table.forEach() - *shared*
+* ## table.forEach() - *shared*
    ✨*Loops throughout the numeric indexes of the table while retrieving its value.*
    ```lua
    --Note: This works even for the indexes allocated w/ nil/false values!
