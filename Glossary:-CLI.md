@@ -1,11 +1,11 @@
-> ### ⚠️ Disclaimer:
-> **All server sided CLI commands are only executable via `console`**
+**Getting Started with Assetify**
 
-### » Client
-  - #### `assetify --debug` | :point_right: _Toggles Assetify's debugger._
+## » Client Commands
+* `assetify --debug` :point_right: Toggles Assetify's debugger on and off.
 
-### » Server
-  - #### `assetify --serial` | :point_right: _Retrieves Assetify's current serial._
-  - #### `assetify --version` | :point_right: _Retrieves Assetify's current version._
-  - #### `assetify --webserver` | :point_right: _Retrieves Assetify's current webserver._
-  - #### `assetify --update` | :point_right: _Explicitly updates Assetify and all available dependencies._
+## » Server Commands
+🚨**Meant to be executed in server console.**
+* `assetify --serial` :point_right: Retrieves Assetify's current serial number.
+* `assetify --version` :point_right: Retrieves Assetify's current version.
+* `assetify --webserver` :point_right: Retrieves information about Assetify's current webserver.
+* `assetify --update` :point_right: Explicitly updates Assetify and all available dependencies.
