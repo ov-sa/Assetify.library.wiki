@@ -1,8 +1,8 @@
-## ━ What's the Objective?
+## » What's the Objective?
 
 File module simulates file system as may have been observed in other languages (`Javascript` for example). Custom file manager module was essentially needed for us due to our usecase reasons also since MTA not being capable of supporting relative file paths (Cringe?🤣)
 
-## ━ How to Import?
+## » How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
@@ -11,7 +11,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 loadstring(exports.assetify_library:import("filesystem"))()
 ```
 
-## ━ APIs
+## » APIs
 ### ━ assetify.file:exists() (Shared)
 ##### @Objective: Verifies whether the specified file exists.
 ```lua
