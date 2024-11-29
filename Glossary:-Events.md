@@ -1,6 +1,7 @@
 ## • Assetify:onLoad - *shared*
    ✨*Fired after library gets loaded and assets are downloaded.*
-   > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconload-shared)
+   <br>
+   🚨*This network is immediately destroyed after being fired. Please refer [here](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconload-shared) if you want to schedule it for later use.*
    ```lua
    assetify.network:fetch("Assetify:onLoad", true):on(function()
       print("Assetify successfully loaded")
@@ -17,7 +18,7 @@
 
 ## • Assetify:onModuleLoad - *shared*
    ✨*Fired after library's modules are downloaded and loaded.*
-   > ##### ⚠️ This network is destroyed instantly right after its fired, for latter usage [refer](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconmoduleload-shared)
+   🚨*This network is immediately destroyed after being fired. Please refer [here](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Scheduler#-assetifyexeconmoduleload-shared) if you want to schedule it for later use.*
    ```lua
    assetify.network:fetch("Assetify:onModuleLoad", true):on(function()
       print("Assetify's modules successfully loaded")
