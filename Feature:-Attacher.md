@@ -1,8 +1,8 @@
-## ━ What's the Objective?
+## » What's the Objective?
 
 None of public 3rd party or built it attachments (bone-attachment etc) resources meets/suits our criteria of optimization; We've carefully implemented our port with dynamically controllable sync rate to avoid overusing CPU %. Moreover, Its integrated w/ our custom streamer to boost performance which none of those built-in or public ones provide 🤷‍♀️
 
-## ━ How to Import?
+## » How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
@@ -11,7 +11,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 loadstring(exports.assetify_library:import("attacher"))()
 ```
 
-## ━ APIs
+## » APIs
 
 ### ━ assetify.attacher.setAttachment() (Shared)
 ##### @Objective: Attaches an element to a valid parent's bone.
