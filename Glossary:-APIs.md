@@ -34,7 +34,7 @@ local bool: state = assetify.isResourceUnloaded()
 ## • assetify.getSerial() - _shared_
    _Retrieves Assetify's serial._
    ```lua
-local ~: serial = assetify.getSerial()
+   local ~: serial = assetify.getSerial()
    ```
 
 ## • assetify.getVersion() - _shared_
