@@ -1,4 +1,4 @@
-## ━ Usage: Clump Maps
+## » Usage: Clump Maps
 ##### • Compatible Asset-Packs: All model related packs except `Scene`
 
 1. Configure your shader-maps' `clump` config as below structured.
@@ -32,7 +32,7 @@
     }
     ```
 
-## ━ Usage: Control & Bump Maps
+## » Usage: Control & Bump Maps
 ##### • Compatible Asset-Packs: All model related packs
 
 1. Configure your shader-maps' `control` config as below structured.
