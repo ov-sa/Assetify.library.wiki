@@ -1,8 +1,8 @@
-## ━ What's the Objective?
+## » What's the Objective?
 
 Timer are useful when you've to repeat specific handler at some specified interval for `n` times. MTA's built in Timers are trash for direct usage especially if you've to pass arguments such as tables since by default `Arguments` aren't passed by reference. 
 
-## ━ How to Import?
+## » How to Import?
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
@@ -11,7 +11,7 @@ Add the below code once in either of the shared `.lua` script of the resource yo
 loadstring(exports.assetify_library:import("timer"))()
 ```
 
-## ━ APIs
+## » APIs
 
 ### ━ assetify.timer:getType() (Shared)
 ##### @Objective: Retrieve's instance's type.
