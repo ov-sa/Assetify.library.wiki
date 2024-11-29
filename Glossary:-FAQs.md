@@ -1,42 +1,42 @@
 ## » Is Assetify a standalone library?
-Yes, its completely a standalone library built from ground up with heavy testing.
+   Yes, its completely a standalone library built from ground up with heavy testing.
 
 ## » Does Assetify replace default world models?
-Nope, none of the Assetify assets are replacing default models. Everything are just extra addons.
+   Nope, none of the Assetify assets are replacing default models. Everything are just extra addons.
 
 ## » Are Assets synced?
-Yes, we have our own built in syncer. You don't have to either mention any assets on library's meta nor have to sync models manually. Just use our [**APIs**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-APIs).
+   Yes, we have our own built in syncer. You don't have to either mention any assets on library's meta nor have to sync models manually. Just use our [**APIs**](https://github.com/ov-sa/Assetify-Library/wiki/Module:-APIs).
 
 ## » How can I detect when players got all assets downloaded?
-You can track using using our below mentioned API on client side:
-```lua
-local isAssetifyLoaded = assetify.isLoaded()
-```
-Otherwise you can schedule a handler via `scheduler` to be fired on the client-side when the library is loaded successfully as indicated below:
-```lua
-assetify.scheduler.execOnLoad(function()
-    print("Assetify successfully loaded")
-end)
-```
+   You can track using using our below mentioned API on client side:
+   ```lua
+   local isAssetifyLoaded = assetify.isLoaded()
+   ```
+   Otherwise you can schedule a handler via `scheduler` to be fired on the client-side when the library is loaded successfully as indicated below:
+   ```lua
+   assetify.scheduler.execOnLoad(function()
+      print("Assetify successfully loaded")
+   end)
+   ```
 
 ## » Can I use Assetify if I want to use default map?
-Sure, you can just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
+   Sure, you can just go ahead and disable [**removeWorld**](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/settings/client.lua#L17) by changing it to `false`.
 
-Either way, you can also explicitly control this via [**assetify.clearWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearworld-client) & [**assetify.restoreWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyrestoreworld-client)
+   Either way, you can also explicitly control this via [**assetify.clearWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyclearworld-client) & [**assetify.restoreWorld**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs#-assetifyrestoreworld-client)
 
 ## » Will custom map cause lag?
-No, we've implemented custom occlusions & streamer for custom objects highly performing better over your expectations. By default MTA doesn't support occlusions for custom objects (Inclusive of LODs which are even worse). We've spent a month testing this heavily multiple times. Beyond this the lag factors also depends on your model quality, poly count, collision topology, chunk size etc.
+   No, we've implemented custom occlusions & streamer for custom objects highly performing better over your expectations. By default MTA doesn't support occlusions for custom objects (Inclusive of LODs which are even worse). We've spent a month testing this heavily multiple times. Beyond this the lag factors also depends on your model quality, poly count, collision topology, chunk size etc.
 
 ## » Should I use one scene asset for my entire map?
-We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split wisely b/w prop types and change each prop's scene's `streamRange` & `enableLODs` asset properties.
+   We don't recommend that unless your map is small enough. Either way you should split your map into multiple scenes based on map regions which gives you more control for specific ones. For performance reasons we recommend to split wisely b/w prop types and change each prop's scene's `streamRange` & `enableLODs` asset properties.
 
 ## » How do I encrypt my models?
-We've built in model encoder. Use `encryptKey` asset property. For example:
-```json
-{
-    "encryptKey": "yourSecureKeyHere"
-}
-```
+   We've built in model encoder. Use `encryptKey` asset property. For example:
+   ```json
+   {
+      "encryptKey": "yourSecureKeyHere"
+   }
+   ```
 
 ## » Will control maps cause lag for some players?
-Depends on your player's PC specifications. Control maps highly rely on just PS which are lightweight enough. However if you still have issues you can use passive control mode which will generate once and bake them as lower resolution texture instead of realtime HD shader.
+   Depends on your player's PC specifications. Control maps highly rely on just PS which are lightweight enough. However if you still have issues you can use passive control mode which will generate once and bake them as lower resolution texture instead of realtime HD shader.
