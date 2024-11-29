@@ -15,7 +15,7 @@
       ✨*Retrieves the length of an existing table.*
       ```lua
       local int: result = table.length(
-      table: baseTable
+         table: baseTable
       )
       ```
 
@@ -24,7 +24,7 @@
       ```lua
       --Note: This preserves even nil/false values!
       local table: result = table.pack(
-      ~: ...values
+         ~: ...values
       )
       ```
 
@@ -33,8 +33,8 @@
       ```lua
       --Note: This unpacks even nil/false values!
       local ~: ...values = table.unpack(
-      table: baseTable,
-      int: length --(Optional).
+         table: baseTable,
+         int: length --Optional
       )
       ```
 
@@ -42,8 +42,8 @@
       ✨*Encodes specified table into a valid string.*
       ```lua
       local string: baseString = table.encode(
-      table: baseTable
-      string: encoding --(Optional) If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
+         table: baseTable
+         string: encoding --Optional: If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
       )
       ```
 
@@ -51,8 +51,8 @@
       ✨*Decodes a valid encoded string into a table.*
       ```lua
       local table: baseTable = table.decode(
-      table: baseString,
-      string: encoding --(Optional) If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
+         table: baseString,
+         string: encoding --Optional: If left unspecified, it'd fallback to vcl. Supported encodings: vcl & json.
       )
       ```
 
@@ -60,8 +60,8 @@
       ✨*Clones an existing table.*
       ```lua
       local table: result = table.clone(
-      table: baseTable,
-      bool: isRecursive --(Optional) Enabling this recursively clones all deeply nested tables. (If any)
+         table: baseTable,
+         bool: isRecursive --Optional: Enabling this recursively clones all deeply nested tables. (If any)
       )
       ```
 
@@ -69,9 +69,9 @@
       ✨*Retrieves human readable format of the table.*
       ```lua
       local string: result = table.inspect(
-      table: baseTable,
-      bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
-      int: limit --(Optional) Recursive limit. By default its restricted to 1.
+         table: baseTable,
+         bool: showHidden, --Optional: Enabling this recursively prints all available metadatas. (If any)
+         int: limit --Optional: Recursive limit. By default its restricted to 1.
       )
       ```
 
@@ -79,9 +79,9 @@
       ✨*Prints human readable format of the table.*
       ```lua
       local string: result = table.print(
-      table: baseTable,
-      bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
-      int: limit --(Optional) Recursive limit. By default its restricted to 1.
+         table: baseTable,
+         bool: showHidden, --Optional: Enabling this recursively prints all available metadatas. (If any)
+         int: limit --Optional: Recursive limit. By default its restricted to 1.
       )
       ```
 
@@ -90,7 +90,7 @@
       ```lua
       --Note: This retrieves keys even the ones allocated w/ nil/false values!
       local table: result = table.keys(
-      table: baseTable
+         table: baseTable
       )
       ```
 
@@ -99,17 +99,17 @@
       ```lua
       --Syntax #1:
       local bool: result = table.insert(
-      table: baseTable,
-      int: index,
-      ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
-      bool: isForced --(Optional) Enabling this forces the value to be inserted.
+         table: baseTable,
+         int: index,
+         ~: value, --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+         bool: isForced --Optional: Enabling this forces the value to be inserted.
       )
 
       --Syntax #2:
       --Note: This syntax is used to append values at the end of the stack by default.
       local bool: result = table.insert(
-      table: baseTable,
-      ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
+         table: baseTable,
+         ~: value --This can be of any type even nil/false! All adjacent siblings will be pushed down the stack to maintain ordering.
       )
       ```
 
@@ -117,8 +117,8 @@
       ✨*Removes specified index from an existing table.*
       ```lua
       local ~: value = table.remove(
-      table: baseTable,
-      int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
+         table: baseTable,
+         int: index --This works with indexes having values of any type even nil/false! All adjacent siblings will be pulled up the stack to maintain ordering.
       )
       ```
 
@@ -127,7 +127,7 @@
       ```lua
       --Note: This works even for the indexes allocated w/ nil/false values!
       local bool: result = table.forEach(
-      table: baseTable,
-      function: exec(int: index, ~: value)
+         table: baseTable,
+         function: exec(int: index, ~: value)
       )
       ```
