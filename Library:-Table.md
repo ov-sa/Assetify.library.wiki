@@ -1,14 +1,12 @@
 ## » What's the Objective?
-
-Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tables` which pretty much explains how much worth it is. This custom modification of the built in `table` module was essentially needed for us due to artifacts when trying to insert/remove/unpack/pack indexes with nil/false values. This issue is fixed on newer Lua versions; However MTA is bound to an older version for compatibility reasons.
+   Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tables` which pretty much explains how much worth it is. This custom modification of the built in `table` module was essentially needed for us due to artifacts when trying to insert/remove/unpack/pack indexes with nil/false values. This issue is fixed on newer Lua versions; However MTA is bound to an older version for compatibility reasons.
 
 ## » How to Import?
-
-It gets imported automatically by default whenever you initialize `assetify`.
-```lua
---Declare it globally only once
-loadstring(exports.assetify_library:import())()
-```
+   It gets imported automatically by default whenever you initialize `assetify`.
+   ```lua
+   --Declare it globally only once
+   loadstring(exports.assetify_library:import())()
+   ```
 
 ## » APIs
 > ### ℹ️ Note:
