@@ -1,4 +1,4 @@
-## API Documentation 🌟
+## » API Documentation 🌟
 Welcome to the Assetify API Documentation! This guide provides an overview of various functions that you can use to manage assets effortlessly. Each function comes with a clear objective and code examples to help you get started swiftly. Let's dive in! 🎉
 
 ## • assetify.isLoaded() - *shared*
