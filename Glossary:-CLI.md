@@ -1,5 +1,3 @@
-**Getting Started with Assetify**
-
 ## » Client Commands
 * `assetify --debug` :point_right: Toggles Assetify's debugger on and off.
 
