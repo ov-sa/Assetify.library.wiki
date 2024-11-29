@@ -1,5 +1,5 @@
 ### ━ Glossary
-- [CLI](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-CLI)
+- [**CLI**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-CLI)
 - [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs)
 - [Events](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events)
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
