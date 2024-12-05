@@ -27,7 +27,7 @@
    ```lua
    --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
    local namespace: cNamespace = assetify.namespace:create(
-      string: name --Name of your namespace,
+      string: name, --Name of your namespace
       table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace
    )
    ```
