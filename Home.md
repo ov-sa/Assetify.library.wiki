@@ -1,19 +1,18 @@
-## 📦 Initial Setup
+## 📦 Library Setup
 
-1. 🔗 Download the Latest Release
-   - Visit [Assetify.library release](https://github.com/ov-sa/Assetify.library/releases).
-   - Download the latest build
+- #### 🔗 Download Library:
+   - Visit Assetify.library's [releases](https://github.com/ov-sa/Assetify.library/releases).
+   - Download the latest build.
 
-2. 📁 Library Placement
+- #### 📁 Setup Library:
    - Unzip the package.
    - Drag and drop the **[Library]** folder into `YourMTAFolder/server/mods/deathmatch/resources`.
 
-3. ⚙️ Configuration
-   - Modify settings in:
-     * `assetify_library/settings/server.lua`
-     * `assetify_library/settings/shared.lua`
+- #### ⚙️ Configuration Library:
+   - `assetify_library/settings/server.lua`
+   - `assetify_library/settings/shared.lua`
 
-4. 🔧 Console Commands
+- #### 🔧 Boot Library:
    ```bash
    # Refresh library
    refresh
@@ -25,11 +24,11 @@
    start assetify_library
    ```
 
-5. 🌐 Webserver Setup
+- #### 🌐 Setup Webserver:
    - Install [Assetify.webserver](https://github.com/ov-sa/Assetify.webserver)
    - Follow its [wiki instructions](https://github.com/ov-sa/Assetify.webserver/wiki)
 
-## 🧩 Module Initialization
+## 🧩 Library Initialization
 
 ### Importing Assetify in Your Resource
 
@@ -49,6 +48,5 @@ loadstring(exports.assetify_library:import("*"))()
 - 🗂️ Navigate to the sidebar's **Assets** section
 - 🔍 Select your desired asset-pack for detailed information
 
----
 
 🌟 **Pro Tip:** Always ensure the library is started before resources that depend on it!
