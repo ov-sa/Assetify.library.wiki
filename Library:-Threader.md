@@ -32,7 +32,7 @@
 
    * ## assetify.thread:create() - *shared*
       ✨ *Creates a new thread.*<br>
-      ✨ *Altform: `async()`*
+      💡 *Altform: `async()`*
       ```lua
       local thread: cThread = assetify.thread:create(
          function: exec
@@ -41,7 +41,7 @@
 
    * ## assetify.thread:createHeartbeat() - *shared*
       ✨ *Creates a new heartbeat.*<br>
-      ✨ *Altform: heartbeat()*
+      💡 *Altform: heartbeat()*
       ```lua
       local thread: cThread = assetify.thread:createHeartbeat(
          function: conditionExec,
@@ -52,7 +52,7 @@
 
    * ## assetify.thread:createPromise() - *shared*
       ✨ *Creates a new promise.*<br>
-      ✨ *Altform: promise()*
+      💡 *Altform: promise()*
       ```lua
       local promise: cPromise = assetify.thread:createPromise(
          function: callback(resolve, reject), --Optional: Thread instance is passed as param if Async is enabled; i.e, callback(cThread, resolve, reject)
@@ -104,7 +104,7 @@
 
    * ## assetify.thread:sleep() - *shared*
       ✨ *Pauses the current thread for specified duration.*<br>
-      ✨ *Altform: sleep()*
+      💡 *Altform: sleep()*
       ```lua
       local bool: result = self:sleep(
          int: duration --Duration in milliseconds
@@ -113,7 +113,7 @@
 
    * ## assetify.thread:await() - *shared*
       ✨ *Pauses the current thread & awaits the exec to be resolved.*<br>
-      ✨ *Altform: await()*
+      💡 *Altform: await()*
       ```lua
       local bool: result = self:await(
          function: exec
@@ -122,7 +122,7 @@
 
    * ## assetify.thread:try() - *shared*
       ✨ *Safely executes provided handle while catching its exceptions.*<br>
-      ✨ *Altform: try()*
+      💡 *Altform: try()*
       ```lua
       local ~: ...results = self:try(
          table: {
