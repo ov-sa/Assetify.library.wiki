@@ -10,13 +10,13 @@
 ## » APIs
 
    * ## assetify.timer:getType() - *shared*
-      ✨ Retrieve's instance's type.
+      ✨ *Retrieve's instance's type.*
       ```lua
       local string: type = self:getType()
       ```
 
    * ## assetify.timer:create() - *shared*
-      ✨ Creates a new timer.
+      ✨ *Creates a new timer.*
       ```lua
       local timer: cTimer = assetify.timer:create(
          function: exec,
@@ -27,7 +27,7 @@
       ```
 
    * ## assetify.timer:destroy() - *shared*
-      ✨ Destroys an existing timer.
+      ✨ *Destroys an existing timer.*
       ```lua
       local bool: result = self:destroy()
       ```
