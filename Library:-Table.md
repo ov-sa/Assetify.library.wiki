@@ -19,7 +19,7 @@
       ```
 
    * ## table.pack() - *shared*
-      ✨ *Encapsulates all specified values into an ordered table.*
+      ✨ *Encapsulates all specified values into an ordered table.*<br>
       ✨ *Retains `nil` values as well!*
       ```lua
       local table: result = table.pack(
@@ -28,7 +28,7 @@
       ```
 
    * ## table.unpack() - *shared*
-      ✨ *Extracts all ordered values from a specified table.*
+      ✨ *Extracts all ordered values from a specified table.*<br>
       ✨ *Retains `nil` values as well!*
       ```lua
       local ~: ...values = table.unpack(
@@ -38,7 +38,7 @@
       ```
 
    * ## table.encode() - *shared*
-      ✨ *Encodes specified table into a valid string format.*
+      ✨ *Encodes specified table into a valid string format.*<br>
       ```lua
       local string: baseString = table.encode(
          table: baseTable,
