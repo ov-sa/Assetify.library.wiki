@@ -43,8 +43,8 @@
       ```
 
    * ## string.encode() - *shared*
-      ✨ *Encodes the data using specified options.*
-      > ##### ℹ️ For `type` and `options` [refer](https://wiki.multitheftauto.com/wiki/EncodeString)
+      ✨ *Encodes the data using specified options.*<br>
+      💡 *For `type` and `options` refer [here](https://wiki.multitheftauto.com/wiki/EncodeString).*
       ```lua
       local string: result = string.encode(
          string: baseString,
@@ -55,7 +55,7 @@
 
    * ## string.decode() - *shared*
       ✨ *Decodes the encoded data using specified options.*<br>
-      ✨ *For `type` and `options` [refer](https://wiki.multitheftauto.com/wiki/EncodeString).*
+      💡 *For `type` and `options` refer [here](https://wiki.multitheftauto.com/wiki/EncodeString).*
       ```lua
       local string: result = string.decode(
          string: baseString,
