@@ -95,10 +95,10 @@
       --Syntax #2:
       --Note: Use this when you need to repeatedly resume a thread
       local bool: result = self:resume(
-      table: {
-         int: executions = 1 --Number of executions within a resume
-         int: frames = 100 --Number of frames to run the resume interval at
-      }
+         table: {
+            int: executions = 1 --Number of executions within a resume
+            int: frames = 100 --Number of frames to run the resume interval at
+         }
       )
       ```
 
