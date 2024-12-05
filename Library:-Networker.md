@@ -10,126 +10,126 @@
 
 ## » APIs
 
-   ### ━ assetify.network:getType() (Shared)
-   ##### @Objective: Retrieve's instance's type.
-   ```lua
-   local string: type = self:getType()
-   ```
+   * ## assetify.network:getType() (Shared)
+      ✨ *Retrieve's instance's type.*
+      ```lua
+      local string: type = self:getType()
+      ```
 
-   ### ━ assetify.network:create() (Shared)
-   ##### @Objective: Creates a new network.
-   ```lua
-   local network: cNetwork = assetify.network:create(
-      string: name,
-      bool: isCallback
-   )
-   ```
+   * ## assetify.network:create() (Shared)
+      ✨ *Creates a new network.*
+      ```lua
+      local network: cNetwork = assetify.network:create(
+         string: name,
+         bool: isCallback
+      )
+      ```
 
-   ### ━ assetify.network:destroy() (Shared)
-   ##### @Objective: Destroys an existing network.
-   ```lua
-   local bool: result = self:destroy()
-   ```
+   * ## assetify.network:destroy() (Shared)
+      ✨ *Destroys an existing network.*
+      ```lua
+      local bool: result = self:destroy()
+      ```
 
-   ### ━ assetify.network:fetch() (Shared)
-   ##### @Objective: Fetches network from name.
-   ```lua
-   local network: cNetwork = assetify.network:fetch(
-      string: name,
-      bool: isRemote
-   )
-   ```
+   * ## assetify.network:fetch() (Shared)
+      ✨ *Fetches network from name.*
+      ```lua
+      local network: cNetwork = assetify.network:fetch(
+         string: name,
+         bool: isRemote
+      )
+      ```
 
-   ### ━ assetify.network:on() (Shared)
-   ##### @Objective: Subscribes a handler on a valid network.
-   ```lua
-   --Note #1: Non callback networks can have multiple handlers while callback supports only 1 handler
-   --Note #2: When Async handling is enabled, first parameter is always a thread instance 
-   local bool: result = self:on(
-      function: exec,
-      table: {
-         bool: isAsync = true, --Enabling this makes the handler to run asynchronously
-         bool: isPrioritized = true, --Enabling this prioritizes the handler to execute in the order they were registered
-         int: subscriptionLimit = 5 --Enabling this limits the number of subscription
-      }
-   )
-   ```
+   * ## assetify.network:on() (Shared)
+      ✨ *Subscribes a handler on a valid network.*
+      ```lua
+      --Note #1: Non callback networks can have multiple handlers while callback supports only 1 handler
+      --Note #2: When Async handling is enabled, first parameter is always a thread instance 
+      local bool: result = self:on(
+         function: exec,
+         table: {
+            bool: isAsync = true, --Enabling this makes the handler to run asynchronously
+            bool: isPrioritized = true, --Enabling this prioritizes the handler to execute in the order they were registered
+            int: subscriptionLimit = 5 --Enabling this limits the number of subscription
+         }
+      )
+      ```
 
-   ### ━ assetify.network:off() (Shared)
-   ##### @Objective: Unsubscribes a subscribed handler from the network.
-   ```lua
-   local bool: result = self:off(
-      function: exec
-   )
-   ```
+   * ## assetify.network:off() (Shared)
+      ✨ *Unsubscribes a subscribed handler from the network.*
+      ```lua
+      local bool: result = self:off(
+         function: exec
+      )
+      ```
 
-   ### ━ assetify.network:emit() (Shared)
-   ##### @Objective: Emits to a network.
-   ```lua
-   --Syntax #1:
+   * ## assetify.network:emit() (Shared)
+      ✨ *Emits to a network.*
+      ```lua
+      --Syntax #1:
 
-   --#Local
-   local bool: result = assetify.network:emit(
-      string: name,
-      bool: isRemote = false,
-      ~: ...arguments
-   )
+      --#Local
+      local bool: result = assetify.network:emit(
+         string: name,
+         bool: isRemote = false,
+         ~: ...arguments
+      )
 
-   --#Client -> Server
-   local bool: result = assetify.network:emit(
-      string: name,
-      bool: isRemote = true,
-      bool: isLatent,
-      ~: ...arguments
-   )
+      --#Client -> Server
+      local bool: result = assetify.network:emit(
+         string: name,
+         bool: isRemote = true,
+         bool: isLatent,
+         ~: ...arguments
+      )
 
-   --#Server -> Client
-   local bool: result = assetify.network:emit(
-      string: name,
-      bool: isRemote = true,
-      bool: isLatent,
-      player: isReceiver,
-      ~: ...arguments
-   )
-
-
-   --Syntax #2 (Local Only):
-   local bool: result = self:emit(...arguments)
-   ```
-
-   ### ━ assetify.network:emitCallback() (Shared)
-   ##### @Objective: Emits to a network and awaits for its result.
-   > ##### ⚠️ This method is only executable inside a valid [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)
-   ```lua
-   --Syntax #1:
-
-   --Local
-   local bool: result = assetify.network:emitCallback(
-      string: name,
-      bool: isRemote = false,
-      ~: ...arguments
-   )
-
-   --#Client -> Server
-   local bool: result = assetify.network:emitCallback(
-      string: name,
-      bool: isRemote = true,
-      bool: isLatent,
-      ~: ...arguments
-   )
-
-   --#Server -> Client
-   local bool: result = assetify.network:emitCallback(
-      string: name,
-      bool: isRemote = true,
-      bool: isLatent,
-      player: isReceiver,
-      ~: ...arguments
-   )
+      --#Server -> Client
+      local bool: result = assetify.network:emit(
+         string: name,
+         bool: isRemote = true,
+         bool: isLatent,
+         player: isReceiver,
+         ~: ...arguments
+      )
 
 
-   --Syntax #2 (Local Only):
-   local bool: result = self:emitCallback(
-      ~: ...arguments
-   )
-   ```
+      --Syntax #2 (Local Only):
+      local bool: result = self:emit(...arguments)
+      ```
+
+   * ## assetify.network:emitCallback() (Shared)
+      ✨ *Emits to a network and awaits for its result.*
+      🚨*This method is only executable inside a valid [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)*
+      ```lua
+      --Syntax #1:
+
+      --Local
+      local bool: result = assetify.network:emitCallback(
+         string: name,
+         bool: isRemote = false,
+         ~: ...arguments
+      )
+
+      --#Client -> Server
+      local bool: result = assetify.network:emitCallback(
+         string: name,
+         bool: isRemote = true,
+         bool: isLatent,
+         ~: ...arguments
+      )
+
+      --#Server -> Client
+      local bool: result = assetify.network:emitCallback(
+         string: name,
+         bool: isRemote = true,
+         bool: isLatent,
+         player: isReceiver,
+         ~: ...arguments
+      )
+
+
+      --Syntax #2 (Local Only):
+      local bool: result = self:emitCallback(
+         ~: ...arguments
+      )
+      ```
