@@ -58,7 +58,7 @@
       ```
 
    * ## assetify.scheduler.execScheduleOnBoot() - *shared*
-      ✨ *Schedules an execution to be fired as soon as the library gets booted.*
+      ✨ *Schedules an execution to be fired as soon as the library gets booted.*<br>
       🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnBoot(
@@ -67,7 +67,7 @@
       ```
 
    * ## assetify.scheduler.execScheduleOnLoad() - *shared*
-      ✨ *Schedules an execution to be fired as soon as the library gets loaded.*
+      ✨ *Schedules an execution to be fired as soon as the library gets loaded.*<br>
       🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnLoad(
@@ -76,7 +76,7 @@
       ```
 
    * ## assetify.scheduler.execScheduleOnModuleLoad() - *shared*
-      ✨ *Schedules an execution to be fired as soon as the library's modules gets loaded.*
+      ✨ *Schedules an execution to be fired as soon as the library's modules gets loaded.*<br>
       🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnModuleLoad(
@@ -85,7 +85,7 @@
       ```
 
    * ## assetify.scheduler.execScheduleOnResourceLoad() - *shared*
-      ✨ *Schedules an execution to be fired as soon as the current hooked resource gets loaded.*
+      ✨ *Schedules an execution to be fired as soon as the current hooked resource gets loaded.*<br>
       🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceLoad(
@@ -94,7 +94,7 @@
       ```
 
    * ## assetify.scheduler.execScheduleOnResourceFlush() - *shared*
-      ✨ *Schedules an execution to be fired as soon as the current hooked resource gets flushed.*
+      ✨ *Schedules an execution to be fired as soon as the current hooked resource gets flushed.*<br>
       🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceFlush(
@@ -103,7 +103,7 @@
       ```
 
    * ## assetify.scheduler.execScheduleOnResourceUnload() - *shared*
-      ✨ *Schedules an execution to be fired as soon as the current hooked resource gets unloaded.*
+      ✨ *Schedules an execution to be fired as soon as the current hooked resource gets unloaded.*<br>
       🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceUnload(
