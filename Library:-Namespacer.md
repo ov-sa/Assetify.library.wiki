@@ -1,28 +1,23 @@
 ## » Objective
-
-This module provides a robust implementation of namespaces and classes in Lua, offering:
-
-- Controlled variable and handler scope management
-- Code organization into logical groups
-- Prevention of naming collisions
-- Support for public and private members
-- Lightweight class simulation with instance management
+   This module provides a robust implementation of namespaces and classes in Lua, offering:
+   - Controlled variable and handler scope management
+   - Code organization into logical groups
+   - Prevention of naming collisions
+   - Support for public and private members
+   - Lightweight class simulation with instance management
 
 ## » Key Features
-
-- Namespace and class creation with scope control
-- Public and private member support
-- Nested class and namespace capabilities
-- Safe instance management
+   - Namespace and class creation with scope control
+   - Public and private member support
+   - Nested class and namespace capabilities
+   - Safe instance management
 
 ## » Importing
-
-Add the below code once in either of the shared `.lua` script of the resource you want to use within:
-
-```lua
---Declare it globally only once
-loadstring(exports.assetify_library:import("namespacer"))()
-```
+   Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+   ```lua
+   --Declare it globally only once
+   loadstring(exports.assetify_library:import("namespacer"))()
+   ```
 
 ## » APIs
 
