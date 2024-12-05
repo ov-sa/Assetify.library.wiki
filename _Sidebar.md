@@ -4,7 +4,7 @@
 - [Events](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events)
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
-## 📦 Libraries
+## 🧩 Libraries
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Table)
 - [Math](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math)
   - [Quat](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Quat)
@@ -20,7 +20,7 @@
 - [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Renderer)
 - [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Syncer)
 
-## 🚀 Features
+## ✨ Features
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Dummy](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Dummy)
 - [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
@@ -28,7 +28,7 @@
 - [Lights](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Lights)
   - [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
 
-### » Assets
+## 🚀 Assets
 
 - Scene
   - [Confign](https://github.com/ov-sa/Assetify-Library/wiki/Asset:-Scene:-Confign)
