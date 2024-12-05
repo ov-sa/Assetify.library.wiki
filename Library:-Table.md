@@ -1,4 +1,4 @@
-## » Objective
+## » Overview
    The Lua programming language relies on Tables to simulate Arrays, Objects, and Classes, highlighting their significant utility. Our modifications to the inherent `table` module were necessary to address challenges encountered when inserting, removing, or unpacking indices associated with nil values. While this issue has been resolved in more recent Lua versions, MTA remains constrained to an earlier version for compatibility purposes.
 
 ## » Importing
