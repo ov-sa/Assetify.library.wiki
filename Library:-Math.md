@@ -1,4 +1,4 @@
-## » Objective
+## » Overview
    While Lua provides a standard math module, it lacks certain advanced mathematical utilities and classes often required in complex applications. This library extends Lua's mathematical capabilities by introducing additional functionality.
 
 ## » Importing
