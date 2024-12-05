@@ -78,7 +78,7 @@
       ```lua
       local string: result = string.kern(
          string: baseString
-         string: kerner --(Optional) By default it use " " as kerner if left unspecified
+         string: kerner --Optional: By default it use " " as kerner if left unspecified
       )
       ```
 
