@@ -2,9 +2,8 @@
    Most importantly for `Async` operation when you've plenty of executions to be performed on some heavy data which would cause infinite loop termination normally. Essentially its also needed by Async/Await functionality provided by the same module.
 
 ## » How to Import?
-   Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
-   --Declare it globally only once
    loadstring(exports.assetify_library:import("threader"))()
    ```
 
@@ -98,9 +97,8 @@
       ✨ *Pauses the current thread for specified duration.*
       ✨ Acronym: sleep()
       ```lua
-      --Duration must in milliseconds
       local bool: result = self:sleep(
-         int: duration
+         int: duration --Duration in milliseconds
       )
       ```
 
