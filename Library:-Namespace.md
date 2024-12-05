@@ -28,7 +28,7 @@
    --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
    local namespace: cNamespace = assetify.namespace:create(
       string: name --Name of your namespace,
-      table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace.
+      table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace
    )
    ```
 
@@ -55,8 +55,8 @@
    --Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
    local class: cClass = assetify.class:create(
       string: name, --Name of your class
-      table: parent, --(Optional) Any non class table that you wish to utilize for creating the class.
-      string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope.
+      table: parent, --(Optional) Any non class table that you wish to utilize for creating the class
+      string: namespace --(Optional) Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope
    )
    ```
 
