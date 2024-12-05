@@ -4,7 +4,7 @@
    - Preventing potential infinite loop scenarios.
    - Supporting advanced Async/Await functionality.
 
-## » Key benefits
+## » Key Features
    - Enhanced performance for complex, data-intensive operations.
    - Improved concurrency management.
    - Streamlined asynchronous programming patterns.
