@@ -19,7 +19,7 @@
    ```
 
    * ## string.parse() - *shared*
-   ✨ *Parses and returns possible value of the string.*
+   ✨ *Parses and returns possible values of the string.*
    ```lua
    local ~: result = string.parse(
       string: baseString
