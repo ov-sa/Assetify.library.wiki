@@ -20,7 +20,7 @@
    ```lua
    local float: result = math.round(
       float: value,
-      int: decimals --(Optional) By default its 0 if left unspecified
+      int: decimals --Optional: By default its 0 if left unspecified
    )
    ```
 
