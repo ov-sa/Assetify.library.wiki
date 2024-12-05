@@ -8,29 +8,26 @@
    ```
 
 ## » APIs
-### ━ assetify.timer:getType() (Shared)
-##### @Objective: Retrieve's instance's type.
-```lua
-local string: type = self:getType()
-```
 
----
+   * ## assetify.timer:getType() (Shared)
+      ✨ Retrieve's instance's type.
+      ```lua
+      local string: type = self:getType()
+      ```
 
-### ━ assetify.timer:create() (Shared)
-##### @Objective: Creates a new timer.
-```lua
-local timer: cTimer = assetify.timer:create(
-  function: exec,
-  int: interval,
-  int: executions,
-  ~: ...arguments
-)
-```
+   * ## assetify.timer:create() (Shared)
+      ✨ Creates a new timer.
+      ```lua
+      local timer: cTimer = assetify.timer:create(
+         function: exec,
+         int: interval,
+         int: executions,
+         ~: ...arguments
+      )
+      ```
 
----
-
-### ━ assetify.timer:destroy() (Shared)
-##### @Objective: Destroys an existing timer.
-```lua
-local bool: result = self:destroy()
-```
+   * ## assetify.timer:destroy() (Shared)
+      ✨ Destroys an existing timer.
+      ```lua
+      local bool: result = self:destroy()
+      ```
