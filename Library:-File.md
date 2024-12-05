@@ -1,17 +1,15 @@
-## » What's the Objective?
+## » Objective
+   The File module provides a comprehensive file system management solution, designed to simulate file system operations similar to those found in other programming languages like JavaScript. This module was developed to address specific use cases and overcome limitations in MTA's file path handling.
 
-The File module provides a comprehensive file system management solution, designed to simulate file system operations similar to those found in other programming languages like JavaScript. This module was developed to address specific use cases and overcome limitations in MTA's file path handling.
-
-## » How to Import?
-
-Add the below code once in either of the shared `.lua` script of the resource you want to use within:
-```lua
---Declare it globally only once
-loadstring(exports.assetify_library:import("filesystem"))()
-```
+## » Importing
+   Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+   ```lua
+   --Declare it globally only once
+   loadstring(exports.assetify_library:import("filesystem"))()
+   ```
 
 ## » APIs
-### ━ assetify.file:exists() (Shared)
+   * ## assetify.file:exists() - *shared*
 ##### @Objective: Verifies whether the specified file exists.
 ```lua
 local bool: result = assetify.file:exists(
@@ -19,9 +17,7 @@ local bool: result = assetify.file:exists(
 )
 ```
 
----
-
-### ━ assetify.file:delete() (Shared)
+### ━ assetify.file:delete() - *shared*
 ##### @Objective: Deletes the specified file.
 ```lua
 local bool: result = assetify.file:delete(
@@ -29,9 +25,7 @@ local bool: result = assetify.file:delete(
 )
 ```
 
----
-
-### ━ assetify.file:read() (Shared)
+### ━ assetify.file:read() - *shared*
 ##### @Objective: Retrieves specified path's buffer data.
 ```lua
 local string: result = assetify.file:read(
@@ -39,9 +33,7 @@ local string: result = assetify.file:read(
 )
 ```
 
----
-
-### ━ assetify.file:write() (Shared)
+### ━ assetify.file:write() - *shared*
 ##### @Objective: Writes buffer data to a specified path.
 ```lua
 local bool: result = assetify.file:write(
@@ -50,9 +42,7 @@ local bool: result = assetify.file:write(
 )
 ```
 
----
-
-### ━ assetify.file:parseURL() (Shared)
+### ━ assetify.file:parseURL() - *shared*
 ##### @Objective: Parses url & returns all possible known datas.
 ```lua
 local table: result = assetify.file:parseURL(
@@ -68,13 +58,11 @@ result: {
 }
 ```
 
----
-
-### ━ assetify.file:resolveURL() (Shared)
+### ━ assetify.file:resolveURL() - *shared*
 ##### @Objective: Resolves & returns resolved url.
 ```lua
 local string: result = assetify.file:resolveURL(
   string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
-  string: chroot --(Optional) If specified resolver will be limited within specified chroot's scope
+  string: chroot --Optional: If specified resolver will be limited within specified chroot's scope
 )
 ```
