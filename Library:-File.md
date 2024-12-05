@@ -13,7 +13,7 @@
    ##### @Objective: Verifies whether the specified file exists.
    ```lua
    local bool: result = assetify.file:exists(
-   string: path
+      string: path
    )
    ```
 
@@ -21,7 +21,7 @@
    ##### @Objective: Deletes the specified file.
    ```lua
    local bool: result = assetify.file:delete(
-   string: path
+      string: path
    )
    ```
 
@@ -29,7 +29,7 @@
    ##### @Objective: Retrieves specified path's buffer data.
    ```lua
    local string: result = assetify.file:read(
-   string: path
+      string: path
    )
    ```
 
@@ -37,8 +37,8 @@
    ##### @Objective: Writes buffer data to a specified path.
    ```lua
    local bool: result = assetify.file:write(
-   string: path,
-   string: data
+      string: path,
+      string: data
    )
    ```
 
@@ -46,15 +46,15 @@
    ##### @Objective: Parses url & returns all possible known datas.
    ```lua
    local table: result = assetify.file:parseURL(
-   string: path
+      string: path
    )
 
    result: {
       pointer = string: pointer, --rootDir (~/url) / localDir (@/url) / false
       url = string: url
-      extension = string: extension, --Extension of file. (If detected any)
+      extension = string: extension, --Extension of file (If any)
       file = string: file --Name of file. (If detected any)
-      directory = string: directory  --Directory list the file is located within. (If detected any)
+      directory = string: directory  --Directory list the file is located within (If any)
    }
    ```
 
@@ -62,7 +62,7 @@
    ##### @Objective: Resolves & returns resolved url.
    ```lua
    local string: result = assetify.file:resolveURL(
-   string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
-   string: chroot --Optional: If specified resolver will be limited within specified chroot's scope
+      string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
+      string: chroot --Optional: If specified resolver will be limited within specified chroot's scope
    )
    ```
