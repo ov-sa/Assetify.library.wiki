@@ -116,7 +116,7 @@
       ✨ Acronym: await()
       ```lua
       local bool: result = self:await(
-      function: exec
+         function: exec
       )
       ```
 
@@ -124,14 +124,16 @@
       ✨ *Safely executes provided handle while catching its exceptions.*<br>
       ✨ Acronym: try()
       ```lua
-      local ~: ...results = self:try({
-         exec = function(self)
-            --Your codeblocks here
-            return a, b, c
-         end,
-         catch = function(...)
-            iprint(table.pack(...))
-            return false
-         end
-      })
+      local ~: ...results = self:try(
+         table: {
+            exec = function(self)
+               --Your codeblocks here
+               return a, b, c
+            end,
+            catch = function(...)
+               iprint(table.pack(...))
+               return false
+            end
+         }
+      )
       ```
