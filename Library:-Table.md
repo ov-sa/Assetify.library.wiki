@@ -8,7 +8,7 @@
    ```
 
 ## » APIs
-ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
+   ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
    * ## table.length() - *shared*
       ✨ *Returns the length of a specified table.*
