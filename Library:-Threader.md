@@ -1,7 +1,16 @@
-## » What's the Objective?
-   Most importantly for `Async` operation when you've plenty of executions to be performed on some heavy data which would cause infinite loop termination normally. Essentially its also needed by Async/Await functionality provided by the same module.
+## » Overview 
+   The primary goal of this module is to provide robust asynchronous operation handling, particularly in scenarios involving:
+   - Concurrent execution of multiple heavy data processing tasks
+   - Preventing potential infinite loop scenarios
+   - Supporting advanced Async/Await functionality
 
-## » How to Import?
+## » Key benefits
+   - Enhanced performance for complex, data-intensive operations
+   - Improved concurrency management
+   - Streamlined asynchronous programming patterns
+   By implementing this approach, developers can efficiently manage and execute multiple tasks without blocking the main thread, ensuring responsive and scalable application performance.
+
+## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
    loadstring(exports.assetify_library:import("threader"))()
@@ -10,13 +19,13 @@
 ## » APIs
 
    * ## assetify.thread:getType() - *shared*
-      ✨ *Retrieve's instance's type.*
+      ✨ *Retrieve's instance's type.*<br>
       ```lua
       local string: type = self:getType()
       ```
 
    * ## assetify.thread:getThread() - *shared*
-      ✨ *Retrieve's current running thread.*
+      ✨ *Retrieve's current running thread.*<br>
       ```lua
       local thread: cThread = assetify.thread:getThread()
       ```
@@ -42,7 +51,7 @@
       ```
 
    * ## assetify.thread:createPromise() - *shared*
-      ✨ *Creates a new promise.*<br>
+      ✨ *Creates a new promise.*
       ✨ Acronym: promise()
       ```lua
       local promise: cPromise = assetify.thread:createPromise(
@@ -72,13 +81,13 @@
       ```
 
    * ## assetify.thread:status() - *shared*
-      ✨ *Retrieves the status of a specified thread.*<br>
+      ✨ *Retrieves the status of a specified thread.*
       ```lua
       local string: status = self:status()
       ```
 
    * ## assetify.thread:resume() - *shared*
-      ✨ *Resumes a paused thread.*<br>
+      ✨ *Resumes a paused thread.*
       ```lua
       --Syntax #1:
       local bool: result = self:resume()
