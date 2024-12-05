@@ -14,9 +14,9 @@
       ```lua
       local promise: cPromise = assetify.rest:get(
          string: route, --Remote URL
-         int: timeout, --(Optional)
-         table: headers, --(Optional)
-         table: credentials --(Optional) Essentially required for protected requests
+         int: timeout, --Optional
+         table: headers, --Optional
+         table: credentials --Optional: Essentially required for protected requests
       )
       ```
 
@@ -26,8 +26,8 @@
       local promise: cPromise = assetify.rest:post(
          string: route, --Remote URL
          table: data,
-         int: timeout, --(Optional)
-         table: headers, --(Optional)
-         table: credentials --(Optional) Essentially required for protected requests
+         int: timeout, --Optional
+         table: headers, --Optional
+         table: credentials --Optional: Essentially required for protected requests
       )
       ```
