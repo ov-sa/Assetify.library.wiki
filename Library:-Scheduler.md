@@ -13,7 +13,7 @@
       ✨ *Executes specified function as soon as the library gets booted.*
       ```lua
       local bool: result = assetify.scheduler.execOnBoot(
-      function: exec
+         function: exec
       )
       ```
 
@@ -21,7 +21,7 @@
       ✨ *Executes specified function as soon as the library gets loaded.*
       ```lua
       local bool: result = assetify.scheduler.execOnLoad(
-      function: exec
+         function: exec
       )
       ```
 
@@ -29,7 +29,7 @@
       ✨ *Executes specified function as soon as the library's modules gets loaded.*
       ```lua
       local bool: result = assetify.scheduler.execOnModuleLoad(
-      function: exec
+         function: exec
       )
       ```
 
@@ -37,7 +37,7 @@
       ✨ *Executes specified function as soon as the current hooked resource gets loaded.*
       ```lua
       local bool: result = assetify.scheduler.execOnResourceLoad(
-      function: exec
+         function: exec
       )
       ```
 
@@ -45,7 +45,7 @@
       ✨ *Executes specified function as soon as the current hooked resource gets flushed.*
       ```lua
       local bool: result = assetify.scheduler.execOnResourceFlush(
-      function: exec
+         function: exec
       )
       ```
 
@@ -53,7 +53,7 @@
       ✨ *Executes specified function as soon as the current hooked resource gets unloaded.*
       ```lua
       local bool: result = assetify.scheduler.execOnResourceUnload(
-      function: exec
+         function: exec
       )
       ```
 
@@ -62,7 +62,7 @@
       > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnBoot(
-      function: exec
+         function: exec
       )
       ```
 
@@ -71,7 +71,7 @@
       > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnLoad(
-      function: exec
+         function: exec
       )
       ```
 
@@ -80,7 +80,7 @@
       > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnModuleLoad(
-      function: exec
+         function: exec
       )
       ```
 
@@ -89,7 +89,7 @@
       > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceLoad(
-      function: exec
+         function: exec
       )
       ```
 
@@ -98,7 +98,7 @@
       > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceFlush(
-      function: exec
+         function: exec
       )
       ```
 
@@ -107,7 +107,7 @@
       > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceUnload(
-      function: exec
+         function: exec
       )
       ```
 
