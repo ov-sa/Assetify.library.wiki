@@ -98,7 +98,7 @@
 
    * ## assetify.network:emitCallback() - *shared*
       ✨ *Emits to a network and awaits for its result.*<br>
-      🚨*This API is only executable inside a valid [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)*.
+      🚨*API only executable inside a valid [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)*.
       ```lua
       --Syntax #1:
 
