@@ -22,8 +22,8 @@
 ## » APIs
 
    * ## assetify.namespace:create() - *shared*
-      ##### @Objective: Creates the specified namespace.
-      > ##### ⚠️ Always ensure to localize the namespace instance to avoid being exposed to global scope.
+      ✨ *Creates the specified namespace.*<br>
+      🚨 Always ensure to localize the namespace instance to avoid being exposed to global scope.
       ```lua
       --Note: public & private members can be appended later via cNamespace.public & cNamespace.private respectively.
       local namespace: cNamespace = assetify.namespace:create(
@@ -33,8 +33,8 @@
       ```
 
    * ## assetify.namespace:destroy() - *shared*
-      ##### @Objective: Destroys an existing namespace.
-      > ##### ⚠️ Destroying namespace will also destroy any further classes & their instances located within it.
+      ✨ *Destroys an existing namespace.*<br>
+      🚨 Destroying namespace will also destroy any further classes & their instances located within it.
       ```lua
       local bool: result = assetify.namespace:destroy(
          string: name --Name of your namespace
@@ -42,15 +42,15 @@
       ```
 
    * ## assetify.class:getName() - *shared*
-      ##### @Objective: Retrieves class's name.
+      ✨ *Retrieves class's name.*
       ```lua
       local string: name = self:getName()
       ```
 
 
    * ## assetify.class:create() - *shared*
-      ##### @Objective: Creates the specified class.
-      > ##### ⚠️ Always ensure to localize the class instance to avoid being exposed to global scope.
+      ✨ *Creates the specified class.*<br>
+      🚨 Always ensure to localize the class instance to avoid being exposed to global scope.
       ```lua
       --Note: public & private members can be appended later via cClass.public & cClass.private respectively.
       local class: cClass = assetify.class:create(
@@ -61,8 +61,8 @@
       ```
 
    * ## assetify.class:destroy() - *shared*
-      ##### @Objective: Destroys the specified class.
-      > ##### ⚠️ Destroying class also destroys all of its belonging instances.
+      ✨ *Destroys the specified class.*<br>
+      🚨 *Destroying class also destroys all of its belonging instances.*
       ```lua
       local bool: result = assetify.class:destroy(
          class: instance
@@ -70,7 +70,7 @@
       ```
 
    * ## assetify.class:isInstance() - *shared*
-      ##### @Objective: Verifies whether the table is an instance of the specified class.
+      ✨ *Verifies whether the table is an instance of the specified class.*
       ```lua
       local bool: result = self:isInstance(
          class <instance>: cInstance
@@ -78,13 +78,13 @@
       ```
 
    * ## assetify.class:createInstance() - *shared*
-      ##### @Objective: Creates an instance of the specified class.
+      ✨ *Creates an instance of the specified class.*
       ```lua
       local class <instance>: cInstance = self:createInstance()
       ```
 
    * ## assetify.class:destroyInstance() - *shared*
-      ##### @Objective: Destroys specified instance.
+      ✨ *Destroys specified instance.*
       ```lua
       local bool: result = cInstance:destroyInstance()
       ```
