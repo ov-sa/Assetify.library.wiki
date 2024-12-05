@@ -29,13 +29,13 @@
 
 ## 🧩 Library Initialization
 
-### Importing Assetify in Your Resource
+### Importing Assetify in Resource
 
 ```lua
 -- Global initialization (do this only once)
 loadstring(exports.assetify_library:import())()
 
--- Optional: Import all modules and features
+-- Optional: Import all modules and their respective features
 loadstring(exports.assetify_library:import("*"))()
 ```
 
