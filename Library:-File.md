@@ -10,59 +10,59 @@
 
 ## » APIs
    * ## assetify.file:exists() - *shared*
-   ##### @Objective: Verifies whether the specified file exists.
-   ```lua
-   local bool: result = assetify.file:exists(
-      string: path
-   )
-   ```
+      ✨ Verifies whether the specified file exists.
+      ```lua
+      local bool: result = assetify.file:exists(
+         string: path
+      )
+      ```
 
    * ## assetify.file:delete() - *shared*
-   ##### @Objective: Deletes the specified file.
-   ```lua
-   local bool: result = assetify.file:delete(
-      string: path
-   )
-   ```
+      ✨ Deletes the specified file.
+      ```lua
+      local bool: result = assetify.file:delete(
+         string: path
+      )
+      ```
 
    * ## assetify.file:read() - *shared*
-   ##### @Objective: Retrieves specified path's buffer data.
-   ```lua
-   local string: result = assetify.file:read(
-      string: path
-   )
-   ```
+      ✨ Retrieves specified path's buffer data.
+      ```lua
+      local string: result = assetify.file:read(
+         string: path
+      )
+      ```
 
    * ## assetify.file:write() - *shared*
-   ##### @Objective: Writes buffer data to a specified path.
-   ```lua
-   local bool: result = assetify.file:write(
-      string: path,
-      string: data
-   )
-   ```
+      ✨ Writes buffer data to a specified path.
+      ```lua
+      local bool: result = assetify.file:write(
+         string: path,
+         string: data
+      )
+      ```
 
    * ## assetify.file:parseURL() - *shared*
-   ##### @Objective: Parses url & returns all possible known datas.
-   ```lua
-   local table: result = assetify.file:parseURL(
-      string: path
-   )
+      ✨ Parses url & returns all possible known datas.
+      ```lua
+      local table: result = assetify.file:parseURL(
+         string: path
+      )
 
-   result: {
-      pointer = string: pointer, --rootDir (~/url) / localDir (@/url) / false
-      url = string: url
-      extension = string: extension, --Extension of file (If any)
-      file = string: file --Name of file. (If detected any)
-      directory = string: directory  --Directory list the file is located within (If any)
-   }
-   ```
+      result: {
+         pointer = string: pointer, --rootDir (~/url) / localDir (@/url) / false
+         url = string: url
+         extension = string: extension, --Extension of file (If any)
+         file = string: file --Name of file. (If detected any)
+         directory = string: directory  --Directory list the file is located within (If any)
+      }
+      ```
 
    * ## assetify.file:resolveURL() - *shared*
-   ##### @Objective: Resolves & returns resolved url.
-   ```lua
-   local string: result = assetify.file:resolveURL(
-      string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
-      string: chroot --Optional: If specified resolver will be limited within specified chroot's scope
-   )
-   ```
+      ✨ Resolves & returns resolved url.
+      ```lua
+      local string: result = assetify.file:resolveURL(
+         string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
+         string: chroot --Optional: If specified resolver will be limited within specified chroot's scope
+      )
+      ```
