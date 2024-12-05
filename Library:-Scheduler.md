@@ -59,7 +59,7 @@
 
    * ## assetify.scheduler.execScheduleOnBoot() - *shared*
       ✨ *Schedules an execution to be fired as soon as the library gets booted.*
-      > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+      🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnBoot(
          function: exec
@@ -68,7 +68,7 @@
 
    * ## assetify.scheduler.execScheduleOnLoad() - *shared*
       ✨ *Schedules an execution to be fired as soon as the library gets loaded.*
-      > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+      🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnLoad(
          function: exec
@@ -77,7 +77,7 @@
 
    * ## assetify.scheduler.execScheduleOnModuleLoad() - *shared*
       ✨ *Schedules an execution to be fired as soon as the library's modules gets loaded.*
-      > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+      🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnModuleLoad(
          function: exec
@@ -86,7 +86,7 @@
 
    * ## assetify.scheduler.execScheduleOnResourceLoad() - *shared*
       ✨ *Schedules an execution to be fired as soon as the current hooked resource gets loaded.*
-      > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+      🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceLoad(
          function: exec
@@ -95,7 +95,7 @@
 
    * ## assetify.scheduler.execScheduleOnResourceFlush() - *shared*
       ✨ *Schedules an execution to be fired as soon as the current hooked resource gets flushed.*
-      > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+      🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceFlush(
          function: exec
@@ -104,7 +104,7 @@
 
    * ## assetify.scheduler.execScheduleOnResourceUnload() - *shared*
       ✨ *Schedules an execution to be fired as soon as the current hooked resource gets unloaded.*
-      > ##### ⚠️ These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!
+      🚨 *These schedules are inactive by default, you must boot them via [assetify.scheduler.boot](#-assetifyschedulerboot-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.scheduler.execScheduleOnResourceUnload(
          function: exec
