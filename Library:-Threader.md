@@ -27,7 +27,7 @@
       ✨ Acronym: async()
       ```lua
       local thread: cThread = assetify.thread:create(
-      function: exec
+         function: exec
       )
       ```
 
@@ -36,9 +36,9 @@
       ✨ Acronym: heartbeat()
       ```lua
       local thread: cThread = assetify.thread:createHeartbeat(
-      function: conditionExec,
-      function: exec,
-      int = rate
+         function: conditionExec,
+         function: exec,
+         int = rate
       )
       ```
 
@@ -47,16 +47,16 @@
       ✨ Acronym: promise()
       ```lua
       local promise: cPromise = assetify.thread:createPromise(
-      function: callback(resolve, reject), --(Optional) Note: Thread instance is passed as param if Async is enabled; i.e, callback(cThread, resolve, reject)
-      table: {
-         isAsync = false, --(Optional) Bool flag indicating whether the handle should be asynchronous
-         timeout = 6000 --(Optional) Timeout duration in milliseconds
-      }
+         function: callback(resolve, reject), --Optional: Thread instance is passed as param if Async is enabled; i.e, callback(cThread, resolve, reject)
+         table: {
+            isAsync = false, --Optional: Bool flag indicating whether the handle should be asynchronous
+            timeout = 6000 --Optional: Timeout duration in milliseconds
+         }
       )
 
       cPromise: {
-      resolve = resolve(...),
-      reject = reject(...)
+         resolve = resolve(...),
+         reject = reject(...)
       }
       ```
 
@@ -100,7 +100,7 @@
       ```lua
       --Duration must in milliseconds
       local bool: result = self:sleep(
-      int: duration
+         int: duration
       )
       ```
 
@@ -117,8 +117,7 @@
       ✨ *Safely executes provided handle while catching its exceptions.*
       ✨ Acronym: try()
       ```lua
-      local ~: ...results = self:try(
-      table: {
+      local ~: ...results = self:try({
          exec = function(self)
             --Your codeblocks here
             return a, b, c
@@ -127,6 +126,5 @@
             iprint(table.pack(...))
             return false
          end
-      }
-      )
+      })
       ```
