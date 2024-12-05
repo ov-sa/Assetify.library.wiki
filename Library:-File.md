@@ -2,9 +2,8 @@
    The File module provides a comprehensive file system management solution, designed to simulate file system operations similar to those found in other programming languages like JavaScript. This module was developed to address specific use cases and overcome limitations in MTA's file path handling.
 
 ## » Importing
-   Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
-   --Declare it globally only once
    loadstring(exports.assetify_library:import("filesystem"))()
    ```
 
