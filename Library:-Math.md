@@ -16,7 +16,7 @@
 ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
    * ## math.round() (Shared)
-   ##### @Objective: Rounds a floating point value by specified decimals.
+   ✨ *Rounds a floating point value by specified decimals.*
    ```lua
    local float: result = math.round(
       float: value,
@@ -25,7 +25,7 @@
    ```
 
    * ## math.percent() (Shared)
-   ##### @Objective: Retrieves specified percentage of the value.
+   ✨ *Retrieves specified percentage of the value.*
    ```lua
    local float: result = math.percent(
       float: value,
@@ -34,7 +34,7 @@
    ```
 
    * ## math.findDistance2D() (Shared)
-   ##### @Objective: Retrieves distance b/w two 2D-Points.
+   ✨ *Retrieves distance b/w two 2D-Points.*
    ```lua
    local float: result = math.findDistance2D(
       float: x1,
@@ -45,7 +45,7 @@
    ```
 
    * ## math.findDistance3D() (Shared)
-   ##### @Objective: Retrieves distance b/w two 3D-Points.
+   ✨ *Retrieves distance b/w two 3D-Points.*
    ```lua
    local float: result = math.findDistance3D(
       float: x1,
@@ -58,7 +58,7 @@
    ```
 
    * ## math.findRotation2D() (Shared)
-   ##### @Objective: Generates nearest possible rotation b/w two 2D-Points.
+   ✨ *Generates nearest possible rotation b/w two 2D-Points.*
    ```lua
    local float: result = math.findRotation2D(
       float: x1,
@@ -69,7 +69,7 @@
    ```
 
    * ## math.findPointByRotation2D() (Shared)
-   ##### @Objective: Generates new coords of an existing 2D-Point after rotating it by specified distance & rotation angle.
+   ✨ *Generates new coords of an existing 2D-Point after rotating it by specified distance & rotation angle.*
    ```lua
    local float: result = math.findPointByRotation2D(
       float: x,
