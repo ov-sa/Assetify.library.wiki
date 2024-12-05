@@ -2,7 +2,7 @@
 
 Timer are useful when you've to repeat specific handler at some specified interval for `n` times. MTA's built in Timers are trash for direct usage especially if you've to pass arguments such as tables since by default `Arguments` aren't passed by reference. 
 
-## » How to Import?
+## » Importing
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
