@@ -1,4 +1,4 @@
-## » Objective
+## » Overview
    The Lua standard library's string module lacks comprehensive UTF-8 support, which is crucial for handling non-ASCII characters like Cyrillic text. This module extends the existing string module with UTF-8 support while maintaining backward compatibility.
 
 ## » Importing
