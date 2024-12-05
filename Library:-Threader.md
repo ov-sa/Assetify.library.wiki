@@ -1,13 +1,13 @@
 ## » Overview 
    The primary goal of this module is to provide robust asynchronous operation handling, particularly in scenarios involving:
-   - Concurrent execution of multiple heavy data processing tasks
-   - Preventing potential infinite loop scenarios
-   - Supporting advanced Async/Await functionality
+   - Concurrent execution of multiple heavy data processing tasks.
+   - Preventing potential infinite loop scenarios.
+   - Supporting advanced Async/Await functionality.
 
 ## » Key benefits
-   - Enhanced performance for complex, data-intensive operations
-   - Improved concurrency management
-   - Streamlined asynchronous programming patterns
+   - Enhanced performance for complex, data-intensive operations.
+   - Improved concurrency management.
+   - Streamlined asynchronous programming patterns.
    By implementing this approach, developers can efficiently manage and execute multiple tasks without blocking the main thread, ensuring responsive and scalable application performance.
 
 ## » Importing
