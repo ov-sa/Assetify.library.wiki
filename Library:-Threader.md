@@ -22,7 +22,7 @@
       ```
 
    * ## assetify.thread:create() - *shared*
-      ✨ *Creates a new thread.*
+      ✨ *Creates a new thread.*<br>
       ✨ Acronym: async()
       ```lua
       local thread: cThread = assetify.thread:create(
@@ -31,7 +31,7 @@
       ```
 
    * ## assetify.thread:createHeartbeat() - *shared*
-      ✨ *Creates a new heartbeat.*
+      ✨ *Creates a new heartbeat.*<br>
       ✨ Acronym: heartbeat()
       ```lua
       local thread: cThread = assetify.thread:createHeartbeat(
@@ -42,7 +42,7 @@
       ```
 
    * ## assetify.thread:createPromise() - *shared*
-      ✨ *Creates a new promise.*
+      ✨ *Creates a new promise.*<br>
       ✨ Acronym: promise()
       ```lua
       local promise: cPromise = assetify.thread:createPromise(
@@ -60,25 +60,25 @@
       ```
 
    * ## assetify.thread:destroy() - *shared*
-      ✨ *Destroys an existing thread.*
+      ✨ *Destroys an existing thread.*<br>
       ```lua
       local bool: result = self:destroy()
       ```
 
    * ## assetify.thread:pause() - *shared*
-      ✨ *Pauses the current thread.*
+      ✨ *Pauses the current thread.*<br>
       ```lua
       local bool: result = assetify.thread:pause()
       ```
 
    * ## assetify.thread:status() - *shared*
-      ✨ *Retrieves the status of a specified thread.*
+      ✨ *Retrieves the status of a specified thread.*<br>
       ```lua
       local string: status = self:status()
       ```
 
    * ## assetify.thread:resume() - *shared*
-      ✨ *Resumes a paused thread.*
+      ✨ *Resumes a paused thread.*<br>
       ```lua
       --Syntax #1:
       local bool: result = self:resume()
@@ -94,7 +94,7 @@
       ```
 
    * ## assetify.thread:sleep() - *shared*
-      ✨ *Pauses the current thread for specified duration.*
+      ✨ *Pauses the current thread for specified duration.*<br>
       ✨ Acronym: sleep()
       ```lua
       local bool: result = self:sleep(
@@ -103,7 +103,7 @@
       ```
 
    * ## assetify.thread:await() - *shared*
-      ✨ *Pauses the current thread & awaits the exec to be resolved.*
+      ✨ *Pauses the current thread & awaits the exec to be resolved.*<br>
       ✨ Acronym: await()
       ```lua
       local bool: result = self:await(
@@ -112,7 +112,7 @@
       ```
 
    * ## assetify.thread:try() - *shared*
-      ✨ *Safely executes provided handle while catching its exceptions.*
+      ✨ *Safely executes provided handle while catching its exceptions.*<br>
       ✨ Acronym: try()
       ```lua
       local ~: ...results = self:try({
