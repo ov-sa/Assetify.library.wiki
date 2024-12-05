@@ -10,13 +10,13 @@
 
 ## » APIs
 
-   * ## assetify.network:getType() (Shared)
+   * ## assetify.network:getType() - *shared*
       ✨ *Retrieve's instance's type.*
       ```lua
       local string: type = self:getType()
       ```
 
-   * ## assetify.network:create() (Shared)
+   * ## assetify.network:create() - *shared*
       ✨ *Creates a new network.*
       ```lua
       local network: cNetwork = assetify.network:create(
@@ -25,13 +25,13 @@
       )
       ```
 
-   * ## assetify.network:destroy() (Shared)
+   * ## assetify.network:destroy() - *shared*
       ✨ *Destroys an existing network.*
       ```lua
       local bool: result = self:destroy()
       ```
 
-   * ## assetify.network:fetch() (Shared)
+   * ## assetify.network:fetch() - *shared*
       ✨ *Fetches network from name.*
       ```lua
       local network: cNetwork = assetify.network:fetch(
@@ -40,7 +40,7 @@
       )
       ```
 
-   * ## assetify.network:on() (Shared)
+   * ## assetify.network:on() - *shared*
       ✨ *Subscribes a handler on a valid network.*
       ```lua
       --Note #1: Non callback networks can have multiple handlers while callback supports only 1 handler
@@ -55,7 +55,7 @@
       )
       ```
 
-   * ## assetify.network:off() (Shared)
+   * ## assetify.network:off() - *shared*
       ✨ *Unsubscribes a subscribed handler from the network.*
       ```lua
       local bool: result = self:off(
@@ -63,7 +63,7 @@
       )
       ```
 
-   * ## assetify.network:emit() (Shared)
+   * ## assetify.network:emit() - *shared*
       ✨ *Emits to a network.*
       ```lua
       --Syntax #1:
@@ -97,7 +97,7 @@
       local bool: result = self:emit(...arguments)
       ```
 
-   * ## assetify.network:emitCallback() (Shared)
+   * ## assetify.network:emitCallback() - *shared*
       ✨ *Emits to a network and awaits for its result.*
       🚨*This method is only executable inside a valid [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)*
       ```lua
