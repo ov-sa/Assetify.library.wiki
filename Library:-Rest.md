@@ -1,11 +1,8 @@
-## » What's the Objective?
-
+## » Overview
 Longing for more straightforward, simplistic and optimized version of `fetchRemote` & `callRemote` to increase your productivity? Switch to Assetify's REST module and let us manage it natively for you! 😃
 
-## » How to Import?
-
+## » Importing
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
-
 ```lua
 --Declare it globally only once
 loadstring(exports.assetify_library:import("rest"))()
