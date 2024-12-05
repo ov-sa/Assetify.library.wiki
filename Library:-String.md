@@ -8,10 +8,7 @@
    ```
 
 ## » APIs
-> ### ℹ️ Note:
-> **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
-
----
+   ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
 ### ━ string.isVoid() (Shared)
 ##### @Objective: Verifies whether the string is void.
@@ -21,8 +18,6 @@ local bool: result = string.isVoid(
 )
 ```
 
----
-
 ### ━ string.parse() (Shared)
 ##### @Objective: Parses and returns possible value out of the string.
 ```lua
@@ -30,8 +25,6 @@ local ~: result = string.parse(
   string: baseString
 )
 ```
-
----
 
 ### ━ string.parseHex() (Shared)
 ##### @Objective: Parses and returns possible color values of the hex.
@@ -41,8 +34,6 @@ local float: r, float: g, float: b = string.parseHex(
 )
 ```
 
----
-
 ### ━ string.formatTime() (Shared)
 ##### @Objective: Formats milliseconds into `hours:minutes:seconds` time format.
 ```lua
@@ -50,8 +41,6 @@ local string: result = string.formatTime(
   number: milliseconds
 )
 ```
-
----
 
 ### ━ string.encode() (Shared)
 ##### @Objective: Encodes the data using specified options.
@@ -64,8 +53,6 @@ local string: result = string.encode(
 )
 ```
 
----
-
 ### ━ string.decode() (Shared)
 ##### @Objective: Decodes the encoded data using specified options.
 > ##### ℹ️ For `type` and `options` [refer](https://wiki.multitheftauto.com/wiki/EncodeString)
@@ -77,8 +64,6 @@ local string: result = string.decode(
 )
 ```
 
----
-
 ### ━ string.split() (Shared)
 ##### @Objective: Splits the data using specified separator.
 ```lua
@@ -87,8 +72,6 @@ local table: result = string.split(
   string: separator
 )
 ```
-
----
 
 ### ━ string.kern() (Shared)
 ##### @Objective: Kerns the data using specified kerner.
@@ -99,8 +82,6 @@ local string: result = string.kern(
 )
 ```
 
----
-
 ### ━ string.detab() (Shared)
 ##### @Objective: Converts specified string's tabs to spaces.
 ```lua
@@ -108,8 +89,6 @@ local string: result = string.detab(
   string: baseString
 )
 ```
-
----
 
 ### ━ string.minify() (Shared)
 ##### @Objective: Minifies the specified data.
