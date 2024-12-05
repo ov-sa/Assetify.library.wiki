@@ -1,34 +1,54 @@
-## ━ How to get started?
+## 📦 Initial Setup
 
-1. Head over to Assetify.library's [releases](https://github.com/ov-sa/Assetify.library/releases) and download the latest build.
-2. Drag and drop the **\[Library\]** folder into your `YourMTAFolder/server/mods/deathmatch/resources` after unzipping.
-3. Head over to `assetify_library/settings/server.lua` & `assetify_library/settings/shared.lua` and modify settings depending on your requirements & infrastructure.
-4. Type `refresh` in the console to load the library.
-5. Execute `aclrequest allow assetify_library all` in the console inorder to grant all mandatory rights to the library.
-6. Setup [Assetify.webserver](https://github.com/ov-sa/Assetify.webserver) as explained on its [wiki](https://github.com/ov-sa/Assetify.webserver/wiki).
-7. Type `start assetify_library` in the console and the library shall be successfully started. [**Note: Make sure this library should be started prior to scripts using it**]
-7. Presuming you have installed the library, this page guides you on how to get started with the framework!
-8. Initialize **Assetify's** module within the resource you want to use it.
+1. 🔗 Download the Latest Release
+   - Visit [Assetify.library release](https://github.com/ov-sa/Assetify.library/releases).
+   - Download the latest build
 
----
+2. 📁 Library Placement
+   - Unzip the package.
+   - Drag and drop the **[Library]** folder into `YourMTAFolder/server/mods/deathmatch/resources`.
 
-## ━ How to Initialize the Module?
+3. ⚙️ Configuration
+   - Modify settings in:
+     * `assetify_library/settings/server.lua`
+     * `assetify_library/settings/shared.lua`
 
-Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+4. 🔧 Console Commands
+   ```bash
+   # Refresh library
+   refresh
+
+   # Grant library permissions
+   aclrequest allow assetify_library all
+
+   # Start the library
+   start assetify_library
+   ```
+
+5. 🌐 Webserver Setup
+   - Install [Assetify.webserver](https://github.com/ov-sa/Assetify.webserver)
+   - Follow its [wiki instructions](https://github.com/ov-sa/Assetify.webserver/wiki)
+
+## 🧩 Module Initialization
+
+### Importing Assetify in Your Resource
 
 ```lua
---Declare it globally only once
+-- Global initialization (do this only once)
 loadstring(exports.assetify_library:import())()
 
---Optional: To import every module/features Assetify provides; Use the below mentioned
+-- Optional: Import all modules and features
 loadstring(exports.assetify_library:import("*"))()
-
 ```
+
+## 📘 Asset Setup Guidelines
+
+### Important Recommendations
+
+- 📖 **Prerequisite:** Read the [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
+- 🗂️ Navigate to the sidebar's **Assets** section
+- 🔍 Select your desired asset-pack for detailed information
 
 ---
 
-## ━ How to setup Assets?
-
-* Make sure to read our [**FAQs**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs).
-
-* Head over to the sidebar (**Assets**) and select the asset-pack you want to view further more about.
+🌟 **Pro Tip:** Always ensure the library is started before resources that depend on it!
