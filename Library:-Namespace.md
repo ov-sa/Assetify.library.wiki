@@ -1,4 +1,4 @@
-## » Objective
+## » Overview
    This module provides a robust implementation of namespaces and classes in Lua, offering:
    - Controlled variable and handler scope management.
    - Code organization into logical groups.
