@@ -16,7 +16,7 @@
          string: route, --Remote URL
          int: timeout, --(Optional)
          table: headers, --(Optional)
-         table: credentials --(Optional) Essentially required for protected requests.
+         table: credentials --(Optional) Essentially required for protected requests
       )
       ```
 
@@ -28,6 +28,6 @@
          table: data,
          int: timeout, --(Optional)
          table: headers, --(Optional)
-         table: credentials --(Optional) Essentially required for protected requests.
+         table: credentials --(Optional) Essentially required for protected requests
       )
       ```
