@@ -99,36 +99,36 @@
    * ## assetify.network:emitCallback() - *shared*
       ✨ *Emits to a network and awaits for its result.*<br>
       🚨*API only executable inside a valid [thread](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Threader)*.
-      ```lua
-      --Syntax #1:
+      - **Syntax #1**
+         ```lua
+         --Local
+         local bool: result = assetify.network:emitCallback(
+            string: name,
+            bool: isRemote = false,
+            ~: ...arguments
+         )
 
-      --Local
-      local bool: result = assetify.network:emitCallback(
-         string: name,
-         bool: isRemote = false,
-         ~: ...arguments
-      )
+         --#Client -> Server
+         local bool: result = assetify.network:emitCallback(
+            string: name,
+            bool: isRemote = true,
+            bool: isLatent,
+            ~: ...arguments
+         )
 
-      --#Client -> Server
-      local bool: result = assetify.network:emitCallback(
-         string: name,
-         bool: isRemote = true,
-         bool: isLatent,
-         ~: ...arguments
-      )
-
-      --#Server -> Client
-      local bool: result = assetify.network:emitCallback(
-         string: name,
-         bool: isRemote = true,
-         bool: isLatent,
-         player: isReceiver,
-         ~: ...arguments
-      )
-
-
-      --Syntax #2 (Local Only):
-      local bool: result = self:emitCallback(
-         ~: ...arguments
-      )
-      ```
+         --#Server -> Client
+         local bool: result = assetify.network:emitCallback(
+            string: name,
+            bool: isRemote = true,
+            bool: isLatent,
+            player: isReceiver,
+            ~: ...arguments
+         )
+         ```
+      - **Syntax #2**
+         ```lua
+         --Local
+         local bool: result = self:emitCallback(
+            ~: ...arguments
+         )
+         ```
