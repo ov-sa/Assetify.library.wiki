@@ -1,4 +1,4 @@
-## » Objective
+## » Overview
    The File module provides a comprehensive file system management solution, designed to simulate file system operations similar to those found in other programming languages like JavaScript. This module was developed to address specific use cases and overcome limitations in MTA's file path handling.
 
 ## » Importing
