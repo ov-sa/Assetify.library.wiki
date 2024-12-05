@@ -25,8 +25,7 @@
    ```
 
 - #### 🌐 Setup Webserver:
-   - Install [Assetify.webserver](https://github.com/ov-sa/Assetify.webserver)
-   - Follow its [wiki instructions](https://github.com/ov-sa/Assetify.webserver/wiki)
+   - Install as directed on its [wiki](https://github.com/ov-sa/Assetify.webserver/wiki).
 
 ## 🧩 Library Initialization
 
@@ -44,9 +43,9 @@ loadstring(exports.assetify_library:import("*"))()
 
 ### Important Recommendations
 
-- 📖 **Prerequisite:** Read the [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
-- 🗂️ Navigate to the sidebar's **Assets** section
-- 🔍 Select your desired asset-pack for detailed information
+- 📖 **Prerequisite:** Read the [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs).
+- 🗂️ Navigate to the sidebar's '**Assets**' section.
+- 🔍 Select your desired asset-pack for detailed information.
 
 
-🌟 **Pro Tip:** Always ensure the library is started before resources that depend on it!
+🌟 **Pro-Tip:** Always ensure the library is started before resources that depend on it!
