@@ -1,5 +1,5 @@
 ## » Overview
-   Timer are useful when you've to repeat specific handler at some specified interval for `n` times. MTA's built in Timers are trash for direct usage especially if you've to pass arguments such as tables since by default `Arguments` aren't passed by reference. 
+   Timers are essential for executing specific handlers at regular intervals. The default MTA timers have limitations, particularly when passing arguments like tables, as they don't pass arguments by reference.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
