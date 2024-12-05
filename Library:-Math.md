@@ -1,15 +1,11 @@
-## » What's the Objective?
+## » Objective
+   While Lua provides a standard math module, it lacks certain advanced mathematical utilities and classes often required in complex applications. This library extends Lua's mathematical capabilities by introducing additional functionality.
 
-Lua provides built in `math` module by default, however it lacks certain special vendors & classes that are essentially required for most of the generic cases such as `Quat`, `Matrix` etc; thus, the extension!
-
-## » How to Import?
-
-It gets imported automatically by default whenever you initialize `assetify`.
-
-```lua
---Declare it globally only once
-loadstring(exports.assetify_library:import())()
-```
+## » Importing
+   It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
+   ```lua
+   loadstring(exports.assetify_library:import())()
+   ```
 
 ## » Modules
 
@@ -17,8 +13,7 @@ loadstring(exports.assetify_library:import())()
 - [**Matrix**](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Matrix)
 
 ## » APIs
-> ### ℹ️ Note:
-> **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
+ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
 ---
 
