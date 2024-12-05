@@ -23,7 +23,7 @@
 
    * ## assetify.namespace:create() - *shared*
       ✨ *Creates the specified namespace.*<br>
-      ⚠️ *Always ensure to localize the namespace instance to avoid being exposed to global scope.*
+      🚨 *Always ensure to localize the namespace instance to avoid being exposed to global scope.*
       ```lua
       --Note: public & private members can be appended later via cNamespace.public & cNamespace.private respectively.
       local namespace: cNamespace = assetify.namespace:create(
@@ -34,7 +34,7 @@
 
    * ## assetify.namespace:destroy() - *shared*
       ✨ *Destroys an existing namespace.*<br>
-      ⚠️ Destroying namespace will also destroy any further classes & their instances located within it.
+      🚨 Destroying namespace will also destroy any further classes & their instances located within it.
       ```lua
       local bool: result = assetify.namespace:destroy(
          string: name --Name of your namespace
@@ -50,7 +50,7 @@
 
    * ## assetify.class:create() - *shared*
       ✨ *Creates the specified class.*<br>
-      ⚠️ *Always ensure to localize the class instance to avoid being exposed to global scope.*
+      🚨 *Always ensure to localize the class instance to avoid being exposed to global scope.*
       ```lua
       --Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
       local class: cClass = assetify.class:create(
@@ -62,7 +62,7 @@
 
    * ## assetify.class:destroy() - *shared*
       ✨ *Destroys the specified class.*<br>
-      ⚠️ *Destroying class also destroys all of its belonging instances.*
+      🚨 *Destroying class also destroys all of its belonging instances.*
       ```lua
       local bool: result = assetify.class:destroy(
          class: instance
