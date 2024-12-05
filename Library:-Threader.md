@@ -96,7 +96,7 @@
       --Note: Use this when you need to repeatedly resume a thread
       local bool: result = self:resume(
          table: {
-            int: executions = 1 --Number of executions within a resume
+            int: executions = 1 --Number of executions per resume
             int: frames = 100 --Number of frames at which the the resume interval would run
          }
       )
