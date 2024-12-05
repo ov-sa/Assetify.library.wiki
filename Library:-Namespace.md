@@ -25,7 +25,7 @@
    ##### @Objective: Creates the specified namespace.
    > ##### ⚠️ Always ensure to localize the namespace instance to avoid being exposed to global scope.
    ```lua
-   --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
+   --Note: public & private members can be appended later via cNamespace.public & cNamespace.private respectively.
    local namespace: cNamespace = assetify.namespace:create(
       string: name, --Name of your namespace
       table: parent --(Optional) Any non class table that you wish to utilize for creating the namespace
@@ -52,7 +52,7 @@
    ##### @Objective: Creates the specified class.
    > ##### ⚠️ Always ensure to localize the class instance to avoid being exposed to global scope.
    ```lua
-   --Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
+   --Note: public & private members can be appended later via cClass.public & cClass.private respectively.
    local class: cClass = assetify.class:create(
       string: name, --Name of your class
       table: parent, --(Optional) Any non class table that you wish to utilize for creating the class
