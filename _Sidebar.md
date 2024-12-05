@@ -20,7 +20,7 @@
 - [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Renderer)
 - [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Syncer)
 
-## ━ Features
+## » 🚀 Features
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Dummy](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Dummy)
 - [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
