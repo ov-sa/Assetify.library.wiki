@@ -42,7 +42,7 @@
       ```lua
       local string: baseString = table.encode(
          table: baseTable,
-         string: encoding -- Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json.
+         string: encoding -- Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json
       )
       ```
 
@@ -51,7 +51,7 @@
       ```lua
       local table: baseTable = table.decode(
          table: baseString,
-         string: encoding -- Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json.
+         string: encoding -- Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json
       )
       ```
 
@@ -60,7 +60,7 @@
       ```lua
       local table: result = table.clone(
          table: baseTable,
-         bool: isRecursive -- Optional: When enabled, this recursively clones all nested tables.
+         bool: isRecursive -- Optional: When enabled, this recursively clones all nested tables
       )
       ```
 
@@ -69,8 +69,8 @@
       ```lua
       local string: result = table.inspect(
          table: baseTable,
-         bool: showHidden, -- Optional: When enabled, this recursively displays all available data.
-         int: limit -- Optional: Sets a recursive limit, defaulting to 1.
+         bool: showHidden, -- Optional: When enabled, this recursively displays all available data
+         int: limit -- Optional: Sets a recursive limit, defaulting to 1
       )
       ```
 
@@ -79,8 +79,8 @@
       ```lua
       local string: result = table.print(
          table: baseTable,
-         bool: showHidden, -- Optional: When enabled, this recursively displays all available metadata (if any).
-         int: limit -- Optional: Sets a recursive limit, defaulting to 1.
+         bool: showHidden, -- Optional: When enabled, this recursively displays all available metadata (if any)
+         int: limit -- Optional: Sets a recursive limit, defaulting to 1
       )
       ```
 
@@ -100,15 +100,15 @@
       local bool: result = table.insert(
          table: baseTable,
          int: index,
-         ~: value, -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order.
-         bool: isForced -- Optional: When enabled, it forces the value to be inserted.
+         ~: value, -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order
+         bool: isForced -- Optional: When enabled, it forces the value to be inserted
       )
 
       -- Syntax #2:
       -- Note: This syntax appends values at the end of the table by default.
       local bool: result = table.insert(
          table: baseTable,
-         ~: value -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order.
+         ~: value -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order
       )
       ```
 
@@ -117,7 +117,7 @@
       ```lua
       local ~: value = table.remove(
          table: baseTable,
-         int: index -- Operates on indices with any value type, including nil/false. All adjacent elements will be pulled up to maintain order.
+         int: index -- Operates on indices with any value type, including nil/false. All adjacent elements will be pulled up to maintain order
       )
       ```
 
