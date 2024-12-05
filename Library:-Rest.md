@@ -1,5 +1,5 @@
 ## » Overview
-   Longing for more straightforward, simplistic and optimized version of `fetchRemote` & `callRemote` to increase your productivity? Switch to Assetify's REST module and let us manage it natively for you! 😃
+   Seeking a more streamlined, efficient, and user-friendly alternative to `fetchRemote` and `callRemote` to enhance your productivity? Consider transitioning to Assetify's REST module, where we handle it natively on your behalf! 😃
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
