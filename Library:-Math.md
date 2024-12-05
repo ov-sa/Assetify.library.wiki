@@ -15,7 +15,7 @@
 ## » APIs
 ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
-   * ## math.round() (Shared)
+   * ## math.round() - *shared*
    ✨ *Rounds a floating point value by specified decimals.*
    ```lua
    local float: result = math.round(
@@ -24,7 +24,7 @@
    )
    ```
 
-   * ## math.percent() (Shared)
+   * ## math.percent() - *shared*
    ✨ *Retrieves specified percentage of the value.*
    ```lua
    local float: result = math.percent(
@@ -33,7 +33,7 @@
    )
    ```
 
-   * ## math.findDistance2D() (Shared)
+   * ## math.findDistance2D() - *shared*
    ✨ *Retrieves distance b/w two 2D-Points.*
    ```lua
    local float: result = math.findDistance2D(
@@ -44,7 +44,7 @@
    )
    ```
 
-   * ## math.findDistance3D() (Shared)
+   * ## math.findDistance3D() - *shared*
    ✨ *Retrieves distance b/w two 3D-Points.*
    ```lua
    local float: result = math.findDistance3D(
@@ -57,7 +57,7 @@
    )
    ```
 
-   * ## math.findRotation2D() (Shared)
+   * ## math.findRotation2D() - *shared*
    ✨ *Generates nearest possible rotation b/w two 2D-Points.*
    ```lua
    local float: result = math.findRotation2D(
@@ -68,7 +68,7 @@
    )
    ```
 
-   * ## math.findPointByRotation2D() (Shared)
+   * ## math.findPointByRotation2D() - *shared*
    ✨ *Generates new coords of an existing 2D-Point after rotating it by specified distance & rotation angle.*
    ```lua
    local float: result = math.findPointByRotation2D(
