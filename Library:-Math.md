@@ -13,7 +13,7 @@
 - [**Matrix**](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Matrix)
 
 ## » APIs
-ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
+   ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
    * ## math.round() - *shared*
    ✨ *Rounds a floating point value by specified decimals.*
