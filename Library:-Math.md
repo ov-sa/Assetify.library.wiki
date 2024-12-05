@@ -23,7 +23,7 @@
 
    * ## assetify.namespace:create() - *shared*
       ✨ *Creates the specified namespace.*
-      ⚠️ Always ensure to localize the namespace instance to avoid being exposed to global scope.
+      ⚠️ *Always ensure to localize the namespace instance to avoid being exposed to global scope.*
       ```lua
       --Note: Public & Private members can be appended later via cNamespace.public & cNamespace.private respectively.
       local namespace: cNamespace = assetify.namespace:create(
