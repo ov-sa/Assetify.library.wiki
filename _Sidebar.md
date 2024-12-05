@@ -4,7 +4,7 @@
 - [Events](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events)
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
-## » 📦 Libraries
+## 📦 Libraries
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Table)
 - [Math](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math)
   - [Quat](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Quat)
