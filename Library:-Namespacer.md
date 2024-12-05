@@ -1,11 +1,21 @@
-## » What's the Objective?
+## » Objective
 
-Namespaces are useful when you've to control or limit the scope of the variables & handlers. Beside that they are also widely used to organize code into logical groups and to prevent naming collisions that can occur especially when you are dealing w/ multiple scripts that utilizes same naming.
-This module additionally also features a lightweight yet safest way to simulate classes & their instances while having public & private members fully supported out of the box!
+This module provides a robust implementation of namespaces and classes in Lua, offering:
 
-`Namespace` & `Class` both does support public & private member variables & functions. Private members are completely protected from being accessed via global scope unless the user **"INTENTIONALLY"** exposes it. Moreover `Class` can be namespaced as well; **i.e** you can create classes inside namespace without conflicting the global or other namespaced classes while using same namings!
+- Controlled variable and handler scope management
+- Code organization into logical groups
+- Prevention of naming collisions
+- Support for public and private members
+- Lightweight class simulation with instance management
 
-## » How to Import?
+## » Key Features
+
+- Namespace and class creation with scope control
+- Public and private member support
+- Nested class and namespace capabilities
+- Safe instance management
+
+## » Importing
 
 Add the below code once in either of the shared `.lua` script of the resource you want to use within:
 
