@@ -1,15 +1,11 @@
 ## » What's the Objective?
-
-Lua provides built in `string` module by default, however its deprived of `utf8` support. utf8 is essential especially when trying to work w/ non ASCII characters such as 'cyrillic' etc. This module extends existing `string` module while adding `utf8` support without breaking backwards compatibility!
+   The Lua standard library's string module lacks comprehensive UTF-8 support, which is crucial for handling non-ASCII characters like Cyrillic text. This module extends the existing string module with UTF-8 support while maintaining backward compatibility.
 
 ## » How to Import?
-
-It gets imported automatically by default whenever you initialize `assetify`.
-
-```lua
---Declare it globally only once
-loadstring(exports.assetify_library:import())()
-```
+   It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
+   ```lua
+   loadstring(exports.assetify_library:import())()
+   ```
 
 ## » APIs
 > ### ℹ️ Note:
