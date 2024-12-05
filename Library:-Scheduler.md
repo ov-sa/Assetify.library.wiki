@@ -1,12 +1,11 @@
-## » What's the Objective?
+## » Overview
    Handlers frequently need to be executed at designated intervals. For example, you may wish to initiate specific tasks immediately after the Assetify library or its modules are loaded or unloaded. Alternatively, you might want to schedule these handlers to run simultaneously at a particular time for a specific purpose. This is precisely why the `scheduler` feature has been implemented.
 
-## » How to Import?
-Add the below code once in either of the shared `.lua` script of the resource you want to use within:
-```lua
---Declare it globally only once
-loadstring(exports.assetify_library:import("scheduler"))()
-```
+## » Importing
+   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
+   ```lua
+   loadstring(exports.assetify_library:import("scheduler"))()
+   ```
 
 ## » APIs
 
