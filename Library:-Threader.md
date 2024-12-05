@@ -51,7 +51,7 @@
       ```
 
    * ## assetify.thread:createPromise() - *shared*
-      ✨ *Creates a new promise.*
+      ✨ *Creates a new promise.*<br>
       ✨ Acronym: promise()
       ```lua
       local promise: cPromise = assetify.thread:createPromise(
