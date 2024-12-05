@@ -58,7 +58,7 @@
       ```
 
    * ## math.findRotation2D() - *shared*
-   ✨ *Generates nearest possible rotation b/w two 2D-Points.*
+      ✨ *Generates nearest possible rotation b/w two 2D-Points.*
       ```lua
       local float: result = math.findRotation2D(
          float: x1,
