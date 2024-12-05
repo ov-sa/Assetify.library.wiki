@@ -1,5 +1,5 @@
 ## » Overview
-   Creating plenty of custom events creates unknowingly alot of issues on performance side. Moreover even the `exports` provided by MTA is slower inclusive of `call` which outperforms `exports` but isn't asper our taste. With our networking solution, you can ditch default events and exports & use await/callbacks lllrly as on FiveM. Beyond that we had to do this primarily for our vEngine's network implementation.
+   The creation of numerous custom events can inadvertently lead to significant performance issues. Additionally, the exports provided by MTA are often slower in comparison to call, which, while faster, may not align with our preferences. Our networking solution allows you to move away from the default events and exports, enabling the use of asynchronous operations such as await/callbacks similar to those in FiveM. This approach was necessary to optimize our vEngine's network implementation.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
