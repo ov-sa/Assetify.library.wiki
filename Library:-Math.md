@@ -1,90 +1,79 @@
 ## » Objective
-   This module provides a robust implementation of namespaces and classes in Lua, offering:
-   - Controlled variable and handler scope management
-   - Code organization into logical groups
-   - Prevention of naming collisions
-   - Support for public and private members
-   - Lightweight class simulation with instance management
-
-## » Key Features
-   - Namespace and class creation with scope control
-   - Public and private member support
-   - Nested class and namespace capabilities
-   - Safe instance management
+   While Lua provides a standard math module, it lacks certain advanced mathematical utilities and classes often required in complex applications. This library extends Lua's mathematical capabilities by introducing additional functionality.
 
 ## » Importing
-   Add the below code once in either of the shared `.lua` script of the resource you want to use within:
+   It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
    ```lua
-   --Declare it globally only once
-   loadstring(exports.assetify_library:import("namespacer"))()
+   loadstring(exports.assetify_library:import())()
    ```
 
+## » Modules
+
+- [**Quat**](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Quat)
+- [**Matrix**](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Matrix)
+
 ## » APIs
+   ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
-   * ## assetify.namespace:create() - *shared*
-      ✨ *Creates the specified namespace.*<br>
-      🚨 *Always ensure to localize the namespace instance to avoid being exposed to global scope.*
-      ```lua
-      --Note: public & private members can be appended later via cNamespace.public & cNamespace.private respectively.
-      local namespace: cNamespace = assetify.namespace:create(
-         string: name, --Name of your namespace
-         table: parent --Optional: Any non class table that you wish to utilize for creating the namespace
-      )
-      ```
+   * ## math.round() - *shared*
+   ✨ *Rounds a floating point value by specified decimals.*
+   ```lua
+   local float: result = math.round(
+      float: value,
+      int: decimals --(Optional) By default its 0 if left unspecified
+   )
+   ```
 
-   * ## assetify.namespace:destroy() - *shared*
-      ✨ *Destroys an existing namespace.*<br>
-      🚨 Destroying namespace will also destroy any further classes & their instances located within it.
-      ```lua
-      local bool: result = assetify.namespace:destroy(
-         string: name --Name of your namespace
-      )
-      ```
+   * ## math.percent() - *shared*
+   ✨ *Retrieves specified percentage of the value.*
+   ```lua
+   local float: result = math.percent(
+      float: value,
+      float: percent
+   )
+   ```
 
-   * ## assetify.class:getName() - *shared*
-      ✨ *Retrieves class's name.*
-      ```lua
-      local string: name = self:getName()
-      ```
+   * ## math.findDistance2D() - *shared*
+   ✨ *Retrieves distance b/w two 2D-Points.*
+   ```lua
+   local float: result = math.findDistance2D(
+      float: x1,
+      float: y1,
+      float: x2,
+      float: y2
+   )
+   ```
 
+   * ## math.findDistance3D() - *shared*
+   ✨ *Retrieves distance b/w two 3D-Points.*
+   ```lua
+   local float: result = math.findDistance3D(
+      float: x1,
+      float: y1,
+      float: z1
+      float: x2,
+      float: y2,
+      float: z2
+   )
+   ```
 
-   * ## assetify.class:create() - *shared*
-      ✨ *Creates the specified class.*<br>
-      🚨 *Always ensure to localize the class instance to avoid being exposed to global scope.*
-      ```lua
-      --Note: Public & Private members can be appended later via cClass.public & cClass.private respectively.
-      local class: cClass = assetify.class:create(
-         string: name, --Name of your class
-         table: parent, --Optional: Any non class table that you wish to utilize for creating the class
-         string: namespace --Optional: Valid namespace that you prefer to scope the class within. If not specified the instance will be created within the global scope
-      )
-      ```
+   * ## math.findRotation2D() - *shared*
+   ✨ *Generates nearest possible rotation b/w two 2D-Points.*
+   ```lua
+   local float: result = math.findRotation2D(
+      float: x1,
+      float: y1,
+      float: x2,
+      float: y2
+   )
+   ```
 
-   * ## assetify.class:destroy() - *shared*
-      ✨ *Destroys the specified class.*<br>
-      🚨 *Destroying class also destroys all of its belonging instances.*
-      ```lua
-      local bool: result = assetify.class:destroy(
-         class: instance
-      )
-      ```
-
-   * ## assetify.class:isInstance() - *shared*
-      ✨ *Verifies whether the table is an instance of the specified class.*
-      ```lua
-      local bool: result = self:isInstance(
-         class <instance>: cInstance
-      )
-      ```
-
-   * ## assetify.class:createInstance() - *shared*
-      ✨ *Creates an instance of the specified class.*
-      ```lua
-      local class <instance>: cInstance = self:createInstance()
-      ```
-
-   * ## assetify.class:destroyInstance() - *shared*
-      ✨ *Destroys specified instance.*
-      ```lua
-      local bool: result = cInstance:destroyInstance()
-      ```
+   * ## math.findPointByRotation2D() - *shared*
+   ✨ *Generates new coords of an existing 2D-Point after rotating it by specified distance & rotation angle.*
+   ```lua
+   local float: result = math.findPointByRotation2D(
+      float: x,
+      float: y,
+      float: distance,
+      float: rotation
+   )
