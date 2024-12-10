@@ -108,7 +108,7 @@
       -- Note: This syntax appends values at the end of the table by default.
       local bool: result = table.insert(
          table: baseTable,
-         ~: value -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order
+         ~: value --Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order
       )
       ```
 
@@ -117,7 +117,7 @@
       ```lua
       local ~: value = table.remove(
          table: baseTable,
-         int: index -- Operates on indices with any value type, including nil/false. All adjacent elements will be pulled up to maintain order
+         int: index --Operates on indices with any value type, including nil/false. All adjacent elements will be pulled up to maintain order
       )
       ```
 
