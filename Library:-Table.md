@@ -96,7 +96,7 @@
    * ## table.insert() - *shared*
       ✨ *Inserts a specified value into an existing table.*
       ```lua
-      -- Syntax #1:
+      --Syntax #1:
       local bool: result = table.insert(
          table: baseTable,
          int: index,
@@ -104,7 +104,7 @@
          bool: isForced --Optional: When enabled, it forces the value to be inserted
       )
 
-      -- Syntax #2:
+      --Syntax #2:
       --Note: This syntax appends values at the end of the table by default.
       local bool: result = table.insert(
          table: baseTable,
