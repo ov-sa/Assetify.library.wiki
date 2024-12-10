@@ -87,7 +87,7 @@
    * ## table.keys() - *shared*
       ✨ *Retrieves a list of keys from an existing table.*
       ```lua
-      -- Note: This retrieves keys, including those assigned nil/false values!
+      --Note: This retrieves keys, including those assigned nil/false values!
       local table: result = table.keys(
          table: baseTable
       )
@@ -105,7 +105,7 @@
       )
 
       -- Syntax #2:
-      -- Note: This syntax appends values at the end of the table by default.
+      --Note: This syntax appends values at the end of the table by default.
       local bool: result = table.insert(
          table: baseTable,
          ~: value --Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order
@@ -124,7 +124,7 @@
    * ## table.forEach() - *shared*
       ✨ *Iterates through the numeric indices of the table while retrieving their values.*
       ```lua
-      -- Note: This works even for indices assigned nil/false values!
+      --Note: This works even for indices assigned nil/false values!
       local bool: result = table.forEach(
          table: baseTable,
          function: exec(int: index, ~: value)
