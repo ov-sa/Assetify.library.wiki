@@ -88,19 +88,22 @@
 
    * ## assetify.thread:resume() - *shared*
       ✨ *Resumes a paused thread.*
-      ```lua
-      --Syntax #1:
-      local bool: result = self:resume()
 
-      --Syntax #2:
-      --Note: Use this when you need to repeatedly resume a thread
-      local bool: result = self:resume(
-         table: {
-            int: executions = 1 --Number of executions per resume
-            int: frames = 100 --Number of frames at which the the resume interval would run
-         }
-      )
-      ```
+      - **Syntax #1**
+         ```lua
+         local bool: result = self:resume()
+         ```
+
+      - **Syntax #2**
+         ```lua
+         --Note: Use this when you need to repeatedly resume a thread
+         local bool: result = self:resume(
+            table: {
+               int: executions = 1 --Number of executions per resume
+               int: frames = 100 --Number of frames at which the the resume interval would run
+            }
+         )
+         ```
 
    * ## assetify.thread:sleep() - *shared*
       ✨ *Pauses the current thread for specified duration.*<br>
