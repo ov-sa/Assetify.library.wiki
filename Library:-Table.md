@@ -100,7 +100,7 @@
       local bool: result = table.insert(
          table: baseTable,
          int: index,
-         ~: value, -- Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order
+         ~: value, --Can be of any type, including nil/false. All adjacent elements will be shifted to maintain order
          bool: isForced --Optional: When enabled, it forces the value to be inserted
       )
 
