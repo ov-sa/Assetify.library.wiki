@@ -70,12 +70,6 @@
    )
    ```
 
-## • assetify.getResourceDownloadProgress - *client*
-   ✨*Retrieves current hooked resource's download progress.*
-   ```lua
-   local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getResourceDownloadProgress()
-   ```
-
 ## • assetify.isAssetLoaded - *client*
    ✨*Fetches valid asset's load state.*
    ```lua
