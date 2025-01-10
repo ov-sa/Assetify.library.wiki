@@ -10,24 +10,6 @@
    local bool: state = assetify.isModuleLoaded()
    ```
 
-## • assetify.isResourceLoaded - *shared*
-   ✨ *Verifies whether the current hooked resource is loaded.*
-   ```lua
-   local bool: state = assetify.isResourceLoaded()
-   ```
-
-## • assetify.isResourceFlushed - *shared*
-   ✨*Verifies whether the current hooked resource is flushed.*
-   ```lua
-   local bool: state = assetify.isResourceFlushed()
-   ```
-
-## • assetify.isResourceUnloaded - *shared*
-   ✨*Verifies whether the current hooked resource is unloaded.*
-   ```lua
-   local bool: state = assetify.isResourceUnloaded()
-   ```
-
 ## • assetify.getSerial - *shared*
    ✨*Retrieves Assetify's serial.*
    ```lua
