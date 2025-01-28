@@ -51,7 +51,8 @@
       ```lua
       local table: baseTable = table.decode(
          table: baseString,
-         string: encoding --Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json
+         string: format, --Optional: Defaults to vcl if unspecified. Supported encodings: vcl & json
+         string: encoding --Optional: Defaults to utf8 if unspecified. Supported encodings: ascii & utf8
       )
       ```
 
