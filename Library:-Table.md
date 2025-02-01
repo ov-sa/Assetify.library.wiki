@@ -42,7 +42,8 @@
       ```lua
       local string: baseString = table.encode(
          table: baseTable,
-         string: format --Optional: Defaults to vcl if unspecified. Supported formats: vcl & json
+         string: format --Optional: Defaults to vcl if unspecified. Supported formats: vcl & json,
+         string: encoding --Optional: Defaults to ascii if unspecified. Supported encodings: ascii & utf8
       )
       ```
 
@@ -52,7 +53,7 @@
       local table: baseTable = table.decode(
          table: baseString,
          string: format, --Optional: Defaults to vcl if unspecified. Supported formats: vcl & json
-         string: encoding --Optional: Defaults to utf8 if unspecified. Supported encodings: ascii & utf8
+         string: encoding --Optional: Defaults to ascii if unspecified. Supported encodings: ascii & utf8
       )
       ```
 
