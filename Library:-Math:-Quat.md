@@ -1,10 +1,10 @@
-## » What's the Objective?
+## » Overview
   Quaternions are simplified representation of complex
   numbers on 4 dimensions (1 real & 3 imaginary dimensions). Quats widely known for representing rotations precisely have special desirable properties compared to other form of representation such as 'Euler', 'Matrix' where you would end up with bottleneck due to Gimbal locks. Beside rotations quats are also pretty useful for generic math. 
 
   If you still have no idea how useful they are or where to apply/utilize them in the right way, then make sure to read: https://math.dartmouth.edu/~jvoight/quat-book.pdf
 
-## » How to Import?
+## » Importing
    It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
    ```lua
    loadstring(exports.assetify_library:import())()
@@ -12,30 +12,30 @@
 
 ## » Operations
 
-### Addition
-```lua
-local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
-local resultant = cQuat1 + cQuat2
-```
+   ### Addition
+   ```lua
+   local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+   local resultant = cQuat1 + cQuat2
+   ```
 
-### Subtraction
-```lua
-local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
-local resultant = cQuat1 - cQuat2
-```
+   ### Subtraction
+   ```lua
+   local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+   local resultant = cQuat1 - cQuat2
+   ```
 
-### Multiplication
-```lua
---Note: Quaternion multiplications aren't commutative!
-local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
-local resultant = cQuat1 * cQuat2
-```
+   ### Multiplication
+   ```lua
+   --Note: Quaternion multiplications aren't commutative!
+   local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+   local resultant = cQuat1 * cQuat2
+   ```
 
-### Division
-```lua
-local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
-local resultant = cQuat1 / cQuat2
-```
+   ### Division
+   ```lua
+   local cQuat1, cQuat2 = math.quat(1, 1, 1, 1), math.quat(2, 2, 2, 2)
+   local resultant = cQuat1 / cQuat2
+   ```
 
 ## » APIs
 
