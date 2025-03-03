@@ -48,10 +48,10 @@
       ✨ *Creates a quaternion instance.*
       ```lua
       local quat: cQuat = math.quat(
-      float: x,
-      float: y,
-      float: z,
-      float: w
+         float: x,
+         float: y,
+         float: z,
+         float: w
       )
       ```
 
@@ -65,7 +65,7 @@
       ✨ *Scales quat w/ specified scale.*
       ```lua
       local quat: self = self:scale(
-      float: scale
+         float: scale
       )
       ```
 
@@ -73,10 +73,10 @@
       ✨ *Sets quat's axis angles.*
       ```lua
       local quat: self = self:setAxisAngle(
-      float: x,
-      float: y,
-      float: z,
-      float: angle
+         float: x,
+         float: y,
+         float: z,
+         float: angle
       )
       ```
 
@@ -84,10 +84,10 @@
       ✨ *Creates a quat w/ specified axis angles.*
       ```lua
       local quat: cQuat = math.quat:fromAxisAngle(
-      float: x,
-      float: y,
-      float: z,
-      float: angle
+         float: x,
+         float: y,
+         float: z,
+         float: angle
       )
       ```
 
@@ -101,8 +101,8 @@
       ✨ *Creates a quat w/ specified euler angles.*
       ```lua
       local quat: cQuat = math.quat:fromEuler(
-      float: x,
-      float: y,
-      float: z
+         float: x,
+         float: y,
+         float: z
       )
       ```
