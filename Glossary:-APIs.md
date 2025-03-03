@@ -164,10 +164,10 @@
    local bool: result = assetify.restoreWorld()
    ```
 
-## • assetify.toggleOcclusions - *client*
+## • assetify.setOcclusions - *client*
    ✨*Toggles native occlusions.*
    ```lua
-   local bool: result = assetify.toggleOcclusions(
+   local bool: result = assetify.setOcclusions(
      bool: state
    )
    ```
