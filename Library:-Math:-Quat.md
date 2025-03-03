@@ -1,7 +1,7 @@
 ## » Overview
    Quaternions are a mathematical construct that extends the concept of complex numbers into four dimensions, comprising one real component and three imaginary components. Renowned for their ability to represent rotations in three-dimensional space with remarkable precision, quaternions offer several advantages over traditional representations such as Euler angles and rotation matrices.
 
-A key benefit is their inherent resistance to gimbal lock — a phenomenon where the orientation becomes indeterminate due to the constraints of traditional rotational systems. In addition to their application in computer graphics, robotics, and aerospace, quaternions also serve as versatile tools in various branches of mathematics, enabling efficient computations and transformations across multiple domains. Their unique properties make quaternions an essential element in developing sophisticated algorithms for 3D modelling, animation, and simulation.
+   A key benefit is their inherent resistance to gimbal lock — a phenomenon where the orientation becomes indeterminate due to the constraints of traditional rotational systems. In addition to their application in computer graphics, robotics, and aerospace, quaternions also serve as versatile tools in various branches of mathematics, enabling efficient computations and transformations across multiple domains. Their unique properties make quaternions an essential element in developing sophisticated algorithms for 3D modelling, animation, and simulation.
 
 ## » Importing
    It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
