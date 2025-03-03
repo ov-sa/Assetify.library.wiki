@@ -1,7 +1,7 @@
 ## » Overview
-   Matrices are collection of variables represented in tabular format (Rows & Columns). Often we've have to deal with multiple coordinates when either dealing with general or complex mathematics; Matrices do help a lot to make the workflow easier in such scenarios. Moreover they are also widely used in games for representing element's positional/rotational matrix.
+   Matrices are structured arrays of numbers or variables arranged in rows and columns, serving as a powerful tool in various fields of mathematics and applied sciences. They facilitate the representation and manipulation of multiple coordinates, streamlining complex calculations and problem-solving processes. Their versatility extends beyond mathematics, playing a crucial role in computer graphics where they are employed to model the positioning and rotation of elements within a digital environment.
 
-   If you still have no idea how useful they are or where to apply/utilize them in the right way, then make sure to read: https://personalpages.manchester.ac.uk/staff/ctdodson/matrices.pdf
+   By leveraging the efficiency of matrices, professionals can enhance computational workflows, enabling more effective modeling, simulations, and transformations in both theoretical and practical applications.
 
 ## » Importing
    It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
