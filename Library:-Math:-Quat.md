@@ -45,8 +45,6 @@ local resultant = cQuat1 / cQuat2
       local string: type = self:getType()
       ```
 
-    ---
-
    * ## math.quat() - *shared*
       ✨ *Creates a quaternion instance.*
       ```lua
@@ -58,15 +56,11 @@ local resultant = cQuat1 / cQuat2
       )
       ```
 
-    ---
-
    * ## math.quat:destroy() - *shared*
       ✨ *Destroys an existing quat.*
       ```lua
       local bool: result = self:destroy()
       ```
-
-    ---
 
    * ## math.quat:scale() - *shared*
       ✨ *Scales quat w/ specified scale.*
@@ -75,8 +69,6 @@ local resultant = cQuat1 / cQuat2
       float: scale
       )
       ```
-
-    ---
 
    * ## math.quat:setAxisAngle() - *shared*
       ✨ *Sets quat's axis angles.*
@@ -89,8 +81,6 @@ local resultant = cQuat1 / cQuat2
       )
       ```
 
-    ---
-
    * ## math.quat:fromAxisAngle() - *shared*
       ✨ *Creates a quat w/ specified axis angles.*
       ```lua
@@ -102,15 +92,11 @@ local resultant = cQuat1 / cQuat2
       )
       ```
 
-    ---
-
    * ## math.quat:toEuler() - *shared*
       ✨ *Retrieves euler angles from quat.*
       ```lua
       local float: x, float: y, float: z = self:toEuler()
       ```
-
-    ---
 
    * ## math.quat:fromEuler() - *shared*
       ✨ *Creates a quat w/ specified euler angles.*
