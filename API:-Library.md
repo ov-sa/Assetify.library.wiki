@@ -1,3 +1,9 @@
+## • assetify.isBooted - *shared*
+   ✨*Verifies whether the library is booted.*
+   ```lua
+   local bool: state = assetify.isBooted ()
+   ```
+
 ## • assetify.isLoaded - *shared*
    ✨*Verifies whether the library's assets are downloaded and loaded.*
    ```lua
@@ -10,36 +16,36 @@
    local bool: state = assetify.isModuleLoaded()
    ```
 
-## • assetify.getSerial - *shared*
+## • assetify.fetchSerial- *shared*
    ✨*Retrieves Assetify's serial.*
    ```lua
-   local ~: serial = assetify.getSerial()
+   local ~: serial = assetify.fetchSerial()
    ```
 
-## • assetify.getVersion - *shared*
+## • assetify.fetchVersion - *shared*
    ✨*Retrieves Assetify's version.*
    ```lua
-   local ~: version = assetify.getVersion()
+   local ~: version = assetify.fetchVersion()
    ```
 
-## • assetify.getWebserver - *shared*
+## • assetify.fetchWebserver - *shared*
    ✨*Retrieves Assetify's webserver URL.*
    ```lua
-   local ~: webserver = assetify.getWebserver()
+   local ~: webserver = assetify.fetchWebserver()
    ```
 
-## • assetify.getAssets - *shared*
+## • assetify.fetchAssets- *shared*
    ✨*Fetches list containing valid assets within specified pack.*
    ```lua
-   local table: packAssets = assetify.getAssets(
+   local table: packAssets = assetify.fetchAssets(
      string: assetType
    )
    ```
 
-## • assetify.getAsset - *shared*
+## • assetify.getAssetData- *shared*
    ✨*Fetches valid asset's datas.*
    ```lua
-   local table: cAsset, table: cData = assetify.getAsset(
+   local table: cAsset, table: cData = assetify.getAssetData(
      string: assetType,
      string: assetName
    )
@@ -116,24 +122,6 @@
    )
    ```
 
-## • assetify.loadAnim - *client*
-   ✨*Loads a valid animation asset on element.*
-   ```lua
-   local bool: result = assetify.loadAnim(
-     element: element,
-     string: assetName
-   )
-   ```
-
-## • assetify.unloadAnim - *client*
-   ✨*Unloads a valid animation asset from element.*
-   ```lua
-   local bool: result = assetify.unloadAnim(
-     element: element,
-    string: assetName
-  )
-   ```
-
 ## • assetify.createShader - *client*
    ✨*Creates a valid Assetify shader.*
    ```lua
@@ -149,42 +137,6 @@
      int: shaderPriority, --(Optional)
      float: shaderDistance, --(Optional)
      bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
-   )
-   ```
-
-## • assetify.clearWorld - *client*
-   ✨*Clears native environment.*
-   ```lua
-   local bool: result = assetify.clearWorld()
-   ```
-
-## • assetify.restoreWorld - *client*
-   ✨*Restores native environment.*
-   ```lua
-   local bool: result = assetify.restoreWorld()
-   ```
-
-## • assetify.setOcclusions - *client*
-   ✨*Toggles native occlusions.*
-   ```lua
-   local bool: result = assetify.setOcclusions(
-     bool: state
-   )
-   ```
-
-## • assetify.clearModel - *client*
-   ✨*Clears model's buffer and dict.*
-   ```lua
-   local bool: result = assetify.clearModel(
-     int: modelID
-   )
-   ```
-
-## • assetify.restoreModel - *client*
-   ✨*Restores model's buffer and dict.*
-   ```lua
-   local bool: result = assetify.restoreModel(
-     int: modelID
    )
    ```
 
