@@ -1,6 +1,7 @@
 ## 📚 Glossary
 - [**CLI**](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-CLI)
 - [Events](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events)
+- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ## 🔗 APIs
@@ -12,6 +13,8 @@
 - [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/API:-Attacher)
 - [Interface](https://github.com/ov-sa/Assetify-Library/wiki/API:-Interface)
 - [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/API:-Renderer)
+- [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/API:-Attacher)
+  - [Bone](https://github.com/ov-sa/Assetify-Library/wiki/API:-Attacher:-Bone)
 
 ## 🧩 Libraries
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Table)
@@ -26,11 +29,6 @@
 - [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Networker)
 - [Rest](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Rest)
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Scheduler)
-
-## ✨ Features
-- [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
-- [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
-  - [Bone](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher:-Bone)
 
 ## 🚀 Assets
 
