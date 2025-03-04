@@ -4,7 +4,7 @@
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
-   loadstring(exports.assetify_library:import("interface"))()
+   loadstring(exports.assetify_library:import("attacher"))()
    ```
 
 ## » APIs
