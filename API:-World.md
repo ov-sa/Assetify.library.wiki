@@ -1,5 +1,5 @@
 ## » Overview
-  The "Interface" module in Assetify plays a crucial role in managing and controlling various model and world-related functions through a set of robust APIs. These interfaces allow users to perform operations such as model occlusions/removal/restoration etc facilitating seamless interaction with asset elements.
+  Assetify's world module plays a crucial role in managing and controlling various model and world-related functions through a set of robust APIs. These interfaces allow users to perform operations such as model occlusions/removal/restoration etc facilitating seamless interaction with asset elements.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
