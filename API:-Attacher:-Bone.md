@@ -15,7 +15,11 @@
       local bool: result = assetify.attacher.setBoneAttach(
          element: element,
          element: parent,
-         table: boneData
+         table: {
+            id = yourParentBoneIDHere,
+            position = {x = 0, y = 0, z = 0}, --(Optional)
+            rotation = {x = 0, y = 0, z = 0, isRelative = false}, --(Optional)
+         }
       )
       ```
 
