@@ -30,9 +30,15 @@
    ```
 
 ## • assetify.interface.registerKeyClick - *client*
-   ✨*Registers key's state.*
+   ✨*Registers key's click state.*
    ```lua
    local bool: state = assetify.interface.registerKeyClick(
      string: key
    )
+   ```
+
+## • assetify.interface.registerMouseScroll - *client*
+   ✨*Registers mouse's scroll state.*
+   ```lua
+   local bool: state = assetify.interface.registerMouseScroll()
    ```
