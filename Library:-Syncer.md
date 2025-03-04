@@ -35,8 +35,8 @@
 
    * ## assetify.syncer.setEntityData() - *shared*
       ✨ *Sets a element's data's value.*<br>
-      🚨 *Client side setters aren't synced for security reasons.*
-      🚨 *You can track any data changes via [Assetify:onEntityDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonentitydatachange-shared) as per your requirements!*<br>
+      🚨 *Client side setters aren't synced for security reasons.*<br>
+      🚨 *You can track any data changes via [Assetify:onEntityDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonentitydatachange-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.syncer.setEntityData(
          element: element,
