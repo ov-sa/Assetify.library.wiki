@@ -1,5 +1,5 @@
 ## » Overview
-   todo.
+   Assetify's core functions that enable seamless asset tracking, categorization, and retrieval, empowering users to tailor their integration to meet specific operational needs.
 
 ## » Importing
    It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
