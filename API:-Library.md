@@ -91,7 +91,12 @@
      string: assetName,
      string: assetClump,
      table: clumpMaps,
-     table: dummyData,
+     table: {
+       position = {x = 0, y = 0, z = 0}, --(Optional)
+       rotation = {x = 0, y = 0, z = 0}, --(Optional)
+       dimension = 0, --(Optional)
+       interior = 0 --(Optional)
+     },
      bool: isScoped
    )
    ```
