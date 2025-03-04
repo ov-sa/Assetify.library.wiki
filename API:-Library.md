@@ -83,6 +83,14 @@
    )
    ```
 
+## • assetify.createDummy - *shared*
+   ✨*Creates a dummy utilizing specified asset.*
+   ```lua
+   local element: dummy = assetify.createDummy(
+     element: element
+   )
+   ```
+
 ## • assetify.getDownloadProgress - *client*
    ✨*Retrieves library/asset's download progress.*
    ```lua
