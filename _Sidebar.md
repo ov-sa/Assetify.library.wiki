@@ -8,6 +8,8 @@
 - [World](https://github.com/ov-sa/Assetify-Library/wiki/API:-World)
 - [Animation](https://github.com/ov-sa/Assetify-Library/wiki/API:-Animation)
 - [Sound](https://github.com/ov-sa/Assetify-Library/wiki/API:-Sound)
+- [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/API:-Syncer)
+- [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/API:-Attacher)
 - [Interface](https://github.com/ov-sa/Assetify-Library/wiki/API:-Interface)
 - [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/API:-Renderer)
 
