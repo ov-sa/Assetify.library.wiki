@@ -30,8 +30,6 @@
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
 - [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
   - [Bone](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher:-Bone)
-- [Lights](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Lights)
-  - [Planar](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Light:-Planar)
 
 ## 🚀 Assets
 
