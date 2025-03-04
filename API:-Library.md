@@ -63,6 +63,26 @@
    )
    ```
 
+## • assetify.setElementAsset - *shared*
+   ✨*Updates element's asset.*
+   ```lua
+   local bool: result = assetify.setElementAsset(
+     element: element,
+     string: assetType,
+     string: assetName,
+     string: assetClump, --(Optional)
+     table: clumpMaps --(Optional)
+   )
+   ```
+
+## • assetify.getElementAsset - *shared*
+   ✨*Retrieves element's asset.*
+   ```lua
+   local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAsset(
+     element: element
+   )
+   ```
+
 ## • assetify.getDownloadProgress - *client*
    ✨*Retrieves library/asset's download progress.*
    ```lua
@@ -137,25 +157,5 @@
      int: shaderPriority, --(Optional)
      float: shaderDistance, --(Optional)
      bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
-   )
-   ```
-
-## • assetify.setElementAsset - *shared*
-   ✨*Updates element's asset.*
-   ```lua
-   local bool: result = assetify.setElementAsset(
-     element: element,
-     string: assetType,
-     string: assetName,
-     string: assetClump, --(Optional)
-     table: clumpMaps --(Optional)
-   )
-   ```
-
-## • assetify.getElementAsset - *shared*
-   ✨*Retrieves element's asset.*
-   ```lua
-   local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAsset(
-     element: element
    )
    ```
