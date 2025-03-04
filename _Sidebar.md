@@ -28,7 +28,6 @@
 
 ## ✨ Features
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
-- [Dummy](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Dummy)
 - [Attacher](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher)
   - [Bone](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Attacher:-Bone)
 - [Lights](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Lights)
