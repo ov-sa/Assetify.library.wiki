@@ -1,5 +1,5 @@
 ## » Overview
-   Assetify's attachment module serves as a robust framework for managing entity attachments, enabling users to seamlessly control and customize various elements on demand.
+   Assetify's sub-attachment module streamlining the process of bone attachments effectively.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
