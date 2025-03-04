@@ -47,7 +47,7 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.setTimeSync() (Client)
-      ✨ *Sets time-sync's state.
+      ✨ *Sets time-sync's state.*
       ```lua
       local bool: result = assetify.renderer.setTimeSync(
          bool: state
@@ -99,13 +99,13 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.isDynamicSky() (Client)
-      ✨ *Retrieves dynamic sky's state.
+      ✨ *Retrieves dynamic sky's state.*
       ```lua
       local bool: result = assetify.renderer.isDynamicSky()
       ```
 
    * ##  assetify.renderer.setDynamicSky() (Client)
-      ✨ *Sets dynamic sky's state.
+      ✨ *Sets dynamic sky's state.*
       ```lua
       local bool: result = assetify.renderer.setDynamicSky(
          bool: state
@@ -113,13 +113,13 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.isDynamicPrelights() (Client)
-      ✨ *Retrieves dynamic prelights' state.
+      ✨ *Retrieves dynamic prelights' state.*
       ```lua
       local bool: result = assetify.renderer.isDynamicPrelights()
       ```
 
    * ##  assetify.renderer.setDynamicPrelights() (Client)
-      ✨ *Sets dynamic prelights' state.
+      ✨ *Sets dynamic prelights' state.*
       ```lua
       local bool: result = assetify.renderer.setDynamicPrelights(
          bool: state
@@ -127,13 +127,13 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.getDynamicSunColor() (Client)
-      ✨ *Retrieves dynamic sun's color.
+      ✨ *Retrieves dynamic sun's color.*
       ```lua
       local float: r, float: g, float: b = assetify.renderer.getDynamicSunColor()
       ```
 
    * ##  assetify.renderer.setDynamicSunColor() (Client)
-      ✨ *Sets dynamic sun's color.
+      ✨ *Sets dynamic sun's color.*
       ```lua
       local bool: result = assetify.renderer.setDynamicSunColor(
          float: r,
@@ -143,13 +143,13 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.isDynamicStars() (Client)
-      ✨ *Retrieves dynamic stars' state.
+      ✨ *Retrieves dynamic stars' state.*
       ```lua
       local bool: result = assetify.renderer.isDynamicStars()
       ```
 
    * ##  assetify.renderer.setDynamicStars() (Client)
-      ✨ *Sets dynamic stars' state.
+      ✨ *Sets dynamic stars' state.*
       ```lua
       local bool: result = assetify.renderer.setDynamicStars(
          bool: state
@@ -157,13 +157,13 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.getDynamicCloudDensity() (Client)
-      ✨ *Retrieves dynamic cloud's density.
+      ✨ *Retrieves dynamic cloud's density.*
       ```lua
       local float: result = assetify.renderer.getDynamicCloudDensity()
       ```
 
    * ##  assetify.renderer.setDynamicCloudDensity() (Client)
-      ✨ *Sets dynamic cloud's density.
+      ✨ *Sets dynamic cloud's density.*
       ```lua
       local bool: result = assetify.renderer.setDynamicCloudDensity(
          float: density
@@ -171,7 +171,7 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.getDynamicCloudScale() (Client)
-      ✨ *Retrieves dynamic cloud's scale.
+      ✨ *Retrieves dynamic cloud's scale.*
       ```lua
       local float: result = assetify.renderer.getDynamicCloudScale()
       ```
@@ -201,7 +201,7 @@ loadstring(exports.assetify_library:import("renderer"))()
       ```
 
    * ##  assetify.renderer.getTimeCycle() (Client)
-      ✨ *Retrieves dynamic sky's timecyclc.*
+      ✨ *Retrieves dynamic sky's timecycle.*
       ```lua
       local table: timecyc = assetify.renderer.getTimeCycle()
       ```
