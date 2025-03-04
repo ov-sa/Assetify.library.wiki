@@ -26,5 +26,14 @@
 ## • assetify.interface.isMouseScrolled - *client*
    ✨*Verifies whether mouse is scrolled.*
    ```lua
-   local bool: state = assetify.interface.isMouseScrolled()
+   local string: state = assetify.interface.isMouseScrolled()
+   ```
+
+## • assetify.interface.registerKeyClick- *client*
+   ✨*Registers key's state.*
+   ```lua
+   local bool: state = assetify.interface.registerKeyClick(
+     string: key,
+     bool: state
+   )
    ```
