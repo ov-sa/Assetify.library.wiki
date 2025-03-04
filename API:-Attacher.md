@@ -9,7 +9,7 @@
 
 ## » Modules
 
-- [**Bone**](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Matrix)
+- [**Bone**](https://github.com/ov-sa/Assetify.library/wiki/API:-Attacher:-Bone)
 
 ## » APIs
 
