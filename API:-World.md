@@ -2,9 +2,9 @@
    todo.
 
 ## » Importing
-   It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
+   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
-   loadstring(exports.assetify_library:import())()
+   loadstring(exports.assetify_library:import("world"))()
    ```
 
 ## » APIs
