@@ -33,7 +33,6 @@
    ✨*Registers key's state.*
    ```lua
    local bool: state = assetify.interface.registerKeyClick(
-     string: key,
-     bool: state
+     string: key
    )
    ```
