@@ -87,7 +87,12 @@
    ✨*Creates a dummy utilizing specified asset.*
    ```lua
    local element: dummy = assetify.createDummy(
-     element: element
+     string: assetType,
+     string: assetName,
+     string: assetClump,
+     table: clumpMaps,
+     table: dummyData,
+     bool: isScoped
    )
    ```
 
