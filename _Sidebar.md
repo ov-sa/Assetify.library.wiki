@@ -24,7 +24,6 @@
 - [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Networker)
 - [Rest](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Rest)
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Scheduler)
-- [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Renderer)
 - [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Syncer)
 
 ## ✨ Features
