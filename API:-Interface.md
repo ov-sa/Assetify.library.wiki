@@ -1,45 +1,56 @@
-## • assetify.interface.createFont - *client*
-   ✨*Creates font instance.*<br>
-   🚨*This entity is automatically collected and deleted post 3 seconds of inactivity to optimize memory management. Therefore, if you wish to retain it, you will need to call it each time you intend to use it rather than relying on caching.*
+## » Overview
+   todo.
+
+## » Importing
+   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
-   local font: cFont = assetify.interface.createFont(
-     string: path,
-     float: size
-   )
+   loadstring(exports.assetify_library:import("interface"))()
    ```
 
-## • assetify.interface.isKeyOnHold- *client*
-   ✨*Verifies whether a key is pressed.*
-   ```lua
-   local bool: state = assetify.interface.isKeyOnHold(
-     string: key
-   )
-   ```
+## » APIs
 
-## • assetify.interface.isKeyClicked- *client*
-   ✨*Verifies whether a key is clicked.*
-   ```lua
-   local bool: state = assetify.interface.isKeyClicked(
-     string: key
-   )
-   ```
+   * ## assetify.interface.createFont - *client*
+      ✨*Creates font instance.*<br>
+      🚨*This entity is automatically collected and deleted post 3 seconds of inactivity to optimize memory management. Therefore, if you wish to retain it, you will need to call it each time you intend to use it rather than relying on caching.*
+      ```lua
+      local font: cFont = assetify.interface.createFont(
+         string: path,
+         float: size
+      )
+      ```
 
-## • assetify.interface.isMouseScrolled - *client*
-   ✨*Verifies whether mouse is scrolled.*
-   ```lua
-   local string: state = assetify.interface.isMouseScrolled()
-   ```
+   * ## assetify.interface.isKeyOnHold- *client*
+      ✨*Verifies whether a key is pressed.*
+      ```lua
+      local bool: state = assetify.interface.isKeyOnHold(
+         string: key
+      )
+      ```
 
-## • assetify.interface.registerKeyClick - *client*
-   ✨*Registers key's click state.*
-   ```lua
-   local bool: state = assetify.interface.registerKeyClick(
-     string: key
-   )
-   ```
+   * ## assetify.interface.isKeyClicked- *client*
+      ✨*Verifies whether a key is clicked.*
+      ```lua
+      local bool: state = assetify.interface.isKeyClicked(
+         string: key
+      )
+      ```
 
-## • assetify.interface.registerMouseScroll - *client*
-   ✨*Registers mouse's scroll state.*
-   ```lua
-   local bool: state = assetify.interface.registerMouseScroll()
-   ```
+   * ## assetify.interface.isMouseScrolled - *client*
+      ✨*Verifies whether mouse is scrolled.*
+      ```lua
+      local string: state = assetify.interface.isMouseScrolled()
+      ```
+
+   * ## assetify.interface.registerKeyClick - *client*
+      ✨*Registers key's click state.*
+      ```lua
+      local bool: state = assetify.interface.registerKeyClick(
+         string: key
+      )
+      ```
+
+   * ## assetify.interface.registerMouseScroll - *client*
+      ✨*Registers mouse's scroll state.*
+      ```lua
+      local bool: state = assetify.interface.registerMouseScroll()
+      ```
