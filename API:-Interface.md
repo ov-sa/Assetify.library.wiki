@@ -1,0 +1,30 @@
+## • assetify.interface.createFont - *client*
+   ✨*Creates font instance.*
+   ```lua
+   local font: cFont = assetify.interface.createFont(
+     string: path,
+     float: size
+   )
+   ```
+
+## • assetify.interface.isKeyOnHold- *client*
+   ✨*Verifies whether a key is pressed.*
+   ```lua
+   local bool: state = assetify.interface.isKeyOnHold(
+     string: key
+   )
+   ```
+
+## • assetify.interface.isKeyClicked- *client*
+   ✨*Verifies whether a key is clicked.*
+   ```lua
+   local bool: state = assetify.interface.isKeyClicked(
+     string: key
+   )
+   ```
+
+## • assetify.interface.isMouseScrolled - *client*
+   ✨*Verifies whether mouse is scrolled.*
+   ```lua
+   local bool: state = assetify.interface.isMouseScrolled()
+   ```
