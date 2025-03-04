@@ -9,43 +9,43 @@
 
 ## » APIs
 
-   ## • assetify.isBooted - *shared*
+   ## - assetify.isBooted - *shared*
       ✨*Verifies whether the library is booted.*
       ```lua
       local bool: state = assetify.isBooted ()
       ```
 
-   ## • assetify.isLoaded - *shared*
+   ## - assetify.isLoaded - *shared*
       ✨*Verifies whether the library's assets are downloaded and loaded.*
       ```lua
       local bool: state = assetify.isLoaded()
       ```
 
-   ## • assetify.isModuleLoaded - *shared*
+   ## - assetify.isModuleLoaded - *shared*
       ✨*Verifies whether the library's modules are downloaded and loaded.*
       ```lua
       local bool: state = assetify.isModuleLoaded()
       ```
 
-   ## • assetify.fetchSerial- *shared*
+   ## - assetify.fetchSerial- *shared*
       ✨*Retrieves Assetify's serial.*
       ```lua
       local ~: serial = assetify.fetchSerial()
       ```
 
-   ## • assetify.fetchVersion - *shared*
+   ## - assetify.fetchVersion - *shared*
       ✨*Retrieves Assetify's version.*
       ```lua
       local ~: version = assetify.fetchVersion()
       ```
 
-   ## • assetify.fetchWebserver - *shared*
+   ## - assetify.fetchWebserver - *shared*
       ✨*Retrieves Assetify's webserver URL.*
       ```lua
       local ~: webserver = assetify.fetchWebserver()
       ```
 
-   ## • assetify.fetchAssets - *shared*
+   ## - assetify.fetchAssets - *shared*
       ✨*Fetches list containing valid assets within specified pack.*
       ```lua
       local table: packAssets = assetify.fetchAssets(
@@ -53,7 +53,7 @@
       )
       ```
 
-   ## • assetify.getAssetData - *shared*
+   ## - assetify.getAssetData - *shared*
       ✨*Fetches valid asset's datas.*
       ```lua
       local table: cAsset, table: cData = assetify.getAssetData(
@@ -62,7 +62,7 @@
       )
       ```
 
-   ## • assetify.getAssetDep - *shared*
+   ## - assetify.getAssetDep - *shared*
       ✨*Fetches loaded asset's dependency.*
       ```lua
       local ~: cDep = assetify.getAssetDep(
@@ -74,7 +74,7 @@
       )
       ```
 
-   ## • assetify.setElementAsset - *shared*
+   ## - assetify.setElementAsset - *shared*
       ✨*Updates element's asset.*
       ```lua
       local bool: result = assetify.setElementAsset(
@@ -86,7 +86,7 @@
       )
       ```
 
-   ## • assetify.getElementAsset - *shared*
+   ## - assetify.getElementAsset - *shared*
       ✨*Retrieves element's asset.*
       ```lua
       local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAsset(
@@ -94,7 +94,7 @@
       )
       ```
 
-   ## • assetify.createDummy - *shared*
+   ## - assetify.createDummy - *shared*
       ✨*Creates a dummy utilizing specified asset.*
       ```lua
       local dummy: cDummy = assetify.createDummy(
@@ -112,7 +112,7 @@
       )
       ```
 
-   ## • assetify.getDownloadProgress - *client*
+   ## - assetify.getDownloadProgress - *client*
       ✨*Retrieves library/asset's download progress.*
       ```lua
       --Syntax 1: Retrieves overall library's overall progress
@@ -125,7 +125,7 @@
       )
       ```
 
-   ## • assetify.isAssetLoaded - *client*
+   ## - assetify.isAssetLoaded - *client*
       ✨*Fetches valid asset's load state.*
       ```lua
       local bool: state = assetify.isAssetLoaded(
@@ -134,7 +134,7 @@
       )
       ```
 
-   ## • assetify.getAssetID - *client*
+   ## - assetify.getAssetID - *client*
       ✨*Fetches loaded asset's model ID.*
       ```lua
       local int: modelID = assetify.getAssetID(
@@ -144,7 +144,7 @@
       )
       ```
 
-   ## • assetify.loadAsset - *client*
+   ## - assetify.loadAsset - *client*
       ✨*Loads a valid unloaded asset.*
       ```lua
       local bool: result = assetify.loadAsset(
@@ -153,7 +153,7 @@
       )
       ```
 
-   ## • assetify.unloadAsset - *client*
+   ## - assetify.unloadAsset - *client*
       ✨*Unloads a valid loaded asset.*
       ```lua
       local bool: result = assetify.unloadAsset(
@@ -162,7 +162,7 @@
       )
       ```
 
-   ## • assetify.loadModule - *shared*
+   ## - assetify.loadModule - *shared*
       ✨*Loads modules of a valid asset.*
       ```lua
       local bool: result = assetify.loadModule(
@@ -171,7 +171,7 @@
       )
       ```
 
-   ## • assetify.createShader - *client*
+   ## - assetify.createShader - *client*
       ✨*Creates a valid Assetify shader.*
       ```lua
       local shader: cShader = assetify.createShader(
