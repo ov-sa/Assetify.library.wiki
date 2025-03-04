@@ -15,12 +15,12 @@
       local bool: result = assetify.attacher.setAttachment(
          element: element,
          element: parent,
-         float: offX, --Optional: Defaults to 0 if omitted.
-         float: offY, --Optional: Defaults to 0 if omitted.
-         float: offZ, --Optional: Defaults to 0 if omitted.
-         float: rotX, --Optional: Defaults to 0 if omitted.
-         float: rotY, --Optional: Defaults to 0 if omitted.
-         float: rotZ --Optional: Defaults to 0 if omitted.
+         float: offX, --Optional
+         float: offY, --Optional
+         float: offZ, --Optional
+         float: rotX, --Optional
+         float: rotY, --Optional
+         float: rotZ --Optional
       )
       ```
 
