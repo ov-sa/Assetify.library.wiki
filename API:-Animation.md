@@ -1,17 +1,28 @@
-## • assetify.animation.load - *client*
-   ✨*Loads a valid animation asset on element.*
+## » Overview
+   todo.
+
+## » Importing
+   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
-   local bool: result = assetify.animation.load(
-     element: element,
-     string: assetName
-   )
+   loadstring(exports.assetify_library:import("animation"))()
    ```
 
-## • assetify.animation.unload - *client*
-   ✨*Unloads a valid animation asset from element.*
-   ```lua
-   local bool: result = assetify.animation.unload(
-     element: element,
-     string: assetName
-  )
-   ```
+## » APIs
+
+   * ## assetify.animation.load - *client*
+      ✨*Loads a valid animation asset on element.*
+      ```lua
+      local bool: result = assetify.animation.load(
+         element: element,
+         string: assetName
+      )
+      ```
+
+   * ## assetify.animation.unload - *client*
+      ✨*Unloads a valid animation asset from element.*
+      ```lua
+      local bool: result = assetify.animation.unload(
+         element: element,
+         string: assetName
+      )
+      ```
