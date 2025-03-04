@@ -106,7 +106,7 @@
 
       - **Syntax #1**
          ```lua
-         --Local (Client -> Client / Server -> Server)
+         --Local (Client -> Client/Server -> Server)
          local bool: result = assetify.network:emitCallback(
             string: name,
             bool: isRemote = false,
@@ -133,7 +133,7 @@
    
       - **Syntax #2**
          ```lua
-         --Local (Client -> Client / Server -> Server)
+         --Local (Client -> Client/Server -> Server)
          local bool: result = self:emitCallback(
             ~: ...arguments
          )
