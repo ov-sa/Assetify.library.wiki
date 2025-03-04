@@ -18,7 +18,7 @@
          table: {
             id = yourParentBoneIDHere,
             position = {x = 0, y = 0, z = 0}, --Optional
-            rotation = {x = 0, y = 0, z = 0, isRelative = false}, --Optional
+            rotation = {x = 0, y = 0, z = 0, isRelative = false} --Optional
          }
       )
       ```
@@ -36,7 +36,11 @@
       ```lua
       local bool: result = assetify.attacher.setBoneRefresh(
          element: element,
-         table: boneData
+         table: {
+            id = yourParentBoneIDHere,
+            position = {x = 0, y = 0, z = 0}, --Optional
+            rotation = {x = 0, y = 0, z = 0, isRelative = false} --Optional
+         }
       )
       ```
 
