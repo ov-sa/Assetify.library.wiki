@@ -86,7 +86,7 @@
 ## • assetify.createDummy - *shared*
    ✨*Creates a dummy utilizing specified asset.*
    ```lua
-   local cDummy: dummy = assetify.createDummy(
+   local dummy: cDummy = assetify.createDummy(
      string: assetType,
      string: assetName,
      string: assetClump,
