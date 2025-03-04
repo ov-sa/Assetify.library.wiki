@@ -13,7 +13,7 @@
 
 ## » APIs
 
-   * ## assetify.attacher.setAttachment() - *client*
+   * ## assetify.attacher.setAttachment() - *shared*
       ✨ *Attaches an element to a valid parent's bone.*
       ```lua
       local bool: result = assetify.attacher.setAttachment(
@@ -28,7 +28,7 @@
       )
       ```
 
-   * ## assetify.attacher.setDetachment() - *client*
+   * ## assetify.attacher.setDetachment() - *shared*
       ✨ *Detaches an element from attached parent.*
       ```lua
       local bool: result = assetify.attacher.setDetachment(
@@ -36,7 +36,7 @@
       )
       ```
 
-   * ## assetify.attacher.clearAttachment() - *client*
+   * ## assetify.attacher.clearAttachment() - *shared*
       ✨ *Clears element's/parent's attachments.*
       ```lua
       local bool: result = assetify.attacher.clearAttachment(
