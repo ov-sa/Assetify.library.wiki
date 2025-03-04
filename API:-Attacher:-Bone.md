@@ -17,8 +17,8 @@
          element: parent,
          table: {
             id = yourParentBoneIDHere,
-            position = {x = 0, y = 0, z = 0}, --(Optional)
-            rotation = {x = 0, y = 0, z = 0, isRelative = false}, --(Optional)
+            position = {x = 0, y = 0, z = 0}, --Optional
+            rotation = {x = 0, y = 0, z = 0, isRelative = false}, --Optional
          }
       )
       ```
