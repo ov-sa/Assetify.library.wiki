@@ -3,7 +3,7 @@
 - [Events](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events)
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
-## 🧩 APIs
+## 🔗 APIs
 - [Library](https://github.com/ov-sa/Assetify-Library/wiki/API:-Library)
 - [World](https://github.com/ov-sa/Assetify-Library/wiki/API:-World)
 - [Animation](https://github.com/ov-sa/Assetify-Library/wiki/API:-Animation)
