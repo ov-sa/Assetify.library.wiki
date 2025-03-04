@@ -59,7 +59,7 @@
      string: assetName,
      string: depType,
      ~: depIndex,
-     ~: depSubIndex --(Optional)
+     ~: depSubIndex --Optional
    )
    ```
 
@@ -70,8 +70,8 @@
      element: element,
      string: assetType,
      string: assetName,
-     string: assetClump, --(Optional)
-     table: clumpMaps --(Optional)
+     string: assetClump, --Optional
+     table: clumpMaps --Optional
    )
    ```
 
@@ -92,10 +92,10 @@
      string: assetClump,
      table: clumpMaps,
      table: {
-       position = {x = 0, y = 0, z = 0}, --(Optional)
-       rotation = {x = 0, y = 0, z = 0}, --(Optional)
-       dimension = 0, --(Optional)
-       interior = 0 --(Optional)
+       position = {x = 0, y = 0, z = 0}, --Optional
+       rotation = {x = 0, y = 0, z = 0}, --Optional
+       dimension = 0, --Optional
+       interior = 0 --Optional
      },
      bool: isScoped
    )
@@ -164,16 +164,16 @@
    ✨*Creates a valid Assetify shader.*
    ```lua
    local shader: cShader = assetify.createShader(
-     element: element, --(Optional)
+     element: element, --Optional
      string: shaderCategory,
      string: shaderName,
      string: textureName, --Optional: Used only when isStandalone is not enabled
      table: shaderTextures,
      table: shaderInputs,
      table: rwCache,
-     table: shaderMaps, --(Optional)
-     int: shaderPriority, --(Optional)
-     float: shaderDistance, --(Optional)
+     table: shaderMaps, --Optional
+     int: shaderPriority, --Optional
+     float: shaderDistance, --Optional
      bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
    )
    ```
