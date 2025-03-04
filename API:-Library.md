@@ -34,7 +34,7 @@
    local ~: webserver = assetify.fetchWebserver()
    ```
 
-## • assetify.fetchAssets- *shared*
+## • assetify.fetchAssets - *shared*
    ✨*Fetches list containing valid assets within specified pack.*
    ```lua
    local table: packAssets = assetify.fetchAssets(
@@ -42,7 +42,7 @@
    )
    ```
 
-## • assetify.getAssetData- *shared*
+## • assetify.getAssetData - *shared*
    ✨*Fetches valid asset's datas.*
    ```lua
    local table: cAsset, table: cData = assetify.getAssetData(
