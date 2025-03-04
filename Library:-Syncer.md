@@ -8,7 +8,7 @@
    ```
 
 ## » APIs
-   * ## assetify.syncer.setGlobalData() (Shared)
+   * ## assetify.syncer.setGlobalData() - *shared*
       ✨ *Sets a global data's value.*
       > ##### ℹ️ You can track any data changes via [Assetify:onGlobalDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonglobaldatachange-shared) as per your requirements!
       ```lua
@@ -19,7 +19,7 @@
       )
       ```
 
-   * ## assetify.syncer.getGlobalData() (Shared)
+   * ## assetify.syncer.getGlobalData() - *shared*
       ✨ *Retrieves specified global data's value.*
       ```lua
       local bool: result = assetify.syncer.getGlobalData(
@@ -27,13 +27,13 @@
       )
       ```
 
-   * ## assetify.syncer.getAllGlobalDatas() (Shared)
+   * ## assetify.syncer.getAllGlobalDatas() - *shared*
       ✨ *Retrieves all stored global datas.*
       ```lua
       local table: result = assetify.syncer.getAllGlobalDatas()
       ```
 
-   * ## assetify.syncer.setEntityData() (Shared)
+   * ## assetify.syncer.setEntityData() - *shared*
       ✨ *Sets a element's data's value.*
       > ##### ℹ️ You can track any data changes via [Assetify:onEntityDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonentitydatachange-shared) as per your requirements!
       ```lua
@@ -45,7 +45,7 @@
       )
       ```
 
-   * ## assetify.syncer.getEntityData() (Shared)
+   * ## assetify.syncer.getEntityData() - *shared*
       ✨ *Retrieves specified element's data's value.*
       ```lua
       local bool: result = assetify.syncer.getEntityData(
@@ -54,7 +54,7 @@
       )
       ```
 
-   * ## assetify.syncer.getAllEntityDatas() (Shared)
+   * ## assetify.syncer.getAllEntityDatas() - *shared*
       ✨ *Retrieves specified element's all stored entity datas.*
       ```lua
       local table: result = assetify.syncer.getAllEntityDatas(
