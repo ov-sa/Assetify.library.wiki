@@ -1,5 +1,5 @@
 ## » Overview
-   Assetify provides a suite of API functionalities designed to include customizable input and scroll events, allowing users to seamlessly integrate these features into their external resources without the need for manual scripting. Additionally, the Interface module incorporates intelligent memory management such as automatically collect unused fonts/textures etc to free them after a designated idle period, thereby enhancing memory efficiency and ensuring a streamlined performance.
+   Assetify's attachment module serves as a robust framework for managing entity attachments, enabling users to seamlessly control and customize various elements on demand.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
@@ -8,6 +8,16 @@
    ```
 
 ## » APIs
+
+   * ## assetify.interface.createFont - *client*
+      ✨*Creates font instance.*<br>
+      🚨*This entity is automatically collected and deleted post 3 seconds of inactivity to optimize memory management. Therefore, if you wish to retain it, you will need to call it each time you intend to use it rather than relying on caching.*
+      ```lua
+      local font: cFont = assetify.interface.createFont(
+         string: path,
+         float: size
+      )
+      ```
 
 ### ━ assetify.attacher.setAttachment() (Shared)
 ##### @Objective: Attaches an element to a valid parent's bone.
@@ -24,8 +34,6 @@ local bool: result = assetify.attacher.setAttachment(
 )
 ```
 
----
-
 ### ━ assetify.attacher.setDetachment() (Shared)
 ##### @Objective: Detaches an element from attached parent.
 ```lua
@@ -33,8 +41,6 @@ local bool: result = assetify.attacher.setDetachment(
   element: element
 )
 ```
-
----
 
 ### ━ assetify.attacher.clearAttachment() (Shared)
 ##### @Objective: Clears element's/parent's attachments.
