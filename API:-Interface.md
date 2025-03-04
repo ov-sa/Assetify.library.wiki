@@ -1,6 +1,6 @@
 ## • assetify.interface.createFont - *client*
    ✨*Creates font instance.*<br>
-   🚨*This data is automatically collected and deleted after 3 seconds of inactivity to optimize memory management. Therefore, if you wish to retain it, you will need to call it each time you intend to use it rather than relying on caching.*
+   🚨*This entity is automatically collected and deleted post 3 seconds of inactivity to optimize memory management. Therefore, if you wish to retain it, you will need to call it each time you intend to use it rather than relying on caching.*
    ```lua
    local font: cFont = assetify.interface.createFont(
      string: path,
