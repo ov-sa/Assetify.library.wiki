@@ -2,9 +2,9 @@
    Assetify provides integrated Global and Element Data synchronization features that are ready for immediate use. These functionalities operate on a table buffer and are compatible across various resources. Furthermore, we believe that MTA's setElementData and getElementData APIs fall short of expectations.
 
 ## » Importing
-   It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
+   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
    ```lua
-   loadstring(exports.assetify_library:import())()
+   loadstring(exports.assetify_library:import("syncer"))()
    ```
 
 ## » APIs
