@@ -26,7 +26,6 @@
 - [Networker](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Networker)
 - [Rest](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Rest)
 - [Scheduler](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Scheduler)
-- [Syncer](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Syncer)
 
 ## ✨ Features
 - [Shader Maps](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Shader-Maps)
