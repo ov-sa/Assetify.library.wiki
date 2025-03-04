@@ -9,8 +9,8 @@
 
 ## » APIs
    * ## assetify.syncer.setGlobalData() - *shared*
-      ✨ *Sets a global data's value.*
-      > ##### ℹ️ You can track any data changes via [Assetify:onGlobalDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonglobaldatachange-shared) as per your requirements!
+      ✨ *Sets a global data's value.*<br>
+      🚨 *You can track any data changes via [Assetify:onGlobalDataChange](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-Events#-assetifyonglobaldatachange-shared) as per your requirements!*
       ```lua
       local bool: result = assetify.syncer.setGlobalData(
          string: data,
