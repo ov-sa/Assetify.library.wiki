@@ -1,3 +1,12 @@
+## » Overview
+   todo.
+
+## » Importing
+   It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
+   ```lua
+   loadstring(exports.assetify_library:import())()
+   ```
+
 ## • assetify.isBooted - *shared*
    ✨*Verifies whether the library is booted.*
    ```lua
