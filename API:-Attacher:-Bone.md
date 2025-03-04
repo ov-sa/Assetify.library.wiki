@@ -7,10 +7,6 @@
    loadstring(exports.assetify_library:import("attacher"))()
    ```
 
-## » Modules
-
-- [**Bone**](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Math:-Matrix)
-
 ## » APIs
 
    * ## assetify.attacher.setBoneAttach() - *shared*
