@@ -13,21 +13,6 @@
 
 ## » APIs
 
-   * ## assetify.attacher.setAttachment() - *client*
-      ✨ *Attaches an element to a valid parent's bone.*
-      ```lua
-      local bool: result = assetify.attacher.setAttachment(
-         element: element,
-         element: parent,
-         float: offX, --Optional
-         float: offY, --Optional
-         float: offZ, --Optional
-         float: rotX, --Optional
-         float: rotY, --Optional
-         float: rotZ --Optional
-      )
-      ```
-
    * ## assetify.attacher.setBoneAttach() - *shared*
       ✨ *Attaches an element to a valid parent's bone.*
       ```lua
