@@ -1,5 +1,5 @@
 ## » Overview
-   todo.
+   Assetify provides a suite of API functionalities designed to include customizable input and scroll events, allowing users to seamlessly integrate these features into their external resources without the need for manual scripting. Additionally, the Interface module incorporates intelligent memory management such as automatically collect unused fonts/textures etc to free them after a designated idle period, thereby enhancing memory efficiency and ensuring a streamlined performance.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
