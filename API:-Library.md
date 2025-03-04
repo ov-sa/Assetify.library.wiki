@@ -78,11 +78,11 @@
       ✨*Updates element's asset.*
       ```lua
       local bool: result = assetify.setElementAsset(
-      element: element,
-      string: assetType,
-      string: assetName,
-      string: assetClump, --Optional
-      table: clumpMaps --Optional
+         element: element,
+         string: assetType,
+         string: assetName,
+         string: assetClump, --Optional
+         table: clumpMaps --Optional
       )
       ```
 
@@ -90,7 +90,7 @@
       ✨*Retrieves element's asset.*
       ```lua
       local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAsset(
-      element: element
+         element: element
       )
       ```
 
@@ -98,17 +98,17 @@
       ✨*Creates a dummy utilizing specified asset.*
       ```lua
       local dummy: cDummy = assetify.createDummy(
-      string: assetType,
-      string: assetName,
-      string: assetClump,
-      table: clumpMaps,
-      table: {
-         position = {x = 0, y = 0, z = 0}, --Optional
-         rotation = {x = 0, y = 0, z = 0}, --Optional
-         dimension = 0, --Optional
-         interior = 0 --Optional
-      },
-      bool: isScoped
+         string: assetType,
+         string: assetName,
+         string: assetClump,
+         table: clumpMaps,
+         table: {
+            position = {x = 0, y = 0, z = 0}, --Optional
+            rotation = {x = 0, y = 0, z = 0}, --Optional
+            dimension = 0, --Optional
+            interior = 0 --Optional
+         },
+         bool: isScoped
       )
       ```
 
