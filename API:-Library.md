@@ -49,7 +49,7 @@
       ✨*Fetches list containing valid assets within specified pack.*
       ```lua
       local table: packAssets = assetify.fetchAssets(
-      string: assetType
+         string: assetType
       )
       ```
 
@@ -57,8 +57,8 @@
       ✨*Fetches valid asset's datas.*
       ```lua
       local table: cAsset, table: cData = assetify.getAssetData(
-      string: assetType,
-      string: assetName
+         string: assetType,
+         string: assetName
       )
       ```
 
@@ -66,11 +66,11 @@
       ✨*Fetches loaded asset's dependency.*
       ```lua
       local ~: cDep = assetify.getAssetDep(
-      string: assetType,
-      string: assetName,
-      string: depType,
-      ~: depIndex,
-      ~: depSubIndex --Optional
+         string: assetType,
+         string: assetName,
+         string: depType,
+         ~: depIndex,
+         ~: depSubIndex --Optional
       )
       ```
 
@@ -120,8 +120,8 @@
 
       --Syntax 2: Retrieves specifically an asset's progress
       local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getDownloadProgress(
-      string: assetType,
-      string: assetName
+         string: assetType,
+         string: assetName
       )
       ```
 
@@ -129,8 +129,8 @@
       ✨*Fetches valid asset's load state.*
       ```lua
       local bool: state = assetify.isAssetLoaded(
-      string: assetType,
-      string: assetName
+         string: assetType,
+         string: assetName
       )
       ```
 
@@ -138,9 +138,9 @@
       ✨*Fetches loaded asset's model ID.*
       ```lua
       local int: modelID = assetify.getAssetID(
-      string: assetType,
-      string: assetName,
-      string: assetClump
+         string: assetType,
+         string: assetName,
+         string: assetClump
       )
       ```
 
@@ -148,8 +148,8 @@
       ✨*Loads a valid unloaded asset.*
       ```lua
       local bool: result = assetify.loadAsset(
-      string: assetType,
-      string: assetName
+         string: assetType,
+         string: assetName
       )
       ```
 
@@ -157,8 +157,8 @@
       ✨*Unloads a valid loaded asset.*
       ```lua
       local bool: result = assetify.unloadAsset(
-      string: assetType,
-      string: assetName
+         string: assetType,
+         string: assetName
       )
       ```
 
@@ -166,8 +166,8 @@
       ✨*Loads modules of a valid asset.*
       ```lua
       local bool: result = assetify.loadModule(
-      string: assetName,
-      table: moduleTypes
+         string: assetName,
+         table: moduleTypes
       )
       ```
 
@@ -175,16 +175,16 @@
       ✨*Creates a valid Assetify shader.*
       ```lua
       local shader: cShader = assetify.createShader(
-      element: element, --Optional
-      string: shaderCategory,
-      string: shaderName,
-      string: textureName, --Optional: Used only when isStandalone is not enabled
-      table: shaderTextures,
-      table: shaderInputs,
-      table: rwCache,
-      table: shaderMaps, --Optional
-      int: shaderPriority, --Optional
-      float: shaderDistance, --Optional
-      bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
+         element: element, --Optional
+         string: shaderCategory,
+         string: shaderName,
+         string: textureName, --Optional: Used only when isStandalone is not enabled
+         table: shaderTextures,
+         table: shaderInputs,
+         table: rwCache,
+         table: shaderMaps, --Optional
+         int: shaderPriority, --Optional
+         float: shaderDistance, --Optional
+         bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
       )
       ```
