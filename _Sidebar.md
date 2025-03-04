@@ -4,7 +4,12 @@
 - [FAQs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-FAQs)
 
 ## 🧩 APIs
-- [APIs](https://github.com/ov-sa/Assetify-Library/wiki/Glossary:-APIs)
+- [Library](https://github.com/ov-sa/Assetify-Library/wiki/API:-Library)
+- [World](https://github.com/ov-sa/Assetify-Library/wiki/API:-World)
+- [Animation](https://github.com/ov-sa/Assetify-Library/wiki/API:-Animation)
+- [Sound](https://github.com/ov-sa/Assetify-Library/wiki/API:-Sound)
+- [Interface](https://github.com/ov-sa/Assetify-Library/wiki/API:-Interface)
+- [Renderer](https://github.com/ov-sa/Assetify-Library/wiki/API:-Renderer)
 
 ## 🧩 Libraries
 - [Table](https://github.com/ov-sa/Assetify-Library/wiki/Library:-Table)
