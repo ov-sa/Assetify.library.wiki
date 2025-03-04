@@ -13,17 +13,43 @@
 
 ## » APIs
 
-   * ## assetify.attacher.setAttachment() - *client*
-      ✨ *Attaches an element to a valid parent's bone.*
-      ```lua
-      local bool: result = assetify.attacher.setAttachment(
-         element: element,
-         element: parent,
-         float: offX, --Optional
-         float: offY, --Optional
-         float: offZ, --Optional
-         float: rotX, --Optional
-         float: rotY, --Optional
-         float: rotZ --Optional
-      )
-      ```
+### ━ assetify.attacher.setBoneAttach() (Shared)
+##### @Objective: Attaches an element to a valid parent's bone.
+```lua
+local bool: result = assetify.attacher.setBoneAttach(
+  element: element,
+  element: parent,
+  table: boneData
+)
+```
+
+---
+
+### ━ assetify.attacher.setBoneDetach() (Shared)
+##### @Objective: Detaches an element from attached parent.
+```lua
+local bool: result = assetify.attacher.setBoneDetach(
+  element: element
+)
+```
+
+---
+
+### ━ assetify.attacher.setBoneRefresh() (Shared)
+##### @Objective: Refreshes attached element's attachment datas.
+```lua
+local bool: result = assetify.attacher.setBoneRefresh(
+  element: element,
+  table: boneData
+)
+```
+
+---
+
+### ━ assetify.attacher.clearBoneAttach() (Shared)
+##### @Objective: Clears element's/parent's bone attachments.
+```lua
+local bool: result = assetify.attacher.clearBoneAttach(
+  element: element
+)
+```
