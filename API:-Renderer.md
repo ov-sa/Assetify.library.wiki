@@ -1,5 +1,7 @@
 ## » Overview
-   todo.
+   Assetify provides a comprehensive suite of APIs designed to enhance the visual fidelity and performance of assets. This module includes a custom rendering pipeline that optimizes the rendering process, allowing developers to achieve high-quality graphics with efficient resource management. 
+   
+   Features such as dynamic sky rendering enable immersive environmental experiences, adapting seamlessly to changes in lighting and atmospheric conditions. Overall, the renderer module empowers creators with the tools needed to build visually stunning systems, ensuring robust and flexible asset management capabilities within the Assetify framework.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
