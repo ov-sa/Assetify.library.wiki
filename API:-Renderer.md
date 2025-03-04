@@ -188,7 +188,7 @@
 * ##  assetify.renderer.getTimeCycle() - *client*
    ✨ *Retrieves dynamic sky's timecycle.*
    ```lua
-   local table: timecyc = assetify.renderer.getTimeCycle()
+   local table: timecycle = assetify.renderer.getTimeCycle()
    ```
 
 * ##  assetify.renderer.setTimeCycle() - *client*
@@ -196,6 +196,6 @@
    🚨 *Refer [timecyc.rw](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecyc.rw) to know more about `timecyc` format!*
    ```lua
    local bool: result = assetify.renderer.setTimeCycle(
-      table: timecyc
+      table: timecycle
    )
    ```
