@@ -29,7 +29,7 @@
    local string: state = assetify.interface.isMouseScrolled()
    ```
 
-## • assetify.interface.registerKeyClick- *client*
+## • assetify.interface.registerKeyClick - *client*
    ✨*Registers key's state.*
    ```lua
    local bool: state = assetify.interface.registerKeyClick(
