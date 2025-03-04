@@ -1,5 +1,5 @@
 ## » Overview
-   todo.
+   Assetify offers a comprehensive suite of sound APIs designed for seamless integration into your external resources. This module allows developers to effortlessly incorporate sound assets directly into their resources, eliminating the need for extensive customization or additional overhead.
 
 ## » Importing
    Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
