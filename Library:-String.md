@@ -1,5 +1,5 @@
 ## » Overview
-   The Lua standard library's string module lacks comprehensive UTF-8 support, which is crucial for handling non-ASCII characters like Cyrillic text. This module extends the existing string module with UTF-8 support while maintaining backward compatibility.
+   todo.
 
 ## » Importing
    It's already imported by default whenever you import `assetify`. You need to declare the below globally only once:
@@ -8,92 +8,183 @@
    ```
 
 ## » APIs
-   ℹ️ *Our extensions are designed with backward compatibility in mind; your existing code is expected to function as intended. Nonetheless, we recommend transitioning to newer syntax.*
 
-   * ## string.isVoid() - *shared*
-      ✨ *Verifies whether the string is void.*
+   * ## assetify.isBooted - *shared*
+      ✨*Verifies whether the library is booted.*
       ```lua
-      local bool: result = string.isVoid(
-         string: baseString
+      local bool: state = assetify.isBooted ()
+      ```
+
+   * ## assetify.isLoaded - *shared*
+      ✨*Verifies whether the library's assets are downloaded and loaded.*
+      ```lua
+      local bool: state = assetify.isLoaded()
+      ```
+
+   * ## assetify.isModuleLoaded - *shared*
+      ✨*Verifies whether the library's modules are downloaded and loaded.*
+      ```lua
+      local bool: state = assetify.isModuleLoaded()
+      ```
+
+   * ## assetify.fetchSerial- *shared*
+      ✨*Retrieves Assetify's serial.*
+      ```lua
+      local ~: serial = assetify.fetchSerial()
+      ```
+
+   * ## assetify.fetchVersion - *shared*
+      ✨*Retrieves Assetify's version.*
+      ```lua
+      local ~: version = assetify.fetchVersion()
+      ```
+
+   * ## assetify.fetchWebserver - *shared*
+      ✨*Retrieves Assetify's webserver URL.*
+      ```lua
+      local ~: webserver = assetify.fetchWebserver()
+      ```
+
+   * ## assetify.fetchAssets - *shared*
+      ✨*Fetches list containing valid assets within specified pack.*
+      ```lua
+      local table: packAssets = assetify.fetchAssets(
+      string: assetType
       )
       ```
 
-   * ## string.parse() - *shared*
-      ✨ *Parses and returns possible values of the string.*
+   * ## assetify.getAssetData - *shared*
+      ✨*Fetches valid asset's datas.*
       ```lua
-      local ~: result = string.parse(
-         string: baseString
+      local table: cAsset, table: cData = assetify.getAssetData(
+      string: assetType,
+      string: assetName
       )
       ```
 
-   * ## string.parseHex() - *shared*
-      ✨ *Parses and returns possible color values of the hex.*
+   * ## assetify.getAssetDep - *shared*
+      ✨*Fetches loaded asset's dependency.*
       ```lua
-      local float: r, float: g, float: b = string.parseHex(
-         string: baseString
+      local ~: cDep = assetify.getAssetDep(
+      string: assetType,
+      string: assetName,
+      string: depType,
+      ~: depIndex,
+      ~: depSubIndex --Optional
       )
       ```
 
-   * ## string.formatTime() - *shared*
-      ✨ *Formats milliseconds into `hours:minutes:seconds` time format.*
+   * ## assetify.setElementAsset - *shared*
+      ✨*Updates element's asset.*
       ```lua
-      local string: result = string.formatTime(
-         number: milliseconds
+      local bool: result = assetify.setElementAsset(
+      element: element,
+      string: assetType,
+      string: assetName,
+      string: assetClump, --Optional
+      table: clumpMaps --Optional
       )
       ```
 
-   * ## string.encode() - *shared*
-      ✨ *Encodes the data using specified options.*<br>
-      💡 *For `type` and `options` refer [here](https://wiki.multitheftauto.com/wiki/EncodeString).*
+   * ## assetify.getElementAsset - *shared*
+      ✨*Retrieves element's asset.*
       ```lua
-      local string: result = string.encode(
-         string: baseString,
-         string: type,
-         table: options
+      local string: assetType, string: assetName, string: assetClump, table: clumpMaps = assetify.getElementAsset(
+      element: element
       )
       ```
 
-   * ## string.decode() - *shared*
-      ✨ *Decodes the encoded data using specified options.*<br>
-      💡 *For `type` and `options` refer [here](https://wiki.multitheftauto.com/wiki/EncodeString).*
+   * ## assetify.createDummy - *shared*
+      ✨*Creates a dummy utilizing specified asset.*
       ```lua
-      local string: result = string.decode(
-         string: baseString,
-         string: type,
-         table: options
+      local dummy: cDummy = assetify.createDummy(
+      string: assetType,
+      string: assetName,
+      string: assetClump,
+      table: clumpMaps,
+      table: {
+         position = {x = 0, y = 0, z = 0}, --Optional
+         rotation = {x = 0, y = 0, z = 0}, --Optional
+         dimension = 0, --Optional
+         interior = 0 --Optional
+      },
+      bool: isScoped
       )
       ```
 
-   * ## string.split() - *shared*
-      ✨ *Splits the data using specified separator.*
+   * ## assetify.getDownloadProgress - *client*
+      ✨*Retrieves library/asset's download progress.*
       ```lua
-      local table: result = string.split(
-         string: baseString
-         string: separator
+      --Syntax 1: Retrieves overall library's overall progress
+      local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getDownloadProgress()
+
+      --Syntax 2: Retrieves specifically an asset's progress
+      local float: cDownloaded, float: cBandwidth, float: cProgress, float: cETA = assetify.getDownloadProgress(
+      string: assetType,
+      string: assetName
       )
       ```
 
-   * ## string.kern() - *shared*
-      ✨ *Kerns the data using specified kerner.*
+   * ## assetify.isAssetLoaded - *client*
+      ✨*Fetches valid asset's load state.*
       ```lua
-      local string: result = string.kern(
-         string: baseString
-         string: kerner --Optional: By default it use " " as kerner if left unspecified
+      local bool: state = assetify.isAssetLoaded(
+      string: assetType,
+      string: assetName
       )
       ```
 
-   * ## string.detab() - *shared*
-      ✨ *Converts specified string's tabs to spaces.*
+   * ## assetify.getAssetID - *client*
+      ✨*Fetches loaded asset's model ID.*
       ```lua
-      local string: result = string.detab(
-         string: baseString
+      local int: modelID = assetify.getAssetID(
+      string: assetType,
+      string: assetName,
+      string: assetClump
       )
       ```
 
-   * ## string.minify() - *shared*
-      ✨ *Minifies the specified data.*
+   * ## assetify.loadAsset - *client*
+      ✨*Loads a valid unloaded asset.*
       ```lua
-      local string: result = string.minify(
-         string: baseString
+      local bool: result = assetify.loadAsset(
+      string: assetType,
+      string: assetName
+      )
+      ```
+
+   * ## assetify.unloadAsset - *client*
+      ✨*Unloads a valid loaded asset.*
+      ```lua
+      local bool: result = assetify.unloadAsset(
+      string: assetType,
+      string: assetName
+      )
+      ```
+
+   * ## assetify.loadModule - *shared*
+      ✨*Loads modules of a valid asset.*
+      ```lua
+      local bool: result = assetify.loadModule(
+      string: assetName,
+      table: moduleTypes
+      )
+      ```
+
+   * ## assetify.createShader - *client*
+      ✨*Creates a valid Assetify shader.*
+      ```lua
+      local shader: cShader = assetify.createShader(
+      element: element, --Optional
+      string: shaderCategory,
+      string: shaderName,
+      string: textureName, --Optional: Used only when isStandalone is not enabled
+      table: shaderTextures,
+      table: shaderInputs,
+      table: rwCache,
+      table: shaderMaps, --Optional
+      int: shaderPriority, --Optional
+      float: shaderDistance, --Optional
+      bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
       )
       ```
