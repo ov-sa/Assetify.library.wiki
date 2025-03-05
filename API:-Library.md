@@ -12,7 +12,7 @@
    * ## assetify.isBooted - *shared*
       ✨ *Verifies whether the library is booted.*
       ```lua
-      local bool: state = assetify.isBooted ()
+      local bool: state = assetify.isBooted()
       ```
 
    * ## assetify.isLoaded - *shared*
