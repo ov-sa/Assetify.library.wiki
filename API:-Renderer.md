@@ -68,20 +68,6 @@
       )
       ```
 
-   * ##  assetify.renderer.getAntiAliasing() - *client*
-      ✨ *Retrieves anti-aliasing intensity.*
-      ```lua
-      local float: result = assetify.renderer.getAntiAliasing()
-      ```
-
-   * ##  assetify.renderer.setAntiAliasing() - *client*
-      ✨ *Sets anti-aliasing intensity.*
-      ```lua
-      local bool: result = assetify.renderer.setAntiAliasing(
-         float: intensity
-      )
-      ```
-
    * ##  assetify.renderer.isEmissiveMode() - *client*
       ✨ *Retrieves emissive mode's state.*
       ```lua
@@ -106,20 +92,6 @@
       ✨ *Sets dynamic sky's state.*
       ```lua
       local bool: result = assetify.renderer.setDynamicSky(
-         bool: state
-      )
-      ```
-
-   * ##  assetify.renderer.isDynamicPrelights() - *client*
-      ✨ *Retrieves dynamic prelights' state.*
-      ```lua
-      local bool: result = assetify.renderer.isDynamicPrelights()
-      ```
-
-   * ##  assetify.renderer.setDynamicPrelights() - *client*
-      ✨ *Sets dynamic prelights' state.*
-      ```lua
-      local bool: result = assetify.renderer.setDynamicPrelights(
          bool: state
       )
       ```
