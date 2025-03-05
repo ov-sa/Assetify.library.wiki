@@ -186,5 +186,6 @@
          int: shaderPriority, --Optional
          float: shaderDistance, --Optional
          bool: isStandalone --Optional: Enabling this prevents shader from being applied on world elements
+         bool: isOverlay --Optional: Enabling this applies shader in overlay mode
       )
       ```
