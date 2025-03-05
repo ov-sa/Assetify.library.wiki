@@ -82,16 +82,16 @@
       )
       ```
 
-   * ##  assetify.renderer.isDynamicSky() - *client*
+   * ##  assetify.renderer.isDynamicSkyEnabled() - *client*
       ✨ *Retrieves dynamic sky's state.*
       ```lua
-      local bool: result = assetify.renderer.isDynamicSky()
+      local bool: result = assetify.renderer.isDynamicSkyEnabled()
       ```
 
-   * ##  assetify.renderer.setDynamicSky() - *client*
+   * ##  assetify.renderer.setDynamicSkyState() - *client*
       ✨ *Sets dynamic sky's state.*
       ```lua
-      local bool: result = assetify.renderer.setDynamicSky(
+      local bool: result = assetify.renderer.setDynamicSkyState(
          bool: state
       )
       ```
