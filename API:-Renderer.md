@@ -38,36 +38,6 @@
       local table: cVRTs = assetify.renderer.getVirtualRTs()
       ```
 
-   * ##  assetify.renderer.isTimeSynced() - *client*
-      ✨ *Retrieves time-sync's state.*
-      ```lua
-      local bool: result = assetify.renderer.isTimeSynced()
-      ```
-
-   * ##  assetify.renderer.setTimeSync() - *client*
-      ✨ *Sets time-sync's state.*
-      ```lua
-      local bool: result = assetify.renderer.setTimeSync(
-         bool: state
-      )
-      ```
-
-   * ##  assetify.renderer.setServerTick() - *client*
-      ✨ *Syncs server's tick.*
-      ```lua
-      local bool: result = assetify.renderer.setServerTick(
-         float: tick
-      )
-      ```
-
-   * ##  assetify.renderer.setMinuteDuration() - *client*
-      ✨ *Syncs minute duration (Milliseconds in a minute).*
-      ```lua
-      local bool: result = assetify.renderer.setMinuteDuration(
-         float: duration
-      )
-      ```
-
    * ##  assetify.renderer.isEmissiveMode() - *client*
       ✨ *Retrieves emissive mode's state.*
       ```lua
