@@ -66,6 +66,20 @@
       )
       ```
 
+   * ##  assetify.renderer.getDynamicStarsIntensity() - *client*
+      ✨ *Retrieves dynamic stars' intensity.*
+      ```lua
+      local bool: result = assetify.renderer.getDynamicStarsIntensity()
+      ```
+
+   * ##  assetify.renderer.setDynamicStarsIntensity() - *client*
+      ✨ *Sets dynamic stars' intensity.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicStarsIntensity(
+         float: intensity
+      )
+      ```
+
    * ##  assetify.renderer.getDynamicSunColor() - *client*
       ✨ *Retrieves dynamic sun's color.*
       ```lua
@@ -79,20 +93,6 @@
          float: r,
          float: g,
          float: b
-      )
-      ```
-
-   * ##  assetify.renderer.isDynamicStars() - *client*
-      ✨ *Retrieves dynamic stars' state.*
-      ```lua
-      local bool: result = assetify.renderer.isDynamicStars()
-      ```
-
-   * ##  assetify.renderer.setDynamicStars() - *client*
-      ✨ *Sets dynamic stars' state.*
-      ```lua
-      local bool: result = assetify.renderer.setDynamicStars(
-         bool: state
       )
       ```
 
