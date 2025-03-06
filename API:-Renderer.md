@@ -192,3 +192,17 @@
          float: scale
       )
       ```
+
+   * ##  assetify.renderer.getDynamicMoonEmissiveScale() - *client*
+      ✨ *Retrieves dynamic moon's emissive scale.*
+      ```lua
+      local bool: scale = assetify.renderer.getDynamicMoonEmissiveScale()
+      ```
+
+   * ##  assetify.renderer.setDynamicMoonEmissiveScale() - *client*
+      ✨ *Sets dynamic moon's emissive scale.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicMoonEmissiveScale(
+         float: scale
+      )
+      ```
