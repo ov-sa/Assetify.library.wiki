@@ -138,36 +138,6 @@
       )
       ```
 
-   * ##  assetify.renderer.getDynamicCloudScale() - *client*
-      ✨ *Retrieves dynamic cloud's scale.*
-      ```lua
-      local float: result = assetify.renderer.getDynamicCloudScale()
-      ```
-
-   * ##  assetify.renderer.setDynamicCloudScale() - *client*
-      ✨ *Sets dynamic cloud's scale.*
-      ```lua
-      local bool: result = assetify.renderer.setDynamicCloudScale(
-         float: scale
-      )
-      ```
-
-   * ##  assetify.renderer.getDynamicCloudColor() - *client*
-      ✨ *Retrieves dynamic cloud's color.*
-      ```lua
-      local float: r, float: g, float: b = assetify.renderer.getDynamicCloudColor()
-      ```
-
-   * ##  assetify.renderer.setDynamicCloudColor() - *client*
-      ✨ *Sets dynamic cloud's color.*
-      ```lua
-      local bool: result = assetify.renderer.setDynamicCloudColor(
-         float: r,
-         float: g,
-         float: b
-      )
-      ```
-
    * ##  assetify.renderer.getTimeCycle() - *client*
       ✨ *Retrieves dynamic sky's timecycle.*
       ```lua
