@@ -80,6 +80,34 @@
       )
       ```
 
+   * ##  assetify.renderer.getDynamicCloudScale() - *client*
+      ✨ *Retrieves dynamic cloud's scale.*
+      ```lua
+      local float: result = assetify.renderer.getDynamicCloudScale()
+      ```
+
+   * ##  assetify.renderer.setDynamicCloudScale() - *client*
+      ✨ *Sets dynamic cloud's scale.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicCloudScale(
+         float: scale
+      )
+      ```
+
+   * ##  assetify.renderer.getDynamicCloudDirection() - *client*
+      ✨ *Retrieves dynamic cloud's direction.*
+      ```lua
+      local table: result = assetify.renderer.getDynamicCloudDirection()
+      ```
+
+   * ##  assetify.renderer.setDynamicCloudDirection() - *client*
+      ✨ *Sets dynamic cloud's direction.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicCloudDirection(
+         table: direction
+      )
+      ```
+
    * ##  assetify.renderer.getDynamicStarIntensity() - *client*
       ✨ *Retrieves dynamic star's intensity.*
       ```lua
