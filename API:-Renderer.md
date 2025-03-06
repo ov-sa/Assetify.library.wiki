@@ -138,20 +138,6 @@
       )
       ```
 
-   * ##  assetify.renderer.getDynamicCloudDensity() - *client*
-      ✨ *Retrieves dynamic cloud's density.*
-      ```lua
-      local float: result = assetify.renderer.getDynamicCloudDensity()
-      ```
-
-   * ##  assetify.renderer.setDynamicCloudDensity() - *client*
-      ✨ *Sets dynamic cloud's density.*
-      ```lua
-      local bool: result = assetify.renderer.setDynamicCloudDensity(
-         float: density
-      )
-      ```
-
    * ##  assetify.renderer.getDynamicCloudScale() - *client*
       ✨ *Retrieves dynamic cloud's scale.*
       ```lua
