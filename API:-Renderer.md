@@ -60,7 +60,7 @@
 
    * ##  assetify.renderer.setTimeCycle() - *client*
       ✨ *Sets dynamic timecycle.*<br>
-      🚨 *Refer [timecycle.rw](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecycle.vcl) to know more about `timecycle` format!*
+      🚨 *Refer [timecycle.vcl](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecycle.vcl) to know more about `timecycle` format!*
       ```lua
       local bool: result = assetify.renderer.setTimeCycle(
          table: timecycle
