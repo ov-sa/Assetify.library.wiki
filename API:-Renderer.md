@@ -122,20 +122,6 @@
       )
       ```
 
-   * ##  assetify.renderer.getDynamicStarIntensity() - *client*
-      ✨ *Retrieves dynamic star's intensity.*
-      ```lua
-      local bool: intensity = assetify.renderer.getDynamicStarIntensity()
-      ```
-
-   * ##  assetify.renderer.setDynamicStarIntensity() - *client*
-      ✨ *Sets dynamic star's intensity.*
-      ```lua
-      local bool: result = assetify.renderer.setDynamicStarIntensity(
-         float: intensity
-      )
-      ```
-
    * ##  assetify.renderer.getDynamicStarSpeed() - *client*
       ✨ *Retrieves dynamic star's speed.*
       ```lua
@@ -147,6 +133,20 @@
       ```lua
       local bool: result = assetify.renderer.setDynamicStarSpeed(
          float: speed
+      )
+      ```
+
+   * ##  assetify.renderer.getDynamicStarIntensity() - *client*
+      ✨ *Retrieves dynamic star's intensity.*
+      ```lua
+      local bool: intensity = assetify.renderer.getDynamicStarIntensity()
+      ```
+
+   * ##  assetify.renderer.setDynamicStarIntensity() - *client*
+      ✨ *Sets dynamic star's intensity.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicStarIntensity(
+         float: intensity
       )
       ```
 
