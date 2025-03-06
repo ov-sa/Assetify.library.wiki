@@ -52,6 +52,21 @@
       )
       ```
 
+   * ##  assetify.renderer.getTimeCycle() - *client*
+      ✨ *Retrieves dynamic sky's timecycle.*
+      ```lua
+      local table: timecycle = assetify.renderer.getTimeCycle()
+      ```
+
+   * ##  assetify.renderer.setTimeCycle() - *client*
+      ✨ *Sets dynamic sky's timecycle.*<br>
+      🚨 *Refer [timecycle.rw](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecycle.rw) to know more about `timecycle` format!*
+      ```lua
+      local bool: result = assetify.renderer.setTimeCycle(
+         table: timecycle
+      )
+      ```
+
    * ##  assetify.renderer.isDynamicSky() - *client*
       ✨ *Retrieves dynamic sky's state.*
       ```lua
@@ -161,36 +176,5 @@
       ```lua
       local bool: result = assetify.renderer.setDynamicStarIntensity(
          float: intensity
-      )
-      ```
-
-   * ##  assetify.renderer.getDynamicSunColor() - *client*
-      ✨ *Retrieves dynamic sun's color.*
-      ```lua
-      local float: r, float: g, float: b = assetify.renderer.getDynamicSunColor()
-      ```
-
-   * ##  assetify.renderer.setDynamicSunColor() - *client*
-      ✨ *Sets dynamic sun's color.*
-      ```lua
-      local bool: result = assetify.renderer.setDynamicSunColor(
-         float: r,
-         float: g,
-         float: b
-      )
-      ```
-
-   * ##  assetify.renderer.getTimeCycle() - *client*
-      ✨ *Retrieves dynamic sky's timecycle.*
-      ```lua
-      local table: timecycle = assetify.renderer.getTimeCycle()
-      ```
-
-   * ##  assetify.renderer.setTimeCycle() - *client*
-      ✨ *Sets dynamic sky's timecycle.*<br>
-      🚨 *Refer [timecycle.rw](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecycle.rw) to know more about `timecycle` format!*
-      ```lua
-      local bool: result = assetify.renderer.setTimeCycle(
-         table: timecycle
       )
       ```
