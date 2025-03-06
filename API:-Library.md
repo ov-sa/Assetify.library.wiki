@@ -183,7 +183,7 @@
          table: shaderInputs,
          table: rwCache,
          table: shaderMaps, --Optional
-         int: shaderPriority, --Optional
+         int: priority, --Optional
          float: distance, --Optional
          bool: standalone, --Optional: Enabling this prevents shader from being applied on world elements
          bool: overlay --Optional: Enabling this applies shader in overlay mode
