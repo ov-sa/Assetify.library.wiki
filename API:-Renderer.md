@@ -136,6 +136,20 @@
       )
       ```
 
+   * ##  assetify.renderer.getDynamicStarScale() - *client*
+      ✨ *Retrieves dynamic star's scale.*
+      ```lua
+      local bool: scale = assetify.renderer.getDynamicStarScale()
+      ```
+
+   * ##  assetify.renderer.setDynamicStarScale() - *client*
+      ✨ *Sets dynamic star's scale.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicStarScale(
+         float: scale
+      )
+      ```
+
    * ##  assetify.renderer.getDynamicStarIntensity() - *client*
       ✨ *Retrieves dynamic star's intensity.*
       ```lua
