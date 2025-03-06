@@ -179,10 +179,10 @@
          string: category,
          string: name,
          string: textureName, --Optional: Used only when isStandalone is not enabled
-         table: shaderTextures,
-         table: shaderInputs,
+         table: textures,
+         table: inputs,
          table: rwCache,
-         table: shaderMaps, --Optional
+         table: maps, --Optional
          int: priority, --Optional
          float: distance, --Optional
          bool: standalone, --Optional: Enabling this prevents shader from being applied on world elements
