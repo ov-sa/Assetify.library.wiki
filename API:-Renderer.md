@@ -178,3 +178,17 @@
          float: intensity
       )
       ```
+
+   * ##  assetify.renderer.getDynamicMoonScale() - *client*
+      ✨ *Retrieves dynamic moon's scale.*
+      ```lua
+      local bool: scale = assetify.renderer.getDynamicMoonScale()
+      ```
+
+   * ##  assetify.renderer.setDynamicMoonScale() - *client*
+      ✨ *Sets dynamic moon's scale.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicMoonScale(
+         float: scale
+      )
+      ```
