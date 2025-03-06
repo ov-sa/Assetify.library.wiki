@@ -14,7 +14,7 @@
    * ##  assetify.renderer.isRendering() - *client*
       ✨ *Retrieves renderer's state.*
       ```lua
-      local bool: result = assetify.renderer.isRendering()
+      local bool: state = assetify.renderer.isRendering()
       ```
 
    * ##  assetify.renderer.setRendering() - *client*
@@ -55,7 +55,7 @@
    * ##  assetify.renderer.isDynamicSky() - *client*
       ✨ *Retrieves dynamic sky's state.*
       ```lua
-      local bool: result = assetify.renderer.isDynamicSky()
+      local bool: state = assetify.renderer.isDynamicSky()
       ```
 
    * ##  assetify.renderer.setDynamicSky() - *client*
@@ -69,7 +69,7 @@
    * ##  assetify.renderer.getDynamicCloudSpeed() - *client*
       ✨ *Retrieves dynamic cloud's speed.*
       ```lua
-      local float: result = assetify.renderer.getDynamicCloudSpeed()
+      local float: speed = assetify.renderer.getDynamicCloudSpeed()
       ```
 
    * ##  assetify.renderer.setDynamicCloudSpeed() - *client*
@@ -83,7 +83,7 @@
    * ##  assetify.renderer.getDynamicCloudScale() - *client*
       ✨ *Retrieves dynamic cloud's scale.*
       ```lua
-      local float: result = assetify.renderer.getDynamicCloudScale()
+      local float: scale = assetify.renderer.getDynamicCloudScale()
       ```
 
    * ##  assetify.renderer.setDynamicCloudScale() - *client*
@@ -97,7 +97,7 @@
    * ##  assetify.renderer.getDynamicCloudDirection() - *client*
       ✨ *Retrieves dynamic cloud's direction.*
       ```lua
-      local table: result = assetify.renderer.getDynamicCloudDirection()
+      local table: direction = assetify.renderer.getDynamicCloudDirection()
       ```
 
    * ##  assetify.renderer.setDynamicCloudDirection() - *client*
@@ -111,7 +111,7 @@
    * ##  assetify.renderer.getDynamicCloudColor() - *client*
       ✨ *Retrieves dynamic cloud's color.*
       ```lua
-      local table: result = assetify.renderer.getDynamicCloudColor()
+      local table: color = assetify.renderer.getDynamicCloudColor()
       ```
 
    * ##  assetify.renderer.setDynamicCloudColor() - *client*
@@ -125,7 +125,7 @@
    * ##  assetify.renderer.getDynamicStarIntensity() - *client*
       ✨ *Retrieves dynamic star's intensity.*
       ```lua
-      local bool: result = assetify.renderer.getDynamicStarIntensity()
+      local bool: intensity = assetify.renderer.getDynamicStarIntensity()
       ```
 
    * ##  assetify.renderer.setDynamicStarIntensity() - *client*
