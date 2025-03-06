@@ -53,14 +53,14 @@
       ```
 
    * ##  assetify.renderer.getTimeCycle() - *client*
-      ✨ *Retrieves dynamic sky's timecycle.*
+      ✨ *Retrieves dynamic timecycle.*
       ```lua
       local table: timecycle = assetify.renderer.getTimeCycle()
       ```
 
    * ##  assetify.renderer.setTimeCycle() - *client*
-      ✨ *Sets dynamic sky's timecycle.*<br>
-      🚨 *Refer [timecycle.rw](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecycle.rw) to know more about `timecycle` format!*
+      ✨ *Sets dynamic timecycle.*<br>
+      🚨 *Refer [timecycle.rw](https://github.com/ov-sa/Assetify-Library/blob/main/%5BLibrary%5D/assetify_library/utilities/rw/timecycle.vcl) to know more about `timecycle` format!*
       ```lua
       local bool: result = assetify.renderer.setTimeCycle(
          table: timecycle
