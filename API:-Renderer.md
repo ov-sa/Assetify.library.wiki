@@ -136,6 +136,20 @@
       )
       ```
 
+   * ##  assetify.renderer.getDynamicStarSpeed() - *client*
+      ✨ *Retrieves dynamic star's speed.*
+      ```lua
+      local bool: speed = assetify.renderer.getDynamicStarSpeed()
+      ```
+
+   * ##  assetify.renderer.setDynamicStarSpeed() - *client*
+      ✨ *Sets dynamic star's speed.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicStarSpeed(
+         float: speed
+      )
+      ```
+
    * ##  assetify.renderer.getDynamicSunColor() - *client*
       ✨ *Retrieves dynamic sun's color.*
       ```lua
