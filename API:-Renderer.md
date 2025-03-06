@@ -66,6 +66,20 @@
       )
       ```
 
+   * ##  assetify.renderer.getDynamicCloudSpeed() - *client*
+      ✨ *Retrieves dynamic cloud's speed.*
+      ```lua
+      local float: result = assetify.renderer.getDynamicCloudSpeed()
+      ```
+
+   * ##  assetify.renderer.setDynamicCloudSpeed() - *client*
+      ✨ *Sets dynamic cloud's speed.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicCloudSpeed(
+         float: speed
+      )
+      ```
+
    * ##  assetify.renderer.getDynamicStarIntensity() - *client*
       ✨ *Retrieves dynamic star's intensity.*
       ```lua
