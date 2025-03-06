@@ -11,18 +11,18 @@
 
 ## » APIs
 
-   * ##  assetify.renderer.isVirtualRendering() - *client*
-      ✨ *Retrieves virtual rendering's state.*
+   * ##  assetify.renderer.isRendering() - *client*
+      ✨ *Retrieves renderer's state.*
       ```lua
-      local bool: result = assetify.renderer.isVirtualRendering()
+      local bool: result = assetify.renderer.isRendering()
       ```
 
-   * ##  assetify.renderer.setVirtualRendering() - *client*
-      ✨ *Sets virtual rendering's state.*
+   * ##  assetify.renderer.setRendering() - *client*
+      ✨ *Sets renderer's state.*
       ```lua
-      local bool: result = assetify.renderer.setVirtualRendering(
+      local bool: result = assetify.renderer.setRendering(
          bool: state,
-         table: rtModes
+         table: modes
       )
       ```
 
