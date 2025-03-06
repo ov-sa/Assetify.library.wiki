@@ -206,3 +206,17 @@
          float: scale
       )
       ```
+
+   * ##  assetify.renderer.getDynamicMoonEmissiveIntensity() - *client*
+      ✨ *Retrieves dynamic moon's emissive intensity.*
+      ```lua
+      local bool: intensity = assetify.renderer.getDynamicMoonEmissiveIntensity()
+      ```
+
+   * ##  assetify.renderer.setDynamicMoonEmissiveIntensity() - *client*
+      ✨ *Sets dynamic moon's emissive intensity.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicMoonEmissiveIntensity(
+         float: intensity
+      )
+      ```
