@@ -108,6 +108,20 @@
       )
       ```
 
+   * ##  assetify.renderer.getDynamicCloudColor() - *client*
+      ✨ *Retrieves dynamic cloud's color.*
+      ```lua
+      local table: result = assetify.renderer.getDynamicCloudColor()
+      ```
+
+   * ##  assetify.renderer.setDynamicCloudColor() - *client*
+      ✨ *Sets dynamic cloud's color.*
+      ```lua
+      local bool: result = assetify.renderer.setDynamicCloudColor(
+         table: color
+      )
+      ```
+
    * ##  assetify.renderer.getDynamicStarIntensity() - *client*
       ✨ *Retrieves dynamic star's intensity.*
       ```lua
