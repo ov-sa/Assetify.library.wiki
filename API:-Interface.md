@@ -9,6 +9,23 @@
 
 ## » APIs
 
+   * ## assetify.interface.getCursorPosition - *client*
+      ✨ *Retrieves cursor's absolute position.*
+      ```lua
+      local float: x, float: y, float: world_x, float: world_y, float: world_z = assetify.interface.getCursorPosition()
+      ```
+
+   * ## assetify.interface.isCursorAtPosition - *client*
+      ✨ *Verifies cursor's position.*
+      ```lua
+      local bool: state = assetify.interface.isCursorAtPosition(
+        float: x,
+        float: y,
+        float: width,
+        float: height
+      )
+      ```
+
    * ## assetify.interface.createFont - *client*
       ✨ *Creates font instance.*<br>
       🚨 *This entity is automatically collected and deleted post 3 seconds of inactivity to optimize memory management. Therefore, if you wish to retain it, you will need to call it each time you intend to use it rather than relying on caching.*
