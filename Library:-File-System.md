@@ -42,7 +42,7 @@
       ```
 
    * ## assetify.file:deleteDir() - *shared*
-      ✨ *Deletes specified folder.*
+      ✨ *Deletes specified directory.*
       ```lua
       local bool: result = assetify.file:deleteDir(
          string: path
