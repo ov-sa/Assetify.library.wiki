@@ -41,6 +41,14 @@
       )
       ```
 
+   * ## assetify.file:deleteDir() - *shared*
+      ✨ *Deletes specified folder.*
+      ```lua
+      local bool: result = assetify.file:deleteDir(
+         string: path
+      )
+      ```
+
    * ## assetify.file:parseURL() - *shared*
       ✨ *Parses url & returns all possible known datas.*
       ```lua
