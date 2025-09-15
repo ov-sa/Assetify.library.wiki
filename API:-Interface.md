@@ -22,7 +22,7 @@
         string: resource,
         string: ref,
         bool: state,
-        bool: reset
+        bool: reset --Optional
       )
       ```
 
