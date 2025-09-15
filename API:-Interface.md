@@ -15,7 +15,7 @@
       local bool: result = assetify.interface.isCursorVisible()
       ```
 
-   * ## assetify.interface.isCursorVisible - *client*
+   * ## assetify.interface.setCursorVisible - *client*
       ✨ *Sets cursor's visibility.*
       ```lua
       local bool: result = assetify.interface.setCursorVisible(
