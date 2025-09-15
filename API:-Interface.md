@@ -10,13 +10,13 @@
 ## » APIs
 
    * ## assetify.interface.isCursorVisible - *client*
-      ✨ *Retrieves cursor's absolute position.*
+      ✨ *Retrieves cursor's visibility.*
       ```lua
       local bool: result = assetify.interface.isCursorVisible()
       ```
 
    * ## assetify.interface.isCursorVisible - *client*
-      ✨ *Retrieves cursor's absolute position.*
+      ✨ *Sets cursor's visibility.*
       ```lua
       local bool: result = assetify.interface.setCursorVisible(
         string: resource,
