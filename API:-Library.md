@@ -112,19 +112,6 @@
       )
       ```
 
-   * ## assetify.getDownloadProgress - *client*
-      ✨ *Retrieves library/asset's download progress.*
-      ```lua
-      --Syntax 1: Retrieves overall library's overall progress
-      local float: cDownloaded, float: cBandwidth, float: cProgress = assetify.getDownloadProgress()
-
-      --Syntax 2: Retrieves specifically an asset's progress
-      local float: cDownloaded, float: cBandwidth, float: cProgress = assetify.getDownloadProgress(
-         string: assetType,
-         string: assetName
-      )
-      ```
-
    * ## assetify.isAssetLoaded - *client*
       ✨ *Fetches valid asset's load state.*
       ```lua
